@@ -1,0 +1,69 @@
+{
+  "channel": "kurtyna",
+  "slug": "izabela-trojanowska",
+  "title": "Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej",
+  "publishedAt": "2026-12-01",
+  "youtubeId": "oo_GEdzqj7M",
+  "summary": [
+    "W 1982 roku Izabela Trojanowska wyjechała na koncerty do Holandii. W Warszawie czekały na nią mieszkanie, etat w Teatrze Syrena i kolejne role. Kiedy jednak w polskim konsulacie w Kolonii chciała uporządkować dokumenty, usłyszała odmowę.",
+    "Poniżej znajduje się zestawienie książek, archiwów oraz materiałów wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [
+    {
+      "timestamp": "06:01",
+      "text": "Poprawne brzmienie imienia poety to Konstanty Ildefons Gałczyński (w nagraniu padło przejęzyczenie „Idelfons”)."
+    }
+  ],
+  "sources": [
+    {
+      "category": "Książki i biografie",
+      "items": [
+        {
+          "title": "Izabela Trojanowska, Leszek Gnoiński, „Trojanowska”, Wydawnictwo Mando / WAM, 2020",
+          "url": "https://mando.pl/produkt/ksiazka-trojanowska-izabela-trojanowska",
+          "note": "Główne źródło biograficzne, w tym ustalenia kwerendy Leszka Gnoińskiego w aktach IPN dotyczące wpisu do indeksu osób niepożądanych w PRL."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa i bazy źródłowe",
+      "items": [
+        {
+          "title": "Filmoteka Narodowa (Polska Kronika Filmowa): „Miss Obiektywu” (KFPP Opole 1980)",
+          "url": "https://repozytorium.fn.org.pl/?q=pl/node/10508",
+          "note": "Materiał archiwalny z XVIII Krajowego Festiwalu Piosenki Polskiej w Opolu."
+        },
+        {
+          "title": "Filmoteka Narodowa (Polska Kronika Filmowa): „Izabella Trojanowska” (PKF 39B/81)",
+          "url": "https://repozytorium.fn.org.pl/?q=pl/node/11773",
+          "note": "Kronika filmowa dokumentująca fenomen popularności artystki w 1981 roku."
+        },
+        {
+          "title": "Filmoteka Narodowa (Polska Kronika Filmowa): „Dzień gwiazdy”",
+          "url": "https://repozytorium.fn.org.pl/?q=pl/node/11770",
+          "note": "Materiał archiwalny z początku lat 80."
+        },
+        {
+          "title": "Archiwum Listy Przebojów Programu Trzeciego (LP3): Notowanie nr 15 (31 lipca 1982)",
+          "url": "https://www.lp3.pl/notowanie/15",
+          "note": "Pierwsze miejsce utworu „Karmazynowa noc” na liście przebojów radiowej Trójki."
+        },
+        {
+          "title": "FilmPolski.pl: Pełna filmografia Izabeli Trojanowskiej",
+          "url": "https://www.filmpolski.pl/fp/index.php?osoba=114179",
+          "note": "Zestawienie ról filmowych, serialowych i teatralnych, w tym „Strachy” (1979), „Kariera Nikodema Dyzmy” (1980), „Carmilla” (1980) i „Klan” (od 1997)."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły i relacje prasowe",
+      "items": [
+        {
+          "title": "Dzieje.pl: Zbigniew Hołdys i Izabela Trojanowska odznaczeni medalami „Zasłużony Kulturze Gloria Artis”",
+          "url": "https://dzieje.pl/wiadomosci/zbigniew-holdys-i-izabela-trojanowska-odznaczeni-medalami-zasluzony-kulturze-gloria",
+          "note": "Relacja z uroczystości wręczenia Srebrnego Medalu Gloria Artis w Łodzi."
+        }
+      ]
+    }
+  ]
+}

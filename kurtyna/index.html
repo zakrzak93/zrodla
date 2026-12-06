@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kurtyna: źródła i bibliografia</title>
+  <meta name="description" content="Bibliografia, książki, archiwa i źródła wykorzystane w odcinkach kanału Kurtyna.">
+  <link rel="canonical" href="https://zrodla.nos.com.pl/kurtyna/">
+  <meta property="og:title" content="Kurtyna: źródła i bibliografia">
+  <meta property="og:description" content="Bibliografia, książki, archiwa i źródła wykorzystane w odcinkach kanału Kurtyna.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>:root { --accent: #ec4899; }</style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-dot"></span>Źródła odcinków</a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/">Kurtyna</a><a class="nav-pill" href="/neo/">Neostradamus 2000</a></nav></div></header>
+  <main class="container">
+    <section class="hero">
+  <h1>Kurtyna: historie zza sceny</h1>
+  <p>Bibliografia, książki, archiwa i źródła wykorzystane w odcinkach kanału Kurtyna.</p>
+</section>
+<div class="search-box">
+  <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
+</div>
+<div class="episode-grid" id="episodeGrid"><a class="episode-card" href="/kurtyna/izabela-trojanowska/" data-search="teczka ipn obaliła plotki. prawdziwy powód zniknięcia izabeli trojanowskiej kurtyna izabela-trojanowska">
+  <div class="card-meta">
+    <span class="channel-badge" style="color:#ec4899">Kurtyna</span>
+    <span>2026-12-01</span>
+    <span>• 7 źródeł</span>
+  </div>
+  <h2 class="card-title">Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej</h2>
+  <p class="card-excerpt">W 1982 roku Izabela Trojanowska wyjechała na koncerty do Holandii. W Warszawie czekały na nią mieszkanie, etat w Teatrze Syrena i kolejne role. Kiedy jednak w polskim konsulacie w Kolonii chciała uporządkować dokumenty, usłyszała odmowę.</p>
+</a></div>
+<script>
+const input = document.getElementById('searchInput');
+if (input) {
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    document.querySelectorAll('.episode-card').forEach(card => {
+      const hay = card.getAttribute('data-search') || '';
+      card.style.display = !q || hay.includes(q) ? '' : 'none';
+    });
+  });
+}
+</script>
+  </main>
+  <footer class="footer">
+    <span>Archiwum źródeł i bibliografii odcinków (zrodla.nos.com.pl)</span>
+    <span>Każdy odcinek zawiera zweryfikowane książki, archiwa i materiały prasowe.</span>
+  </footer>
+</body>
+</html>
