@@ -65,5 +65,78 @@
         }
       ]
     }
+  ],
+  "montageCredits": [
+    {
+      "category": "Fragmenty utworów (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Izabela Trojanowska: „Liczy się tylko czas”",
+          "meta": "1980 · aranż. Romuald Lipko, Budka Suflera"
+        },
+        {
+          "title": "Izabela Trojanowska: „Tyle samo prawd, ile kłamstw”",
+          "meta": "1980 · album „Iza”"
+        },
+        {
+          "title": "Izabela Trojanowska: „Wszystko, czego dziś chcę”",
+          "meta": "1980 · album „Iza”"
+        },
+        {
+          "title": "Izabela Trojanowska i Stalowy Bagaż: „Pieśń o cegle”",
+          "meta": "1981 · XIX KFPP w Opolu"
+        },
+        {
+          "title": "Izabela Trojanowska: „Karmazynowa noc”",
+          "meta": "1982 · album „Układy”"
+        },
+        {
+          "title": "Izabela Trojanowska feat. Krzysztof Antkowiak: „Niebo nad Warszawą”",
+          "meta": "2024 · singiel"
+        }
+      ]
+    },
+    {
+      "category": "Archiwa filmowe, kroniki i telewizja",
+      "items": [
+        {
+          "title": "Polska Kronika Filmowa: „Miss Obiektywu” (KFPP Opole 1980)",
+          "url": "https://repozytorium.fn.org.pl/?q=pl/node/10508",
+          "meta": "Filmoteka Narodowa"
+        },
+        {
+          "title": "Polska Kronika Filmowa: „Izabella Trojanowska” (PKF 39B/81)",
+          "url": "https://repozytorium.fn.org.pl/?q=pl/node/11773",
+          "meta": "Filmoteka Narodowa"
+        },
+        {
+          "title": "Polska Kronika Filmowa: „Dzień gwiazdy”",
+          "url": "https://repozytorium.fn.org.pl/?q=pl/node/11770",
+          "meta": "Filmoteka Narodowa"
+        },
+        {
+          "title": "Zapisy archiwalne występów: KFPP Opole (1980, 1981) oraz Sopot (1989, 1990)",
+          "meta": "Archiwum TVP"
+        },
+        {
+          "title": "Fragmenty seriali i spektakli: „Strachy” (1979), „Kariera Nikodema Dyzmy” (1980), „Carmilla” (1980), „Klan” (1997)",
+          "meta": "Archiwum TVP"
+        }
+      ]
+    },
+    {
+      "category": "Okładki albumów i wydawnictwa pokazane w materiale",
+      "items": [
+        {
+          "title": "Albumy: „Iza” (Tonpress SX-T5, 1981), „Układy” (1982), „Pożegnalny cyrk” (1982 / 1993), „Independence” (1992), „Chcę inaczej” (1996), „Na skos” (2016), „Niebo nad Warszawą” (2024)",
+          "meta": "Okładki wydań płytowych"
+        },
+        {
+          "title": "Książka: Izabela Trojanowska, Leszek Gnoiński, „Trojanowska”",
+          "url": "https://mando.pl/produkt/ksiazka-trojanowska-izabela-trojanowska",
+          "meta": "Wydawnictwo Mando / WAM, 2020"
+        }
+      ]
+    }
   ]
 }

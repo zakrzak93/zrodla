@@ -1,0 +1,243 @@
+{
+  "channel": "neo",
+  "slug": "granie-na-czekanie",
+  "title": "Dlaczego muzyka zamiast sygnału przetrwała aż do 2026 roku?",
+  "publishedAt": "2026-12-04",
+  "youtubeId": "GGZ0iiAil1w",
+  "summary": [
+    "W sieciach Era, Tak Tak i Heyah z Grania na czekanie skorzystało ponad 2,2 miliona osób. Przed wejściem iTunes i Spotify wąski kanał centrali telefonicznej 8 kHz stał się pierwszym polskim streamingiem, a zapis o stuletniej ważności ustawień zaprowadził wszystkich czterech polskich operatorów przed UOKiK.",
+    "Poniżej znajduje się zestawienie dokumentów, regulaminów, raportów branżowych, artykułów oraz materiałów wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty urzędowe, regulaminy i patenty",
+      "items": [
+        {
+          "title": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (Dz.U. 2014 poz. 827)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2014/827/text.pdf",
+          "note": "Art. 10 ust. 1 dotyczący wymogu wyraźnej zgody konsumenta na każdą dodatkową płatność."
+        },
+        {
+          "title": "Urząd Ochrony Konkurencji i Konsumentów (przedruk WIIH Gdańsk): Kara 39 457 264 zł dla Polkomtelu (Plus), 31 maja 2019",
+          "url": "https://ihgd.pl/?p=1346",
+          "note": "Komunikat UOKiK w sprawie automatycznej aktywacji 9 usług dodatkowych, w tym Czasoumilacza, wraz z cytatem prezesa Marka Niechciała i nakazem wysyłki listów poleconych."
+        },
+        {
+          "title": "Google Patents: Patent SK Telecom US7171200B2 („Method and apparatus for providing subscriber-based ringback tone”)",
+          "url": "https://patents.google.com/patent/US7171200B2/en",
+          "note": "Pierwszeństwo koreańskie z 25 lutego 2002 roku. Opis architektury HLR, serwera bazy dźwięków oraz wzmianka w sekcji Background Art o wcześniejszych pomysłach na reklamy dźwiękowe zamiast sygnału."
+        },
+        {
+          "title": "Polska Telefonia Cyfrowa / T-Mobile Polska: Archiwalny regulamin serwisów „Granie na Czekanie” i „Szafa Gra” (D0000206001, 2011)",
+          "url": "https://www.t-mobile.pl/r/repo1/documents/t_sa/D0000206001_Regulamin_serwisu_GnC_SzG_archiwum.pdf",
+          "note": "Zapis o domyślnym czasie ważności ustawień wynoszącym 100 lat, naliczaniu abonamentu w okresie zawieszenia oraz cennik 2,00 zł i 4,99 zł brutto."
+        },
+        {
+          "title": "T-Mobile Polska: Regulamin usługi „Granie na Czekanie” (dla biznesu, 2021)",
+          "url": "https://biznes.t-mobile.pl/wp-content/uploads/2021/04/Regulamin-Uslugi-Granie-na-Czekanie.pdf",
+          "note": "Potwierdzenie utrzymania zapisu o 100 latach ważności ustawień oraz stawki abonamentowe i opłaty za utwory."
+        },
+        {
+          "title": "Polkomtel (Plus): Regulamin usługi „Czasoumilacz” (wersja z 29 stycznia 2014)",
+          "url": "https://api.plus.pl/jcr/files/file/adp/files/regulations_lp/plus/us%C5%82ugi/czasoumilacz/regulamin_czasoumilacz.pdf",
+          "note": "Opłata 2,02 zł brutto za 720 godzin, automatyczne odnawianie usługi oraz zapis o prawie operatora do ponownej próby pobrania opłaty cyklicznej."
+        },
+        {
+          "title": "Orange Polska: Regulamin promocji „Darmowe Halo Granie na 30 dni z darmowym utworem”",
+          "url": "https://halogranie.orange.pl/rbt-internal-api/www-api/core/content/regulations/orange/Regulamin%20promocji%20Darmowe%20Halo%20Granie%20na%2030%20dni%20z%20darmowym%20utworem.pdf",
+          "note": "Oficjalne warunki promocyjne i zasady działania usługi Halo Granie w Orange."
+        }
+      ]
+    },
+    {
+      "category": "Raporty branży muzycznej i komunikaty operatorów",
+      "items": [
+        {
+          "title": "Instytut Muzyki i Tańca: „Raport o stanie muzyki polskiej” (2011, rozdział Bartka Chacińskiego na bazie danych ZPAV, IFPI i Millward Brown SMG/KRC)",
+          "url": "https://nimit.pl/wp-content/uploads/files/Raport-IMIT_2011.pdf",
+          "note": "Dane o spadku rynku płytowego z 664 do 344 mln zł w latach 2000 do 2009, wartości rynku cyfrowego w 2010 roku (8,1 mln zł), roli usług typu Granie na czekanie oraz badaniu piractwa sieciowego z 2008 roku."
+        },
+        {
+          "title": "IFPI: „Digital Music Report 2007”",
+          "url": "https://www.musikindustrie.de/fileadmin/bvmi/upload/06_Publikationen/DMR/ifpi_digital-music-report-2007.pdf",
+          "note": "Globalna sprzedaż muzyki cyfrowej w 2006 roku (ok. 2 mld USD) oraz analiza przewagi płatności zintegrowanych z rachunkiem telefonicznym przed upowszechnieniem kart płatniczych."
+        },
+        {
+          "title": "IFPI: „Digital Music Report 2010”",
+          "url": "https://www.musikindustrie.de/fileadmin/bvmi/upload/06_Publikationen/DMR/ifpi_digital-music-report-2010.pdf",
+          "note": "Globalny rynek cyfrowy w 2009 roku (4,2 mld USD) oraz informacja o dalszym wzroście przychodów z ringback tones mimo spadku sprzedaży tradycyjnych dzwonków."
+        },
+        {
+          "title": "SK Telecom: Komunikat prasowy o starcie usługi „V Coloring” (24 września 2020)",
+          "url": "https://www.sktelecom.com/en/press/press_detail.do?page.page=1&idx=1485",
+          "note": "Historia startu pierwszego na świecie serwisu RBT „Coloring” w 2002 roku oraz uruchomienie jego następcy wideo w sieci 5G."
+        },
+        {
+          "title": "Verizon Support: Komunikat o zakończeniu wsparcia dla usługi „Ringback Tones”",
+          "url": "https://www.verizon.com/support/no-longer-supported-ringback-tones/",
+          "note": "Oficjalne potwierdzenie trwałego wyłączenia usługi Ringback Tones w USA."
+        },
+        {
+          "title": "Play: Oficjalna strona usługi „Muzyka na czekanie” oraz katalog utworów (stan na listopad 2026)",
+          "url": "https://www.play.pl/uslugi/muzyka-na-czekanie",
+          "note": "Komunikat o zakończeniu świadczenia usługi 2 i 30 listopada 2026 roku, archiwalny baner z lipca 2023 roku oraz przypadkowo opublikowana notatka redakcyjna (katalog: https://muzykanaczekanie.play.pl/start.html)."
+        },
+        {
+          "title": "Portale usług działających w listopadzie 2026: T-Mobile „Granie na Czekanie” i Orange „Halo Granie”",
+          "url": "https://granie.t-mobile.pl/",
+          "note": "Potwierdzenie dalszego funkcjonowania serwisów u pozostałych operatorów (obok portalu Orange: https://halogranie.orange.pl/)."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa branżowa, wyroki sądowe i dyskusje",
+      "items": [
+        {
+          "title": "Telepolis.pl (5 maja 2005): „Granie na czekanie” nowa usługa w Erze",
+          "url": "https://www.telepolis.pl/wiadomosci/granie-na-czekanie-nowa-usluga-w-erze",
+          "note": "Relacja z premiery usługi w sieci Era i Era Tak Tak."
+        },
+        {
+          "title": "GSMonline.pl (27 lipca 2006): Nowe przeboje w Graniu na czekanie",
+          "url": "https://gsmonline.pl/artykuly/nowe-przeboje-w-graniu-na-czekanie",
+          "note": "Szczegóły kampanii telewizyjnej i prasowej z udziałem Sugababes, Danzela, Kate Ryan i Boba Sinclara oraz archiwalne komentarze użytkowników z 2006 roku."
+        },
+        {
+          "title": "Telepolis.pl (29 września 2006): Milion użytkowników usługi Granie na czekanie",
+          "url": "https://www.telepolis.pl/wiadomosci/milion-uzytkownikow-uslugi-granie-na-czekanie",
+          "note": "Przekroczenie progu miliona klientów w Erze oraz wyniki badania Millward Brown z lipca 2006 roku (0% niezadowolonych)."
+        },
+        {
+          "title": "Telepolis.pl (26 czerwca 2007): Dwa lata Grania na Czekanie w Erze",
+          "url": "https://www.telepolis.pl/wiadomosci/dwa-lata-grania-na-czekanie-w-erze",
+          "note": "Ponad 2,2 mln użytkowników w sieciach Era, Tak Tak i Heyah oraz przyrost ok. 100 tys. osób miesięcznie."
+        },
+        {
+          "title": "Telepolis.pl (18 lutego 2008): Czasoumilacz nowa usługa w Plusie",
+          "url": "https://www.telepolis.pl/wiadomosci/czasoumilacz-nowa-usluga-w-plusie",
+          "note": "Cennik startowy Czasoumilacza oraz informacja o automatycznej aktywacji usługi przy uruchamianiu nowych numerów w Simplusie od 19 lutego 2008 roku."
+        },
+        {
+          "title": "Telepolis.pl: Orange prezent „Halo Granie” 30 dni za darmo",
+          "url": "https://www.telepolis.pl/wiadomosci/orange-prezent-halo-granie-30-dni-za-darmo",
+          "note": "Informacja o debiucie usługi Halo Granie w grudniu 2007 roku oraz mechanice promocji."
+        },
+        {
+          "title": "CNET (2 maja 2006): „China's ring-tone fad brings in big bucks”",
+          "url": "https://www.cnet.com/tech/mobile/chinas-ring-tone-fad-brings-in-big-bucks/",
+          "note": "Dane o boomie na RBT w Chinach: przychody China Mobile (427 mln USD w 2005 roku wobec 105 mln USD rok wcześniej) i skok liczby użytkowników China Unicom z 280 tys. do 21,95 mln."
+        },
+        {
+          "title": "Dobreprogramy.pl (29 września 2011): Internetowy sklep Apple iTunes Store nareszcie w Polsce",
+          "url": "https://www.dobreprogramy.pl/internetowy-sklep-apple-itunes-store-nareszcie-w-polsce,6627953510327937a",
+          "note": "Data i warunki oficjalnego debiutu sklepu iTunes Store w Polsce."
+        },
+        {
+          "title": "Spider's Web (11 lutego 2013): Spotify już oficjalnie w Polsce",
+          "url": "https://spidersweb.pl/2013/02/spotify-juz-oficjalnie-w-polsce-999-lub-1999-zl-miesiecznie.html",
+          "note": "Start Spotify w Polsce z planami Unlimited (9,99 zł) i Premium (19,99 zł) oraz kontekst obecności Deezera i WiMP."
+        },
+        {
+          "title": "WP Tech (4 maja 2015): Orange ukarany za usługę Halo Granie",
+          "url": "https://tech.wp.pl/orange-ukarany-za-usluge-halo-granie,6034836254462593a",
+          "note": "Decyzja zobowiązaniowa UOKiK dotycząca starterów na kartę z automatycznie aktywowaną usługą Halo Granie."
+        },
+        {
+          "title": "GazetaPrawna.pl (5 stycznia 2017): Kara UOKiK dla T-Mobile za Granie na Czekanie",
+          "url": "https://www.gazetaprawna.pl/nowe-technologie/artykuly/11075070,kara-uokik-dla-tmobile-granie-na-czekanie.html",
+          "note": "Kara 15 mln zł dla T-Mobile Polska za Granie na Czekanie, Szafa Gra i Prenumerata oraz cytat prezesa UOKiK Marka Niechciała."
+        },
+        {
+          "title": "Telko.in (2019): SOKiK oddalił odwołanie T-Mobile",
+          "url": "https://www.telko.in/sokik-oddalil-odwolanie-t-mobile",
+          "note": "Podtrzymanie decyzji UOKiK wobec T-Mobile przez Sąd Ochrony Konkurencji i Konsumentów."
+        },
+        {
+          "title": "Prawo.pl (28 lipca 2021): Płatnych usług dodatkowych operatorzy komórkowi nie mogą włączać bez zgody",
+          "url": "https://www.prawo.pl/biznes/platnych-uslug-dodatkowych-operatorzy-komorkowi-nie-moga,509714.html",
+          "note": "Prawomocny wyrok Sądu Apelacyjnego wobec T-Mobile (czerwiec 2021), wyrok SOKiK wobec Polkomtelu oraz zarzuty prezesa UOKiK Tomasza Chróstnego wobec Orange i P4 (Play)."
+        },
+        {
+          "title": "Telepolis.pl (21 kwietnia 2022): Netia, Orange i Play zobowiązane do zwrotu pieniędzy za niechciane usługi",
+          "url": "https://www.telepolis.pl/wiadomosci/netia-orange-play-niechciane-uslugi-zwrot-pieniedzy-uokik",
+          "note": "Decyzja UOKiK nakazująca zwrot opłat obecnym i byłym abonentom m.in. za Muzykę na czekanie."
+        },
+        {
+          "title": "Telepolis.pl (listopad 2022): Sąd Apelacyjny prawomocnie utrzymał karę dla Plusa",
+          "url": "https://www.telepolis.pl/wiadomosci/plus-uokik-kara-sad-apelacyjny",
+          "note": "Prawomocne potwierdzenie kary 39 457 264 zł dla Polkomtelu."
+        },
+        {
+          "title": "GSMonline.pl (listopad 2026): Play żegna się z usługą po niemal 20 latach",
+          "url": "https://gsmonline.pl/artykuly/play-zegna-sie-z-usluga-po-niemal-20-latach",
+          "note": "Historia wdrożenia Muzyki na czekanie w kwietniu 2007 roku (Wind Telecom), premiera albumu Hard Candy Madonny w 2008 roku oraz zamknięcie usługi w listopadzie 2026 roku."
+        },
+        {
+          "title": "Telepolis.pl (listopad 2026): Play wyciąga wtyczkę. Tej usługi już nie włączysz",
+          "url": "https://www.telepolis.pl/wiadomosci/play-muzyka-na-czekanie-koniec-uslugi",
+          "note": "Szczegóły wyłączenia Muzyki na czekanie 2 i 30 listopada 2026 roku."
+        },
+        {
+          "title": "Wykop.pl: Wątek użytkowników o Graniu na czekanie i jakości kodeka GSM",
+          "url": "https://wykop.pl/wpis/22748795/ktos-kto-wymyslil-granie-na-czekanie-i-na-tych-cha",
+          "note": "Głosy polskich użytkowników o automatycznym włączaniu usługi, repertuarze oraz technicznych ograniczeniach pasma 300 do 3400 Hz i próbkowania 8000 Hz."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne spoty, poradniki i fragmenty utworów",
+      "items": [
+        {
+          "title": "NoweMEDIA Clips: „T-Mobile: Granie na czekanie?”",
+          "url": "https://www.youtube.com/watch?v=w167VK5iVGU",
+          "meta": "Materiał archiwalny · YouTube"
+        },
+        {
+          "title": "Orange Polska: „Orange Halo Granie”",
+          "url": "https://www.youtube.com/watch?v=9bC-wlKORmY",
+          "meta": "Oficjalny poradnik archiwalny · YouTube"
+        },
+        {
+          "title": "Archiwalne spoty telewizyjne Era, Tak Tak, Sugababes i Plus Czasoumilacz",
+          "meta": "Archiwa reklam telewizyjnych (m.in. kanał mobileadsfolio)"
+        },
+        {
+          "title": "Sugababes: „Push the Button” (fragment ilustracyjny)",
+          "meta": "Cytat audio wykorzystany w karcie odsłuchowej"
+        },
+        {
+          "title": "Madonna: „4 Minutes” oraz okładka albumu „Hard Candy” (2008)",
+          "meta": "Cytat audio oraz okładka wydania płytowego"
+        }
+      ]
+    },
+    {
+      "category": "Dokumenty źródłowe i zrzuty ekranu pokazane w materiale",
+      "items": [
+        {
+          "title": "Instytut Muzyki i Tańca: „Raport o stanie muzyki polskiej” (2011), strony 138, 139 i 342",
+          "url": "https://nimit.pl/wp-content/uploads/files/Raport-IMIT_2011.pdf",
+          "meta": "Oryginał PDF"
+        },
+        {
+          "title": "Regulaminy usług: PTC / T-Mobile (2011 i 2021) oraz Polkomtel Plus „Czasoumilacz” (2014)",
+          "url": "https://www.t-mobile.pl/r/repo1/documents/t_sa/D0000206001_Regulamin_serwisu_GnC_SzG_archiwum.pdf",
+          "meta": "Oryginały PDF operatorów"
+        },
+        {
+          "title": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (Dz.U. 2014 poz. 827), strona 3",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2014/827/text.pdf",
+          "meta": "Dziennik Ustaw RP"
+        },
+        {
+          "title": "Zrzuty stron internetowych operatorów (listopad 2026): Play „Muzyka na czekanie”, T-Mobile „Granie na Czekanie” i Orange „Halo Granie”",
+          "url": "https://www.play.pl/uslugi/muzyka-na-czekanie",
+          "meta": "Zrzuty ekranu · listopad 2026"
+        }
+      ]
+    }
+  ]
+}

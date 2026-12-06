@@ -1,0 +1,210 @@
+{
+  "channel": "neo",
+  "slug": "windows-movie-maker",
+  "title": "Microsoft miał gotowy hit. Zniszczył go trzema aktualizacjami",
+  "publishedAt": "2026-12-02",
+  "youtubeId": "0ATdnBPuYko",
+  "summary": [
+    "W styczniu 2003 roku sam Bill Gates przez ponad godzinę nie potrafił pobrać własnego Windows Movie Makera 2. Mimo to prosty edytor wbudowany w Windowsa XP ukształtował wygląd wczesnego YouTube'a, zanim Microsoft kolejnymi decyzjami rozmontował program i otworzył pole fałszywym instalatorom.",
+    "Poniżej znajduje się zestawienie komunikatów prasowych, dokumentów, statystyk, raportów oraz materiałów wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty, komunikaty Microsoftu i korespondencja",
+      "items": [
+        {
+          "title": "Internal Tech Emails: Mail Billa Gatesa „Windows Usability Systematic degradation flame” (15 stycznia 2003) oraz wątek zarządu",
+          "url": "https://www.techemails.com/p/bill-gates-tries-to-install-movie-maker",
+          "note": "Dokument z akt sprawy Comes v. Microsoft (2007) opisujący ponadgodzinną próbę pobrania Windows Movie Makera 2 oraz reakcje menedżerów Microsoftu."
+        },
+        {
+          "title": "Microsoft Press Release (19 czerwca 2000): Windows Millennium Edition Released to Manufacturing",
+          "url": "https://news.microsoft.com/source/2000/06/19/microsoft-windows-millennium-edition-released-to-manufacturing/",
+          "note": "Oficjalne ogłoszenie ukończenia prac nad Windows Me."
+        },
+        {
+          "title": "Microsoft Press Release (14 września 2000): Immediate Availability of Windows Millennium Edition",
+          "url": "https://news.microsoft.com/source/2000/09/14/microsoft-announces-immediate-availability-of-windows-millennium-edition-windows-me/",
+          "note": "Premiera Windows Me wraz z pierwszą wersją Windows Movie Makera oraz ceny detaliczne systemu."
+        },
+        {
+          "title": "Microsoft Press Release (31 października 2002): Microsoft Premieres Home Movie Sequel With All-New Windows Movie Maker 2",
+          "url": "https://news.microsoft.com/source/2002/10/31/microsoft-premieres-home-movie-sequel-with-all-new-windows-movie-maker-2-for-windows-xp/",
+          "note": "Zapowiedź wersji beta Windows Movie Makera 2, nowych efektów, 60 przejść, ponad 40 plansz tytułowych i funkcji AutoMovie."
+        },
+        {
+          "title": "Microsoft Press Release (7 stycznia 2003): Final Release of Windows Media Player 9 Series and Windows Movie Maker 2",
+          "url": "https://news.microsoft.com/source/2003/01/07/microsoft-announces-digital-media-upgrade-for-windows-xp-with-final-release-of-windows-media-player-9-series-and-windows-movie-maker-2/",
+          "note": "Dane o kompresji WMV 9 (15 godzinnych kaset DV na 10 GB wobec 45 minut w DV-AVI) oraz dostępności w 26 językach, w tym po polsku."
+        },
+        {
+          "title": "Windows Experience Blog (Brandon LeBlanc, 28 października 2008): The Complete Windows Experience, Windows 7 + Windows Live",
+          "url": "https://blogs.windows.com/windowsexperience/2008/10/28/the-complete-windows-experience-windows-7-windows-live/",
+          "note": "Ogłoszenie decyzji o usunięciu Movie Makera z Windows 7 i przeniesieniu go do zewnętrznego pakietu Windows Live Essentials."
+        },
+        {
+          "title": "Windows Experience Blog (7 sierpnia 2012): Introducing the New Windows Photo Gallery and Movie Maker",
+          "url": "https://blogs.windows.com/windowsexperience/2012/08/07/introducing-the-new-windows-photo-gallery-and-movie-maker/",
+          "note": "Wprowadzenie domyślnego eksportu H.264 / MP4, stabilizacji obrazu, wizualizacji fali dźwiękowej oraz bibliotek muzycznych."
+        },
+        {
+          "title": "Microsoft Support: Support for Windows Essentials apps",
+          "url": "https://support.microsoft.com/en-us/windows/apps/support-for-windows-essentials-apps",
+          "note": "Oficjalna informacja o zakończeniu wsparcia Windows Essentials 2012 z dniem 10 stycznia 2017 roku oraz ostrzeżenie przed fałszywymi stronami z pobieraniem programu."
+        },
+        {
+          "title": "Windows Insider Blog (Terry Myerson, 11 maja 2017): Build 2017 i prezentacja Windows Story Remix",
+          "url": "https://blogs.windows.com/windows-insider/2017/05/11/build-2017-sparking-the-next-wave-of-creativity-with-the-windows-10-fall-creators-update/",
+          "note": "Zapowiedź aplikacji Story Remix z elementami 3D i AI jako następcy narzędzi wideo w Windows 10."
+        },
+        {
+          "title": "Microsoft Blog (Chris Pratley, 7 września 2021): Microsoft acquires Clipchamp to empower creators",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2021/09/07/microsoft-acquires-clipchamp-to-empower-creators/",
+          "note": "Komunikat o przejęciu przeglądarkowego edytora wideo Clipchamp."
+        },
+        {
+          "title": "Clipchamp Pricing oraz Microsoft Support: Formaty eksportu i cennik Clipchampa (2026)",
+          "url": "https://clipchamp.com/en/pricing/",
+          "note": "Aktualne warunki darmowego eksportu 1080p po zalogowaniu na konto Microsoft oraz płatnych planów 4K (szczegóły eksportu: https://support.microsoft.com/en-gb/clipchamp/what-format-is-my-video-exported-in)."
+        },
+        {
+          "title": "GitHub (microsoft/Microsoft-3D-Movie-Maker): Archiwalne repozytorium kodu z 1995 roku (4 maja 2022)",
+          "url": "https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+          "note": "Dowód, że otwarty na licencji MIT w 2022 roku kod dotyczył programu 3D Movie Maker z 1995 roku, a nie Windows Movie Makera."
+        }
+      ]
+    },
+    {
+      "category": "Raporty bezpieczeństwa, badania rynku i statystyki",
+      "items": [
+        {
+          "title": "ESET WeLiveSecurity (Peter Stancik, 9 listopada 2017): Raport o kampanii oszustwa Win32/Hoax.MovieMaker",
+          "url": "https://www.welivesecurity.com/2017/11/09/eset-detected-windows-movie-maker-scam-2017/",
+          "note": "Analiza strony windows-movie-maker.org zajmującej czołowe miejsca w Google i Bingu, telemetria ESET (3. miejsce wśród światowych zagrożeń 5 listopada 2017) oraz żądanie opłaty 29,95 USD za zapis pliku."
+        },
+        {
+          "title": "PAP / Nauka w Polsce (12 marca 2009): Raport Gemius „Polski internet 2008/2009”",
+          "url": "https://naukawpolsce.pl/aktualnosci/news%2C359762%2Cgemius-prawie-16-mln-polakow-korzysta-z-internetu.html",
+          "note": "Dane o 15,8 mln internautów w Polsce i 84,1% udziału Windowsa XP w styczniu 2009 roku (wobec 13,5% dla Visty)."
+        },
+        {
+          "title": "CRN.pl (1 września 2014): Udział Windowsa XP w polskim internecie według Gemiusa w 2014 roku",
+          "url": "https://crn.pl/aktualnosci/windows-9-moze-byc-za-darmo/",
+          "note": "Spadek udziału XP z 23,4% w marcu 2014 roku do 18,1% w sierpniu 2014 roku."
+        },
+        {
+          "title": "Dobreprogramy.pl: Statystyki pobrań Windows Movie Maker 2.6 (3 578 127 pobrań)",
+          "url": "https://www.dobreprogramy.pl/windows-movie-maker,program,windows,6628216761321089",
+          "note": "Liczba pobrań wersji 2.6 w Polsce oraz archiwalne komentarze użytkowników m.in. o projektach MSWMM."
+        },
+        {
+          "title": "Dobreprogramy.pl: Statystyki pobrań Windows Live Essentials (114 081 pobrań)",
+          "url": "https://www.dobreprogramy.pl/windows-live-essentials,program,windows,6628226942117505",
+          "note": "Porównanie popularności pakietu Windows Live Essentials z klasycznym Movie Makerem 2.6."
+        },
+        {
+          "title": "Narodowy Bank Polski (API api.nbp.pl): Oficjalne kursy średnie USD/PLN (Tabele A z 15.04.2004, 09.11.2017 i 09.03.2022)",
+          "note": "Podstawa przeliczenia historycznych cen w dolarach (HyperCam 2, fałszywy instalator z 2017 roku oraz cennik Clipchampa z marca 2022 roku)."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalne testy, recenzje i artykuły branżowe",
+      "items": [
+        {
+          "title": "Low End Mac (Dan Knight, 6 października 1999): „New iMacs Announced”",
+          "url": "https://lowendmac.com/1999/new-imacs-announced/",
+          "note": "Specyfikacja iMaca DV (400 MHz G3, 2 porty FireWire, 1299 USD) z dołączonym oprogramowaniem iMovie."
+        },
+        {
+          "title": "Manifest Technology (Douglas Dixon, luty 2001): „Windows Movie Maker: Microsoft's Video Editor for Windows Me”",
+          "url": "https://www.manifest-tech.com/media_pc/movie_maker.htm",
+          "note": "Szczegółowy test wersji 1.0: brak napisów i przejść, przystawka USB Dazzle EmMe, eksport wyłącznie do ASF i kalkulator czasów pobierania przez modem."
+        },
+        {
+          "title": "Legacy Update (archiwum Microsoft Download Center): Windows Movie Maker 2.6 (6 kwietnia 2007)",
+          "url": "https://legacyupdate.net/download-center/download/34/windows-movie-maker-2.6",
+          "note": "Oficjalny opis ratunkowej wersji 2.6 (4,93 MB) dla użytkowników Windows Vista bez sprzętowej akceleracji karty graficznej."
+        },
+        {
+          "title": "TechRadar (1 marca 2008): Recenzja Microsoft Windows Movie Maker HD (wersja 6.0)",
+          "url": "https://www.techradar.com/reviews/pc-mac/software/graphics-and-media-software/video-editing-software/microsoft-windows-movie-maker-hd-283507/review",
+          "note": "Wymóg Pixel Shader 2.0, brak obsługi HD w edycji Vista Business oraz brak bezpośredniego eksportu na YouTube."
+        },
+        {
+          "title": "PCWorld (Jared Newman, 19 sierpnia 2009): „Windows Live Movie Maker: Slideshows for the Simpleton”",
+          "url": "https://www.pcworld.com/article/525012/windows_live_movie_maker_slideshows_for_the_simpleton.html",
+          "note": "Krytyczna recenzja przebudowanego interfejsu ze wstążką Ribbon i porównania do prostych programów do pokazów slajdów."
+        },
+        {
+          "title": "Spider's Web (9 stycznia 2017): Polska reakcja na koniec Windows Movie Makera",
+          "url": "https://spidersweb.pl/2017/01/pobierz-windows-movie-maker.html",
+          "note": "Podsumowanie wygaszenia pakietu Windows Essentials i braku bezpośredniego następcy."
+        },
+        {
+          "title": "WP Tech (15 listopada 2017): „Uważaj na fałszywy program Microsoftu. Znajdziesz go w wyszukiwarce”",
+          "url": "https://tech.wp.pl/uwazaj-na-falszywy-program-microsoftu-znajdziesz-go-w-wyszukiwarce,6187960329488513a",
+          "note": "Polskie ostrzeżenie przed fałszywym instalatorem Windows Movie Makera po raporcie ESET."
+        },
+        {
+          "title": "Windows Central (Sean Endicott, 29 marca 2022): „Microsoft increases free plan of video editor Clipchamp to include 1080p exports”",
+          "url": "https://www.windowscentral.com/microsoft-increases-free-plan-video-editor-clipchamp-include-1080p-exports",
+          "note": "Kontrowersje wokół limitu 480p w darmowym Clipchampie oraz opłat 9 USD za 720p i 19 USD za 1080p, wraz z cytatem Jeza Cordena."
+        },
+        {
+          "title": "Bazy encyklopedyczne (Wikipedia): Windows Movie Maker, Windows XP, YouTube, HyperCam i Alexander Perls (AudioSwap)",
+          "url": "https://en.wikipedia.org/wiki/Windows_Movie_Maker",
+          "note": "Uzupełniające daty wydań (SP2, HyperCam 2, YouTube AudioSwap z 22 lutego 2007 roku i 009 Sound System) oraz opis formatu plików projektów MSWMM."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne nagrania wideo i klasyki wczesnego YouTube'a",
+      "items": [
+        {
+          "title": "009 Sound System: „Dreamscape” (AudioSwap)",
+          "url": "https://www.youtube.com/watch?v=TKfS5zVfGBc",
+          "meta": "Archiwalny podkład muzyczny · YouTube"
+        },
+        {
+          "title": "Klasyczny poradnik z ery XP: „Old YouTube Tutorial Video With Unregistered HyperCam 2”",
+          "url": "https://www.youtube.com/watch?v=meh384PddVQ",
+          "meta": "Nagranie ekranu z Notatnikiem i HyperCam 2 · YouTube"
+        },
+        {
+          "title": "Archiwalny interfejs Windows Movie Maker XP / Vista (niebieskie plansze tytułowe)",
+          "url": "https://www.youtube.com/watch?v=NyocRQwP9-U",
+          "meta": "Materiał archiwalny · YouTube"
+        },
+        {
+          "title": "Archiwalne wystąpienie Billa Gatesa (prezentacja Windowsa)",
+          "url": "https://www.youtube.com/watch?v=rsdXvmqyNC4",
+          "meta": "Materiał archiwalny · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Zrzuty ekranu, raporty i archiwa oprogramowania",
+      "items": [
+        {
+          "title": "Internal Tech Emails: Korespondencja Billa Gatesa z 15 stycznia 2003 roku",
+          "url": "https://www.techemails.com/p/bill-gates-tries-to-install-movie-maker",
+          "meta": "Cytat i przekład własny na karcie dokumentalnej"
+        },
+        {
+          "title": "ESET WeLiveSecurity: Zrzuty ekranu z raportu o kampanii Win32/Hoax.MovieMaker (2017)",
+          "url": "https://www.welivesecurity.com/2017/11/09/eset-detected-windows-movie-maker-scam-2017/",
+          "meta": "Dokumentacja fałszywego instalatora"
+        },
+        {
+          "title": "Archiwalne interfejsy i dokumentacja: Windows Me (WMM 1.0), Windows XP SP2 (WMM 2.1), Vista (WMM 6.0 / 2.6), Windows Live Movie Maker (2009 / 2012), Clipchamp oraz Microsoft 3D Movie Maker (1995)",
+          "url": "https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+          "meta": "Zrzuty ekranu i materiały archiwalne"
+        }
+      ]
+    }
+  ]
+}

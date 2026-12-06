@@ -328,6 +328,43 @@ def render_episode_page(ep: dict[str, Any]) -> str:
             f"</div>"
         )
 
+    montage_credits = ep.get("montageCredits") or []
+    credits_html = ""
+    if montage_credits:
+        total_credits = sum(len(g.get("items", [])) for g in montage_credits)
+        c_groups = []
+        for grp in montage_credits:
+            g_title = esc(grp.get("category", "Materiały"))
+            c_rows = []
+            for it in grp.get("items", []):
+                label = esc(it.get("title", ""))
+                url = (it.get("url") or "").strip()
+                meta = esc(it.get("meta", ""))
+                if url:
+                    label_html = f'<a class="source-title" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{label}</a>'
+                else:
+                    label_html = f"<span>{label}</span>"
+                meta_html = f'<span class="credits-meta">{meta}</span>' if meta else ""
+                c_rows.append(f'<li class="credits-item">{label_html}{meta_html}</li>')
+            c_groups.append(
+                f'<div class="credits-group">'
+                f"<h4>{g_title}</h4>"
+                f'<ul class="credits-list">{"".join(c_rows)}</ul>'
+                f"</div>"
+            )
+        credits_html = f"""<section class="section-block">
+  <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">{total_credits}</span></h2>
+  <details class="credits-details" open>
+    <summary class="credits-summary">
+      <span>Archiwa wideo, fragmenty utworów i okładki</span>
+      <span class="credits-chevron">▼</span>
+    </summary>
+    <div class="credits-body">
+      {"".join(c_groups)}
+    </div>
+  </details>
+</section>"""
+
     yt_watch_btn = (
         f'<a class="btn-ghost" href="https://youtu.be/{esc(yt_id)}" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>'
         if yt_id
@@ -370,6 +407,7 @@ if (copyBtn) {
   <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">{counter - 1}</span></h2>
   {"".join(groups_html)}
 </section>
+{credits_html}
 {copy_script}"""
 
     return render_shell(

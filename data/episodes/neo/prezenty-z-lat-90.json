@@ -1,0 +1,143 @@
+{
+  "channel": "neo",
+  "slug": "prezenty-z-lat-90",
+  "title": "Wszystkie nasze prezenty z lat 90. były podrobione. Oto powód",
+  "publishedAt": "2026-11-27",
+  "youtubeId": "jz2pjyXvFrc",
+  "summary": [
+    "W 1996 roku oficjalne PlayStation kosztowało w Polsce 1399 zł, a średnia pensja wynosiła 873 zł. Luka w ustawie o prawie autorskim z 1952 roku oraz zderzenie zachodnich cen z polskimi zarobkami sprawiły, że pod polskimi choinkami królowały tajwańskie klony, Eurobusiness, konsolki Brick Game i bazarowe kopie.",
+    "Poniżej znajduje się zestawienie aktów prawnych, obwieszczeń GUS, raportów CBOS, publikacji branżowych oraz materiałów wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Akty prawne i obwieszczenia urzędowe",
+      "items": [
+        {
+          "title": "Ustawa z dnia 10 lipca 1952 r. o prawie autorskim (Dz.U. 1952 nr 34 poz. 234)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1952/234/text.html",
+          "note": "Przepisy obowiązujące do 23 maja 1994 roku, które nie uwzględniały programów komputerowych w katalogu utworów chronionych."
+        },
+        {
+          "title": "Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz.U. 1994 nr 24 poz. 83)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text.html",
+          "note": "Ustawa obejmująca ochroną programy komputerowe (Rozdział 7), która weszła w życie 23 maja 1994 roku."
+        },
+        {
+          "title": "Monitor Polski (M.P. z 1993 r. Nr 6, poz. 25): Przeciętne wynagrodzenie miesięczne w 1992 roku",
+          "note": "Oficjalny komunikat GUS: 2935 tys. starych zł w całym 1992 roku oraz 3518 tys. starych zł w IV kwartale 1992 roku."
+        },
+        {
+          "title": "Monitor Polski (M.P. z 1994 r. Nr 10, poz. 82): Przeciętne wynagrodzenie miesięczne w 1993 roku",
+          "note": "Oficjalny komunikat GUS: 3995 tys. starych zł w całym 1993 roku oraz 4513 tys. starych zł w IV kwartale 1993 roku."
+        },
+        {
+          "title": "Monitor Polski (M.P. z 1997 r. Nr 9, poz. 72): Przeciętne wynagrodzenie miesięczne w 1996 roku",
+          "note": "Oficjalny komunikat GUS: 873,00 zł w 1996 roku (985,32 zł w IV kwartale 1996 roku)."
+        },
+        {
+          "title": "Monitor Polski (M.P. z 1998 r. Nr 5, poz. 93): Przeciętne wynagrodzenie miesięczne w 1997 roku",
+          "note": "Oficjalny komunikat GUS: 1061,93 zł w 1997 roku (1182,77 zł w IV kwartale 1997 roku)."
+        },
+        {
+          "title": "Monitor Polski (M.P. z 2026 r. poz. 192): Przeciętne wynagrodzenie w gospodarce narodowej w 2025 roku",
+          "note": "Oficjalny komunikat GUS: 8903,56 zł w 2025 roku (punkt odniesienia do współczesnych zarobków)."
+        },
+        {
+          "title": "Zakład Ubezpieczeń Społecznych: Wskaźniki minimalnego i przeciętnego wynagrodzenia (2026)",
+          "url": "https://www.zus.pl/baza-wiedzy/skladki-wskazniki-odsetki/wskazniki/minimalne-i-przecietne-wynagrodzenie",
+          "note": "Minimalne wynagrodzenie od 1 stycznia 2026 roku (4806 zł) oraz przeciętne wynagrodzenie w I i II kwartale 2026 roku."
+        }
+      ]
+    },
+    {
+      "category": "Badania społeczne CBOS",
+      "items": [
+        {
+          "title": "CBOS (BS/216/2002, grudzień 2002, K_216_02.PDF): „Prezenty pod choinkę, o jakich marzymy, a jakich nie chcemy”",
+          "note": "Badanie oczekiwań prezentowych Polaków oraz roli reklam sieci handlowych."
+        },
+        {
+          "title": "CBOS (BS/15/2004, styczeń 2004, K_015_04.PDF): „Materialne aspekty minionych świąt, gratyfikacje i wydatki”",
+          "note": "Porównanie wydatków na prezenty gwiazdkowe: 271 zł w 1998 roku i 290 zł w 2003 roku oraz wydatków na świąteczny stół."
+        },
+        {
+          "title": "CBOS (BS/197/2004, grudzień 2004, K_197_04.PDF): „Prezenty pod choinkę”",
+          "note": "Planowane budżety prezentowe (średnio 253,78 zł; 62% badanych do 200 zł), udział gier i sprzętu (2%) oraz popularność sztucznej choinki w latach 1992 do 2004."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły techniczne, historia gier i bazy źródłowe",
+      "items": [
+        {
+          "title": "Gavin Dodd (Insomniac Games), Gamasutra / Game Developer Magazine (17 października 2001): „Keeping the Pirates at Bay: Implementing Crack Protection for Spyro: Year of the Dragon”",
+          "note": "Szczegółowy opis czterowarstwowej ochrony antypirackiej w grze Spyro: Year of the Dragon na PlayStation 1, sum kontrolnych CRC i reakcji grup crackerskich (archiwum Wayback Machine)."
+        },
+        {
+          "title": "Strefa PSX: „Początki PlayStation w Polsce. Jak to się zaczęło?”",
+          "url": "https://strefapsx.pl/poczatki-playstation-polska-1996/",
+          "note": "Wejście pierwszego dystrybutora Lanser z Elbląga w styczniu 1996 roku (cena 1599 zł, gry 219 do 249 zł) oraz start Sony Poland 1 czerwca 1996 roku (1399 zł)."
+        },
+        {
+          "title": "Strefa PSX: „Czy dzisiaj obchodzimy 30-lecie PlayStation w Polsce?”",
+          "url": "https://strefapsx.pl/30-lecie-playstation-polska/",
+          "note": "Cytaty z archiwalnych numerów czasopism Secret Service (1/96), Gambler (2/96), Top Secret (6/96) i PSX Extreme (3/98)."
+        },
+        {
+          "title": "Strefa PSX: „TOP10 najlepiej sprzedających się gier na PSX w Polsce w latach 97 do 99”",
+          "url": "https://strefapsx.pl/najlepiej-sprzedajace-gry-psx-polska/",
+          "note": "Szacunki sprzedaży konsol PlayStation w Polsce do końca 1997 roku (50 do 70 tys. sztuk) oraz skala piractwa."
+        },
+        {
+          "title": "Wikipedia PL: „Pegasus (konsola)”, „Eurobusiness”, „Game Boy (konsola)”, „Tamagotchi”, „PlayStation” i „Stadion Dziesięciolecia”",
+          "url": "https://pl.wikipedia.org/wiki/Pegasus_(konsola)",
+          "note": "Historia Bobmark International (MT-777DX, kartridż 168 in 1, IQ-502, zyski z lat 1992 i 1993), konferencja Nintendo w Hotelu Sobieski (6 października 1994), Eurobusiness firmy Labo oraz dane o Jarmarku Europa."
+        },
+        {
+          "title": "Wikipedia EN: „PolyStation”, „Famiclone”, „Handheld electronic game”, „Tamagotchi”, „PlayStation (console)” i „Modchip”",
+          "url": "https://en.wikipedia.org/wiki/PolyStation",
+          "note": "Technologia układów NOAC, mechanika Brick Game 9999 in 1, falowanie ścieżki wobble na płytach PS1 oraz działanie modchipów (m.in. MM3)."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Dokumenty urzędowe i raporty pokazane w materiale",
+      "items": [
+        {
+          "title": "Ustawa z 10 lipca 1952 r. (Dz.U. 1952 nr 34 poz. 234) oraz Ustawa z 4 lutego 1994 r. (Dz.U. 1994 nr 24 poz. 83)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text.html",
+          "meta": "Sejm RP · Internetowy System Aktów Prawnych"
+        },
+        {
+          "title": "Obwieszczenia Prezesa GUS w Monitorze Polskim o przeciętnym wynagrodzeniu (1992, 1993, 1996, 1997 i 2025)",
+          "meta": "Monitor Polski"
+        },
+        {
+          "title": "Komunikaty z badań CBOS: BS/216/2002, BS/15/2004 i BS/197/2004",
+          "meta": "Centrum Badania Opinii Społecznej"
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa, sprzęt i gry z epoki",
+      "items": [
+        {
+          "title": "Archiwalne czasopisma o grach i komputerach: „Bajtek”, „Top Secret” (nr 51, 06/1996), „Secret Service” (1/1996), „Gambler” (2/1996), „PSX Extreme” (3/1998)",
+          "url": "https://strefapsx.pl/30-lecie-playstation-polska/",
+          "meta": "Cytaty i materiały archiwalne"
+        },
+        {
+          "title": "Konsole, zabawki i gry planszowe lat 90.: Pegasus MT-777DX i IQ-502, kartridże „168 in 1”, PolyStation, Brick Game „9999 in 1”, Eurobusiness (Labo), Tamagotchi (Bandai) oraz Sony PlayStation 1",
+          "meta": "Materiały archiwalne sprzętu i gier"
+        },
+        {
+          "title": "Fragmenty gry „Spyro: Year of the Dragon” (Insomniac Games, 2000) oraz materiały archiwalne z Jarmarku Europa na Stadionie Dziesięciolecia",
+          "meta": "Cytat ilustracyjny i archiwa epoki"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "channel": "neo",
+  "slug": "windows-xp",
+  "title": "Podłączyłeś Windowsa XP do sieci. Miałeś 10 minut",
+  "publishedAt": "2026-11-25",
+  "youtubeId": "5MsPOS1cdLU",
+  "summary": [
+    "W 2001 roku Windows XP miał być najbardziej niezawodnym domowym systemem Microsoftu, ale wyłączona domyślnie zapora sieciowa sprawiła, że niezałatany komputer podpięty wprost do internetu potrafił zostać przejęty bez jednego kliknięcia. Dopiero epidemie robaków Blaster i Sasser wymusiły operację ratunkową Service Pack 2.",
+    "Poniżej znajduje się zestawienie biuletynów bezpieczeństwa, dokumentów, raportów, eksperymentów oraz materiałów wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty pierwotne i biuletyny bezpieczeństwa",
+      "items": [
+        {
+          "title": "WIRED (17 stycznia 2002): Pełny tekst listu Billa Gatesa „Trustworthy computing” (15 stycznia 2002, 17:22)",
+          "url": "https://www.wired.com/2002/01/bill-gates-trustworthy-computing/",
+          "note": "Przełomowa korespondencja do wszystkich pracowników Microsoftu nakazująca priorytet bezpieczeństwa nad nowymi funkcjami."
+        },
+        {
+          "title": "Microsoft Security Bulletin MS03-026 (16 lipca 2003, aktualizacja 10 września 2003)",
+          "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2003/ms03-026",
+          "note": "Oficjalny biuletyn dotyczący luki DCOM RPC (CVE-2003-0352) wykorzystanej później przez robaka Blaster oraz podziękowanie dla poznańskiej grupy Last Stage of Delirium."
+        },
+        {
+          "title": "Microsoft Security Bulletin MS04-011 (13 kwietnia 2004)",
+          "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2004/ms04-011",
+          "note": "Oficjalny biuletyn dotyczący luki w usłudze LSASS (CVE-2003-0533), wykorzystanej 16 dni później przez robaka Sasser, wraz z instrukcją ręcznego włączania zapory ICF."
+        },
+        {
+          "title": "SANS Internet Storm Center Diary #4721 (Lorna Hutcheson, 13 lipca 2008): „Survival Time on the Internet”",
+          "url": "https://isc.sans.edu/diary/Survival+Time+on+the+Internet/4721",
+          "note": "Analiza czasu przetrwania niezałatanego systemu Windows podłączonego bezpośrednio do sieci (około 4 minut w 2008 roku)."
+        }
+      ]
+    },
+    {
+      "category": "Eksperymenty i materiały wideo",
+      "items": [
+        {
+          "title": "Eric Parker (12 maja 2024): „What happens if you connect Windows XP to the Internet in 2024?”",
+          "url": "https://www.youtube.com/watch?v=6uSVVCmOH5w",
+          "note": "Eksperyment bezpośredniego podłączenia niechronionego Windowsa XP do publicznego internetu (infekcja procesem conhoz.exe po 10 minutach) oraz test porównawczy na Windows 7 (10 godzin bez infekcji)."
+        },
+        {
+          "title": "LGR (23 października 2026): „Windows XP 25 Years Later! An LGR Retrospective”",
+          "url": "https://www.youtube.com/watch?v=GAv1EwoRnec",
+          "note": "Materiał referencyjny zestawiony z historią kryzysu bezpieczeństwa z lat 2001 do 2004."
+        }
+      ]
+    },
+    {
+      "category": "Bazy encyklopedyczne i opracowania historyczne",
+      "items": [
+        {
+          "title": "Wikipedia EN: „Blaster (computer worm)” oraz „Sasser (computer worm)”",
+          "url": "https://en.wikipedia.org/wiki/Blaster_(computer_worm)",
+          "note": "Kalendarium epidemii Blastera (sierpień 2003, Jeffrey Lee Parson, ukryte wiadomości w msblast.exe) oraz Sassera (kwiecień 2004, Sven Jaschan, zakłócenia w AFP, Delta Air Lines, Sampo Bank i szpitalu w Lund)."
+        },
+        {
+          "title": "Wikipedia EN / PL: „Windows XP”, „Windows Firewall” oraz „User Account Control”",
+          "url": "https://en.wikipedia.org/wiki/Windows_XP",
+          "note": "Szczegóły domyślnie wyłączonej zapory ICF, okna podatności przy nawiązywaniu połączenia, operacji Service Pack 2 (kryptonim Springboard), SP3 (1174 poprawki) oraz awaryjnych łatek po końcu wsparcia."
+        },
+        {
+          "title": "Wikipedia EN: „Development of Windows Vista” oraz „Microsoft Security Development Lifecycle”",
+          "url": "https://en.wikipedia.org/wiki/Development_of_Windows_Vista",
+          "note": "Reset projektu Longhorn z 26 sierpnia 2004 roku, cytat Jima Allchina z The Wall Street Journal oraz powstanie procesu Microsoft SDL po Security Push."
+        },
+        {
+          "title": "Wikipedia PL: „Last Stage of Delirium”",
+          "url": "https://pl.wikipedia.org/wiki/Last_Stage_of_Delirium",
+          "note": "Sylwetki czterech badaczy z Poznania (Michał Chmielewski, Sergiusz Fonrobert, Adam Gowdiak i Tomasz Ostwald), zgłoszenie błędu Microsoftowi w czerwcu 2003 roku i wstrzymanie publikacji szczegółów do wydania łatki."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Materiały wideo i eksperymenty (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Eric Parker: „What happens if you connect Windows XP to the Internet in 2024?”",
+          "url": "https://www.youtube.com/watch?v=6uSVVCmOH5w",
+          "meta": "2024 · YouTube"
+        },
+        {
+          "title": "LGR: „Windows XP 25 Years Later! An LGR Retrospective”",
+          "url": "https://www.youtube.com/watch?v=GAv1EwoRnec",
+          "meta": "2026 · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Dokumenty i zrzuty ekranu systemów z epoki",
+      "items": [
+        {
+          "title": "List Billa Gatesa „Trustworthy computing” (15 stycznia 2002)",
+          "url": "https://www.wired.com/2002/01/bill-gates-trustworthy-computing/",
+          "meta": "Archiwum WIRED"
+        },
+        {
+          "title": "Biuletyny bezpieczeństwa Microsoft Security Bulletin MS03-026 (2003) oraz MS04-011 (2004)",
+          "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2003/ms03-026",
+          "meta": "Microsoft Learn"
+        },
+        {
+          "title": "SANS Internet Storm Center Diary #4721 (2008)",
+          "url": "https://isc.sans.edu/diary/Survival+Time+on+the+Internet/4721",
+          "meta": "SANS ISC"
+        },
+        {
+          "title": "Zrzuty ekranu Windows XP (2001), okna odliczania „Zamykanie systemu” (NT AUTHORITY\\SYSTEM), Centrum zabezpieczeń Windows XP SP2 oraz nośników instalacyjnych",
+          "meta": "Archiwalne materiały systemowe"
+        }
+      ]
+    }
+  ]
+}
