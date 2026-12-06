@@ -17,24 +17,24 @@ CHANNELS: dict[str, dict[str, str]] = {
     "kurtyna": {
         "name": "Kurtyna",
         "full_name": "Kurtyna: historie zza sceny",
-        "color": "#ec4899",
-        "rgb": "236, 72, 153",
+        "color": "#dc2626",
+        "rgb": "220, 38, 38",
         "youtube": "https://www.youtube.com/@kurtynamuzyka",
         "desc": "Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna.",
     },
     "neo": {
         "name": "Neostradamus 2000",
         "full_name": "Neostradamus 2000",
-        "color": "#3b82f6",
-        "rgb": "59, 130, 246",
+        "color": "#10b981",
+        "rgb": "16, 185, 129",
         "youtube": "https://www.youtube.com/@neostradamus2000",
         "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus 2000.",
     },
     "katastrofa": {
         "name": "Przepis Na Katastrofę",
         "full_name": "Przepis Na Katastrofę",
-        "color": "#ef4444",
-        "rgb": "239, 68, 68",
+        "color": "#f59e0b",
+        "rgb": "245, 158, 11",
         "youtube": "https://www.youtube.com/@Przepis_Na_Katastrofe",
         "desc": "Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.",
     },
@@ -109,8 +109,8 @@ def render_shell(
     title: str,
     description: str,
     body_html: str,
-    accent: str = "#ec4899",
-    accent_rgb: str = "236, 72, 153",
+    accent: str = "#dc2626",
+    accent_rgb: str = "220, 38, 38",
     active_channel: str | None = None,
     canonical_path: str = "/",
     container_class: str = "container",
@@ -193,8 +193,8 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
         eyebrow = "Archiwum bibliografii"
         heading = "Źródła i materiały do odcinków"
         subtitle = "Książki, archiwa, kroniki filmowe, raporty techniczne oraz sprostowania do materiałów z kanałów Kurtyna, Neostradamus 2000 i Przepis Na Katastrofę."
-        accent = "#ec4899"
-        accent_rgb = "236, 72, 153"
+        accent = "#dc2626"
+        accent_rgb = "220, 38, 38"
         canonical_path = "/"
         page_title = "Źródła odcinków (zrodla.nos.com.pl)"
         tiles = []
