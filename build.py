@@ -30,6 +30,14 @@ CHANNELS: dict[str, dict[str, str]] = {
         "youtube": "https://www.youtube.com/@neostradamus2000",
         "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus 2000.",
     },
+    "katastrofa": {
+        "name": "Przepis Na Katastrofę",
+        "full_name": "Przepis Na Katastrofę",
+        "color": "#ef4444",
+        "rgb": "239, 68, 68",
+        "youtube": "https://www.youtube.com/@Przepis_Na_Katastrofe",
+        "desc": "Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.",
+    },
 }
 
 
@@ -132,7 +140,7 @@ def render_shell(
   </main>
   <footer class="footer">
     <span>Archiwum źródeł i bibliografii (zrodla.nos.com.pl)</span>
-    <span>Kurtyna oraz Neostradamus 2000</span>
+    <span>Kurtyna, Neostradamus 2000 oraz Przepis Na Katastrofę</span>
   </footer>
 </body>
 </html>
@@ -184,7 +192,7 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
         filtered = episodes
         eyebrow = "Archiwum bibliografii"
         heading = "Źródła i materiały do odcinków"
-        subtitle = "Książki, archiwa, kroniki filmowe, raporty oraz sprostowania do materiałów z kanałów Kurtyna i Neostradamus 2000."
+        subtitle = "Książki, archiwa, kroniki filmowe, raporty techniczne oraz sprostowania do materiałów z kanałów Kurtyna, Neostradamus 2000 i Przepis Na Katastrofę."
         accent = "#ec4899"
         accent_rgb = "236, 72, 153"
         canonical_path = "/"
