@@ -1,0 +1,165 @@
+{
+  "channel": "neo",
+  "slug": "cd-action",
+  "title": "Jak płyta za 15 zł zabiła polską prasę o grach",
+  "publishedAt": "2026-12-06",
+  "youtubeId": "",
+  "summary": [
+    "1 kwietnia 1996 roku mała wrocławska redakcja bez korekty wypuściła pierwszy numer CD Action z obowiązkową płytą CD na okładce. Cztery lata później pismo osiągnęło nakład 200 tysięcy egzemplarzy, wyprzedziło warszawskich gigantów i stało się polskim Steamem na kilka lat przed platformą Valve.",
+    "Poniżej znajduje się zestawienie źródeł prasowych, monografii, wywiadów wideo, danych rynkowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Monografie historyczne polskiej prasy komputerowej",
+      "items": [
+        {
+          "title": "Zapach Papieru: Monografia magazynu CD Action (1996 do 2026)",
+          "url": "https://zapach-papieru.pl/index.php/cd-action/",
+          "note": "Tabela nakładów, objętości, wydawców (Silver Shark, Future Network, Bauer, Gaming Tech Esports Media), adresów redakcji (Tęczowa 25, Sukiennice 6) oraz kalendarium pełnych wersji gier."
+        },
+        {
+          "title": "Zapach Papieru: Monografia magazynu Top Secret (1990 do 1996 i 2002 do 2003)",
+          "url": "https://zapach-papieru.pl/index.php/top-secret/",
+          "note": "Nakłady Spółdzielni Bajtek, upadek Agrobanku, zamknięcie na 54. numerze oraz nieudana reaktywacja Axel Springer Polska w 2002 roku (113 tys. nakładu, ok. 40 tys. sprzedaży)."
+        },
+        {
+          "title": "Zapach Papieru: Monografia magazynu Secret Service (1993 do 2001)",
+          "url": "https://zapach-papieru.pl/index.php/secret-service/",
+          "note": "Pierwsza płyta CD w grudniu 1995 roku, rekord 170 tys. nakładu w 1997 roku, rozłam i nazwa New S Service oraz zamknięcie tytułu w grudniu 2001 roku przed 96. numerem."
+        },
+        {
+          "title": "Zapach Papieru: Monografia magazynu Gambler (1993 do 1999)",
+          "url": "https://zapach-papieru.pl/index.php/gambler/",
+          "note": "Profil starszego czytelnika, pierwsze CD jesienią 1996 roku, pierwszy pełniak w kwietniu 1998 roku (Battlecruiser 3000) oraz zamknięcie tytułu przez grupę WEKA w listopadzie 1999 roku."
+        },
+        {
+          "title": "Zapach Papieru: Monografia magazynu Reset (1997 do 2001)",
+          "url": "https://zapach-papieru.pl/index.php/reset/",
+          "note": "Start w maju 1997 roku za 3,50 zł, spadek sprzedaży z 40 do 28 tys. w 1998 roku, reklamy karmy dla ryb i keczupu, spóźniony debiut pełnej wersji SWAT 2 i koniec w 2001 roku."
+        }
+      ]
+    },
+    {
+      "category": "Wywiady, wspomnienia redakcji i kulisy branży",
+      "items": [
+        {
+          "title": "GRY OnLine: Wywiad z Piotrem Pieńkowskim (Świat Gier Komputerowych), „Jestem graczem z natury, część 2”",
+          "url": "https://www.gry-online.pl/opinie/jestem-graczem-z-natury-czesc-2/z079",
+          "note": "Kulisy ultimatum dystrybutorów i porozumienia z września 1999 roku, bojkotu narady wydawców, złamania paktu w grudniu 1999 roku oraz startu serii eXtra Gra CD Projektu za 29,90 zł."
+        },
+        {
+          "title": "CD Action (28 listopada 2026): Wspomnienia z numeru 06/1996",
+          "url": "https://cdaction.pl/retro/jak-30-lat-temu-pisalem-w-cd-action-o-grze-ktora-wspoltworzylem-sprawdzamy-cd-action-06-1996/",
+          "note": "Historia braku korekty na starcie, błędów „Oxfordzka” i „OKSWORDZKA” oraz zmiany tytułu „Strzaskana stal” na „ŻELAZO”."
+        },
+        {
+          "title": "CD Action: Pierwsze Action Redaction w historii CDA (numer 04/1996)",
+          "url": "https://cdaction.pl/retro/pierwsze-action-redaction-w-historii-cda-sprawdzamy-cd-action-04-1996/",
+          "note": "Potwierdzenie debiutu rubryki Action Redaction w czwartym numerze pisma z września 1996 roku."
+        },
+        {
+          "title": "CD Action: Reprint pierwszego numeru z 1 kwietnia 1996 roku",
+          "url": "https://cdaction.pl/newsy/robimy-reprint-pierwszego-numeru-cd-action-premiera-na-naszym-expo/",
+          "note": "Zawartość debiutanckiego wydania i hasło powitalne z 1 kwietnia 1996 roku."
+        },
+        {
+          "title": "CD Action (30 lat CDA): Najważniejsze wydarzenia z 2004 roku",
+          "url": "https://cdaction.pl/retro/moj-ulubiony-numer-cd-action-w-historii-warcraft-2-i-deus-ex-jako-hitowe-pelniaki-i-ah-shit-here-we-go-again-wspominamy-najwazniejsze-wydarzenia-z-2004-roku-30-lat-cda/",
+          "note": "Przejście na 4 płyty CD i wydanie DVD (19,99 zł), numer 100 z Warcraft II i Deus Ex oraz czysta płyta CD dla antyfanów."
+        },
+        {
+          "title": "CD Action (30 lat CDA): Najważniejsze wydarzenia z 2005 roku",
+          "url": "https://cdaction.pl/retro/pierwsza-okladka-cd-action-z-wiedzminem-wielka-znizka-cen-magazynu-i-najlepsza-drugowojenna-strzelanka-w-historii-przypominamy-najwazniejsze-wydarzenia-z-2005-roku-30-lat-cda/",
+          "note": "Numer specjalny z 5 CD, pierwsza okładka z Geraltem w czerwcu 2005, akcja Cena Czyni Cuda (14,99 zł), DVD 8,7 GB, odbicie nakładu do niemal 148 tys. oraz próba wejścia do Czech."
+        },
+        {
+          "title": "CD Action (kwiecień 2026): Fragment autobiografii Jerzego „Smugglera” Poprawy „Nie podoba się, to nie kupuj”",
+          "url": "https://cdaction.pl/newsy/smuggler-nie-podoba-sie-to-nie-kupuj-przeczytaj-fragment-ksiazki-poswiecony-pracy-w-cd-action/",
+          "note": "Nagły awans na zastępcę naczelnego w 1997 roku, przyjście Zbigniewa Bańskiego na korektę oraz papierowa makieta A3 z karteczkami samoprzylepnymi."
+        }
+      ]
+    },
+    {
+      "category": "Dane rynkowe, kryzys w Bauerze, Beesfund i powrót z grudnia 2026",
+      "items": [
+        {
+          "title": "Wirtualne Media (sierpień 2018): CD Action bez płyty i ze zdrapką na Steam",
+          "url": "https://www.wirtualnemedia.pl/cd-action-tansze-bez-plyty-zdrapka-z-kodem-do-gier-na-steamie,7171241700898433a",
+          "note": "Szczegóły numeru 286 z 28 sierpnia 2018 roku, zdrapki na 130. stronie (Ultra Street Fighter 4), obniżki ceny z 17,99 zł do 9,99 zł oraz danych sprzedaży ZKDP."
+        },
+        {
+          "title": "Polygamia (maj 2020): Kulisy upadku CD Action w Wydawnictwie Bauer",
+          "url": "https://polygamia.pl/kulisy-upadku-cd-action-byli-pracownicy-wskazuja-co-poszlo-nie-tak,6562516057204865a",
+          "note": "Relacje byłych i obecnych pracowników o blokowaniu inwestycji cyfrowych, cięciu formatu („2 centymetry jedziemy w dół”), badaniach z 2018 roku, nagrodzie Hit Bauera 2019, sporze ze Zbigniewem Bańskim i wypowiedzeniach z kwietnia 2020 roku."
+        },
+        {
+          "title": "Wirtualne Media (wrzesień 2020): Przejęcie przez Fantasyexpo i emisja akcji GTEM S.A.",
+          "url": "https://www.wirtualnemedia.pl/gtem-sa-sprzedaje-akcje-chce-rozwijac-cd-action-i-pc-format-ponad-1-24-mln-zl-na-serwisy-internetowe-i-studio-wideo-cd-action-cena-gdzie-kupic,7170482361894529a",
+          "note": "Informacje o zakupie praw za nieujawnioną kwotę, powołaniu spółki Gaming Tech Esports Media oraz wynikach sprzedaży ZKDP za 2018 rok (54 398 egz.)."
+        },
+        {
+          "title": "Crowdnews (2020): Podsumowanie emisji akcji CD Action na platformie Beesfund",
+          "url": "https://crowdnews.pl/wiadomosci/wszystkie-akcje-cd-action-sprzedane/",
+          "note": "Dokładne wyniki zbiórki: 1 851 855 akcji po 67 groszy, 2393 inwestorów, 1 243 066,41 zł zebranego kapitału i średnia wpłata 519 zł."
+        },
+        {
+          "title": "CD Action (3 grudnia 2026): Powrót do cyklu dwumiesięcznego i likwidacja Prenumeraty Premium",
+          "url": "https://cdaction.pl/newsy/cd-action-co-dwa-miesiace/",
+          "note": "Oficjalne ogłoszenie powrotu do dwumiesięcznika (12 wydań drukowanych rocznie: 6 głównych, 2 Retro i 4 specjalne) oraz rezygnacji z prenumeraty z kodami na gry."
+        },
+        {
+          "title": "Sklep CD Action: Karta numeru 01/2027 (premiera 10 grudnia 2026)",
+          "url": "https://sklep.cdaction.pl/shop/cd-action-01-2027/",
+          "note": "Cena 35 zł, data premiery, objętość, 6 stron Action Redaction i felieton Jerzego „Smugglera” Poprawy."
+        },
+        {
+          "title": "Główny Urząd Statystyczny: Przeciętne miesięczne wynagrodzenie brutto w Polsce (1996 i 1999)",
+          "note": "Dane porównawcze siły nabywczej: 873,00 zł brutto w 1996 roku oraz 1706,74 zł brutto w 1999 roku."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Nagrania wideo i wywiady źródłowe (YouTube)",
+      "items": [
+        {
+          "title": "CD Action Air Podcast (2026): SMUGGLER. Rozmowa z Jerzym Poprawą",
+          "url": "https://www.youtube.com/watch?v=1-Q5j3Y-wTY",
+          "meta": "Wywiad z Jerzym Poprawą o pseudonimach, ksywce Lifter, IRC i Action Redaction · YouTube"
+        },
+        {
+          "title": "Gram.pl (2008): Wycieczka do redakcji CD Action w 2008 roku",
+          "url": "https://www.youtube.com/watch?v=YYMFqHqlQ44",
+          "meta": "Archiwalne nagranie z Sukiennic 6 i wypowiedź o braku wersji bez płyty · YouTube"
+        },
+        {
+          "title": "MrJediTV (2010): CD Action, Jubileusz 14 lecia",
+          "url": "https://www.youtube.com/watch?v=40_yXncfPNQ",
+          "meta": "Archiwalny film z redakcji i kadr z pustym krzesłem Smugglera · YouTube"
+        },
+        {
+          "title": "Valentine QWERTY (2026): CD Action Expo 2026, Smuggler i Pegaz o przyszłości prasy",
+          "url": "https://www.youtube.com/watch?v=kn9Xroqs8GM",
+          "meta": "Nagranie z panelu podczas CD Action Expo w Łodzi · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Skany okładek, artykułów i materiały prasowe",
+      "items": [
+        {
+          "title": "Zapach Papieru: Archiwalne skany okładek CD Action, Top Secret, Secret Service, Gambler i Reset",
+          "url": "https://zapach-papieru.pl/index.php/cd-action/",
+          "meta": "Archiwum polskiej prasy komputerowej"
+        },
+        {
+          "title": "CD Action: Archiwalne artykuły rocznicowe z serii 30 lat CDA oraz zapowiedź numeru 01/2027",
+          "url": "https://cdaction.pl/newsy/cd-action-co-dwa-miesiace/",
+          "meta": "Skany archiwalnych stron i oficjalne komunikaty redakcji"
+        }
+      ]
+    }
+  ]
+}
