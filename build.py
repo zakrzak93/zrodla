@@ -7,6 +7,7 @@ import html
 import json
 import pathlib
 from typing import Any
+from urllib.parse import urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data" / "episodes"
@@ -17,21 +18,48 @@ CHANNELS: dict[str, dict[str, str]] = {
         "name": "Kurtyna",
         "full_name": "Kurtyna: historie zza sceny",
         "color": "#ec4899",
+        "rgb": "236, 72, 153",
         "youtube": "https://www.youtube.com/@kurtynamuzyka",
-        "desc": "Bibliografia, książki, archiwa i źródła wykorzystane w odcinkach kanału Kurtyna.",
+        "desc": "Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna.",
     },
     "neo": {
         "name": "Neostradamus 2000",
         "full_name": "Neostradamus 2000",
         "color": "#3b82f6",
+        "rgb": "59, 130, 246",
         "youtube": "https://www.youtube.com/@neostradamus2000",
-        "desc": "Dokumenty, raporty, archiwalna prasa i źródła wykorzystane w odcinkach Neostradamus 2000.",
+        "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus 2000.",
     },
 }
 
 
 def esc(value: str) -> str:
     return html.escape(value or "", quote=True)
+
+
+def extract_domain(url: str) -> str:
+    if not url:
+        return ""
+    host = urlparse(url).netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    return host
+
+
+def plural_sources(n: int) -> str:
+    if n == 1:
+        return "1 źródło"
+    if 2 <= n % 10 <= 4 and not (12 <= n % 100 <= 14):
+        return f"{n} źródła"
+    return f"{n} źródeł"
+
+
+def plural_episodes(n: int) -> str:
+    if n == 1:
+        return "1 odcinek"
+    if 2 <= n % 10 <= 4 and not (12 <= n % 100 <= 14):
+        return f"{n} odcinki"
+    return f"{n} odcinków"
 
 
 def load_episodes() -> list[dict[str, Any]]:
@@ -52,10 +80,16 @@ def render_nav(active_channel: str | None = None) -> str:
     for code, ch in CHANNELS.items():
         cls = " active" if active_channel == code else ""
         pills.append(f'<a class="nav-pill{cls}" href="/{code}/">{esc(ch["name"])}</a>')
+    brand_icon = (
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '
+        'stroke-linecap="round" stroke-linejoin="round">'
+        '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>'
+        "</svg>"
+    )
     return (
         '<header class="topbar">'
         '<div class="topbar-inner">'
-        '<a class="brand" href="/"><span class="brand-dot"></span>Źródła odcinków</a>'
+        f'<a class="brand" href="/"><span class="brand-mark">{brand_icon}</span>Źródła odcinków</a>'
         f'<nav class="nav-links">{"".join(pills)}</nav>'
         "</div>"
         "</header>"
@@ -67,11 +101,15 @@ def render_shell(
     title: str,
     description: str,
     body_html: str,
-    accent: str = "#e11d48",
+    accent: str = "#ec4899",
+    accent_rgb: str = "236, 72, 153",
     active_channel: str | None = None,
     canonical_path: str = "/",
+    container_class: str = "container",
+    og_image: str = "",
 ) -> str:
     canonical = f"{SITE_URL}{canonical_path}"
+    og_img_tag = f'\n  <meta property="og:image" content="{esc(og_image)}">' if og_image else ""
     return f"""<!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -83,18 +121,18 @@ def render_shell(
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="{esc(canonical)}">
+  <meta property="og:url" content="{esc(canonical)}">{og_img_tag}
   <link rel="stylesheet" href="/assets/style.css">
-  <style>:root {{ --accent: {accent}; }}</style>
+  <style>:root {{ --accent: {accent}; --accent-rgb: {accent_rgb}; }}</style>
 </head>
 <body>
   {render_nav(active_channel)}
-  <main class="container">
+  <main class="{container_class}">
     {body_html}
   </main>
   <footer class="footer">
-    <span>Archiwum źródeł i bibliografii odcinków (zrodla.nos.com.pl)</span>
-    <span>Każdy odcinek zawiera zweryfikowane książki, archiwa i materiały prasowe.</span>
+    <span>Archiwum źródeł i bibliografii (zrodla.nos.com.pl)</span>
+    <span>Kurtyna oraz Neostradamus 2000</span>
   </footer>
 </body>
 </html>
@@ -106,15 +144,27 @@ def render_episode_card(ep: dict[str, Any]) -> str:
     href = f'/{ep["channel"]}/{ep["slug"]}/'
     total_sources = sum(len(g.get("items", [])) for g in ep.get("sources", []))
     excerpt = ep.get("summary", [""])[0]
+    yt_id = ep.get("youtubeId", "").strip()
     search_blob = f'{ep["title"]} {ch["name"]} {ep["slug"]}'.lower()
+
+    thumb_html = ""
+    if yt_id:
+        thumb_url = f"https://i.ytimg.com/vi/{esc(yt_id)}/maxresdefault.jpg"
+        fallback_url = f"https://i.ytimg.com/vi/{esc(yt_id)}/hqdefault.jpg"
+        thumb_html = f"""<div class="card-thumb">
+  <img src="{thumb_url}" onerror="this.onerror=null;this.src='{fallback_url}';" alt="{esc(ep['title'])}" loading="lazy">
+  <div class="card-thumb-overlay"></div>
+  <span class="card-thumb-badge" style="color:{ch['color']}">{esc(ch['name'])}</span>
+  <span class="card-thumb-count">{plural_sources(total_sources)}</span>
+</div>"""
+
     return f"""<a class="episode-card" href="{esc(href)}" data-search="{esc(search_blob)}">
-  <div class="card-meta">
-    <span class="channel-badge" style="color:{ch["color"]}">{esc(ch["name"])}</span>
-    <span>{esc(ep.get("publishedAt", ""))}</span>
-    <span>• {total_sources} źródeł</span>
+  {thumb_html}
+  <div class="card-body">
+    <div class="card-date">{esc(ep.get("publishedAt", ""))}</div>
+    <h2 class="card-title">{esc(ep["title"])}</h2>
+    <p class="card-excerpt">{esc(excerpt)}</p>
   </div>
-  <h2 class="card-title">{esc(ep["title"])}</h2>
-  <p class="card-excerpt">{esc(excerpt)}</p>
 </a>"""
 
 
@@ -122,25 +172,53 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
     if channel_code:
         ch = CHANNELS[channel_code]
         filtered = [e for e in episodes if e["channel"] == channel_code]
+        eyebrow = ch["name"]
         heading = ch["full_name"]
         subtitle = ch["desc"]
         accent = ch["color"]
+        accent_rgb = ch["rgb"]
         canonical_path = f"/{channel_code}/"
         page_title = f'{ch["name"]}: źródła i bibliografia'
+        showcase_html = ""
     else:
         filtered = episodes
-        heading = "Źródła i bibliografia odcinków"
-        subtitle = "Pełne zestawienia książek, archiwów, dokumentów oraz materiałów wykorzystanych w odcinkach YouTube."
-        accent = "#e11d48"
+        eyebrow = "Archiwum bibliografii"
+        heading = "Źródła i materiały do odcinków"
+        subtitle = "Książki, archiwa, kroniki filmowe, raporty oraz sprostowania do materiałów z kanałów Kurtyna i Neostradamus 2000."
+        accent = "#ec4899"
+        accent_rgb = "236, 72, 153"
         canonical_path = "/"
         page_title = "Źródła odcinków (zrodla.nos.com.pl)"
+        tiles = []
+        for code, ch in CHANNELS.items():
+            cnt = sum(1 for e in episodes if e["channel"] == code)
+            tiles.append(
+                f'<a class="channel-tile" href="/{code}/" style="--tile-color:{ch["color"]}">'
+                f'<div class="channel-tile-top">'
+                f'<span class="channel-tile-name">{esc(ch["name"])}</span>'
+                f'<span class="channel-tile-count">{plural_episodes(cnt)}</span>'
+                f"</div>"
+                f'<p class="channel-tile-desc">{esc(ch["desc"])}</p>'
+                f"</a>"
+            )
+        showcase_html = f'<section class="channel-showcase">{"".join(tiles)}</section>'
 
     if filtered:
         cards = "\n".join(render_episode_card(ep) for ep in filtered)
-        list_html = f'<div class="episode-grid" id="episodeGrid">{cards}</div>'
+        list_html = (
+            '<div class="section-heading-row">'
+            f'<span class="section-label">Opublikowane odcinki ({len(filtered)})</span>'
+            "</div>"
+            f'<div class="episode-grid" id="episodeGrid">{cards}</div>'
+        )
     else:
         list_html = '<div class="empty-state">Brak jeszcze opublikowanych list źródeł dla tego kanału. Kolejne odcinki pojawią się tutaj automatycznie.</div>'
 
+    search_icon = (
+        '<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+        'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+        '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>'
+    )
     search_script = """<script>
 const input = document.getElementById('searchInput');
 if (input) {
@@ -155,10 +233,13 @@ if (input) {
 </script>"""
 
     body = f"""<section class="hero">
+  <span class="hero-eyebrow">{esc(eyebrow)}</span>
   <h1>{esc(heading)}</h1>
   <p>{esc(subtitle)}</p>
 </section>
+{showcase_html}
 <div class="search-box">
+  {search_icon}
   <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
 </div>
 {list_html}
@@ -169,6 +250,7 @@ if (input) {
         description=subtitle,
         body_html=body,
         accent=accent,
+        accent_rgb=accent_rgb,
         active_channel=channel_code,
         canonical_path=canonical_path,
     )
@@ -177,10 +259,13 @@ if (input) {
 def render_episode_page(ep: dict[str, Any]) -> str:
     ch = CHANNELS[ep["channel"]]
     yt_id = ep.get("youtubeId", "").strip()
+    og_image = f"https://i.ytimg.com/vi/{yt_id}/maxresdefault.jpg" if yt_id else ""
     video_html = ""
     if yt_id:
-        video_html = f"""<div class="video-wrap">
-  <iframe src="https://www.youtube-nocookie.com/embed/{esc(yt_id)}" title="{esc(ep["title"])}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        video_html = f"""<div class="video-stage">
+  <div class="video-wrap">
+    <iframe src="https://www.youtube-nocookie.com/embed/{esc(yt_id)}" title="{esc(ep['title'])}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  </div>
 </div>"""
 
     summary_html = "".join(f"<p>{esc(p)}</p>" for p in ep.get("summary", []))
@@ -212,51 +297,83 @@ def render_episode_page(ep: dict[str, Any]) -> str:
             title = esc(item.get("title", ""))
             url = item.get("url", "").strip()
             note = item.get("note", "").strip()
+            domain = extract_domain(url)
             if url:
-                content = f'<a class="source-link" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{title}</a>'
+                title_el = f'<a class="source-title" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{title}</a>'
+                domain_el = f'<a class="source-domain" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(domain)} ↗</a>'
             else:
-                content = f"<span>{title}</span>"
-            if note:
-                content += f'<span class="source-note">{esc(note)}</span>'
+                title_el = f'<span class="source-title">{title}</span>'
+                domain_el = ""
+            note_el = f'<span class="source-note">{esc(note)}</span>' if note else ""
             rows.append(
                 f'<li class="source-item">'
-                f'<span class="source-num">[{counter:02d}]</span>'
-                f"<div>{content}</div>"
+                f'<span class="source-num">{counter:02d}</span>'
+                f'<div class="source-main">{title_el}{note_el}</div>'
+                f"{domain_el}"
                 f"</li>"
             )
             counter += 1
         groups_html.append(
             f'<div class="source-group">'
-            f"<h3>{esc(cat)}</h3>"
+            f'<div class="source-group-header"><h3>{esc(cat)}</h3></div>'
             f'<ol class="source-list">{"".join(rows)}</ol>'
             f"</div>"
         )
 
+    yt_watch_btn = (
+        f'<a class="btn-ghost" href="https://youtu.be/{esc(yt_id)}" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>'
+        if yt_id
+        else ""
+    )
+
+    copy_script = """<script>
+const copyBtn = document.getElementById('copyLinkBtn');
+if (copyBtn) {
+  copyBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      copyBtn.textContent = 'Skopiowano link ✓';
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+    } catch {}
+  });
+}
+</script>"""
+
     body = f"""<nav class="breadcrumb">
   <a href="/">Źródła</a>
   <span>/</span>
-  <a href="/{ep["channel"]}/">{esc(ch["name"])}</a>
+  <a href="/{ep['channel']}/">{esc(ch['name'])}</a>
 </nav>
 {video_html}
 <header class="episode-header">
-  <span class="channel-badge" style="color:{ch["color"]}">{esc(ch["name"])}</span>
+  <div class="episode-meta-row">
+    <span class="channel-badge" style="color:{ch['color']}">{esc(ch['name'])}</span>
+    <div class="episode-actions">
+      {yt_watch_btn}
+      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
+    </div>
+  </div>
   <h1>{esc(ep["title"])}</h1>
   <div class="episode-date">Data publikacji: {esc(ep.get("publishedAt", ""))}</div>
   <div class="episode-summary">{summary_html}</div>
 </header>
 {corrections_html}
 <section class="section-block">
-  <h2 class="section-title">Źródła i bibliografia ({counter - 1})</h2>
+  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">{counter - 1}</span></h2>
   {"".join(groups_html)}
-</section>"""
+</section>
+{copy_script}"""
 
     return render_shell(
         title=f'{ep["title"]} | {ch["name"]}',
         description=ep.get("summary", [""])[0],
         body_html=body,
         accent=ch["color"],
+        accent_rgb=ch["rgb"],
         active_channel=ep["channel"],
         canonical_path=f'/{ep["channel"]}/{ep["slug"]}/',
+        container_class="container episode-container",
+        og_image=og_image,
     )
 
 
@@ -278,7 +395,7 @@ def build() -> None:
     not_found = render_shell(
         title="Nie znaleziono strony (404)",
         description="Strona ze źródłami nie istnieje.",
-        body_html='<div class="empty-state"><h1>404</h1><p>Nie znaleziono listy źródeł pod tym adresem.</p><p><a class="source-link" href="/">Wróć do spisu wszystkich odcinków</a></p></div>',
+        body_html='<div class="empty-state"><h1>404</h1><p>Nie znaleziono listy źródeł pod tym adresem.</p><p><a class="source-title" href="/">Wróć do spisu wszystkich odcinków</a></p></div>',
     )
     (ROOT / "404.html").write_text(not_found, encoding="utf-8")
     print(f"Built site successfully: {len(episodes)} episode(s).")
