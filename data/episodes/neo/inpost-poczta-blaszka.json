@@ -1,0 +1,146 @@
+{
+  "channel": "neo",
+  "slug": "inpost-poczta-blaszka",
+  "title": "Jak metalowa blaszka złamała monopol Poczty Polskiej",
+  "publishedAt": "2026-12-06",
+  "youtubeId": "",
+  "summary": [
+    "Przez siedem lat Prawo pocztowe z 2003 roku zamykało rynek przesyłek do 50 gramów za zaporą ceny równej co najmniej 2,5 raza najniższej opłacie Poczty Polskiej. Rafał Brzoska najpierw wysłał 100 tysięcy listów z woreczkami piasku z Egiptu, a później zaczął dociążać koperty 40 gramowymi blaszkami z huty w Częstochowie.",
+    "Poczta Polska pozwała spółki Integer i InPost o ponad 60,7 miliona złotych, lecz przegrała między innymi przez błąd językowy w swoim żądaniu oraz brak wniosku o biegłego. Poniżej zebrano ustawy, wyrok Sądu Apelacyjnego w Krakowie, raport Najwyższej Izby Kontroli, raport Urzędu Komunikacji Elektronicznej oraz materiały archiwalne wykorzystane w odcinku."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Ustawy, wyroki i raporty państwowe (źródła pierwotne)",
+      "items": [
+        {
+          "title": "Ustawa z dnia 12 czerwca 2003 roku Prawo pocztowe (Dz.U. 2003 nr 130 poz. 1188, tekst jednolity Dz.U. 2008 nr 189 poz. 1159)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2008/1159",
+          "note": "Artykuł 47 oraz artykuł 94 regulujące obszar zastrzeżony (500 g do maja 2004, 350 g do końca 2005, od 1 stycznia 2006 roku 50 g oraz próg 2,5 raza najniższej taryfy)."
+        },
+        {
+          "title": "Ustawa z dnia 23 listopada 2012 roku Prawo pocztowe (Dz.U. 2012 poz. 1529)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1529",
+          "note": "Artykuł 192 znoszący ustawowy obszar zastrzeżony do 50 gramów z dniem 1 stycznia 2013 roku."
+        },
+        {
+          "title": "Wyrok Sądu Apelacyjnego w Krakowie z dnia 22 listopada 2012 roku (sygn. I ACa 731/12, przeglądający wyrok SO Kraków IX GC 674/10 z 25 stycznia 2012 roku)",
+          "url": "https://www.saos.org.pl/judgments/4481",
+          "note": "Pełne uzasadnienie z Portalu Orzeczeń SAOS: ocena blaszek jako obejścia art. 47, pomyłka „nie niższej niż 2,5 raza” w pozwie, jednostronicowe oszacowanie szkody bez biegłego, pismo z 22 sierpnia 2012 roku i odrzucenie pozwu w apelacji."
+        },
+        {
+          "title": "Najwyższa Izba Kontroli: „Dostarczanie pism sądowych i prokuratorskich” (Informacja nr ewid. 168/2015/D/14/509/KPB)",
+          "url": "https://www.nik.gov.pl/najnowsze-informacje-o-wynikach-kontroli/nik-o-dostarczaniu-pism-sadowych-i-prokuratorskich.html",
+          "note": "Szczegóły przetargu PGP z InPostem (ponad 5 tysięcy kiosków Ruchu, 298 sądów i 421 prokuratur), błędy I kwartału 2014, kwestia siódmego dnia po drugim awizie w sprawach karnych oraz oszczędności 8,5 mln zł w sądach i 8,1 mln zł w prokuraturach."
+        },
+        {
+          "title": "Urząd Komunikacji Elektronicznej: „Raport o stanie rynku pocztowego w 2025 roku” (maj 2026)",
+          "url": "https://www.uke.gov.pl/",
+          "note": "Wartość rynku 20 155,3 mln zł, 1 397,7 mln przesyłek kurierskich, 731,2 mln listowych, 67 060 automatów paczkowych oraz udział Poczty Polskiej 39,2% (886 mln przesyłek) przy 51 252 etatach."
+        }
+      ]
+    },
+    {
+      "category": "Komunikaty korporacyjne i relacje prasowe",
+      "items": [
+        {
+          "title": "InPost: Informacja prasowa z 3 września 2026 roku o 30 000 Paczkomatów w Polsce (WAW831M, ul. Piastów Śląskich 55, Bemowo)",
+          "url": "https://inpost.pl/sites/default/files/docs/dla-prasy/2026-09-03%20Grupa%20InPost%20ma%20juz%2030%20000%20maszyn%20Paczkomat%20w%20Polsce%20i%2070%20000%20w%20calej%20Europie_WCAG.pdf",
+          "note": "Dane o 30 000 maszyn w Polsce, 70 000 w Europie oraz blisko 1,4 miliarda przesyłek dostarczonych w 2025 roku."
+        },
+        {
+          "title": "Kresy.pl (październik 2026): Wycofanie InPostu z giełdy Euronext w Amsterdamie za 7,8 mld euro",
+          "url": "https://kresy.pl/wydarzenia/inpost-znika-z-gieldy-spolke-przejelo-miedzynarodowe-konsorcjum-za-78-mld-euro/",
+          "note": "Szczegóły zejścia z parkietu 23 października 2026 roku i skład konsorcjum (Advent International, FedEx, A&R, PPF)."
+        },
+        {
+          "title": "Newsweek: „Pobity na poczcie”",
+          "url": "https://www.newsweek.pl/biznes/pobity-na-poczcie/3lekgs0",
+          "note": "Zestawienie cen (2,70 zł kontra 1,50 zł i 1,30 zł kontra 1,00 zł), zasięg 95% listów pod ochroną, szczegóły odbioru sądowych awiz w Miedznej, kurs akcji Integer (328 zł do poniżej 24 zł) i sprawa Bezpiecznego Listu."
+        },
+        {
+          "title": "XYZ.pl (5 sierpnia oraz 4 grudnia 2026): Rozmowy Magdaleny Gai o dzieleniu automatów oraz start współpracy Poczty Polskiej z DPD",
+          "url": "https://xyz.pl/nieoficjalnie-poczta-polska-zaczyna-wspolprace-z-dpd-polacza-sily-w-sprawie-automatow-paczkowych/",
+          "note": "Informacje z 4 grudnia 2026 roku o wspólnym oznaczaniu automatów Pocztex i DPD Pickup przed nową strategią oraz wcześniejsza wypowiedź prezeski z 5 sierpnia 2026 roku o rozmowach również z InPostem."
+        },
+        {
+          "title": "Dziennik Gazeta Prawna (26 stycznia 2012) oraz Wprost (25 stycznia 2012): Relacje z wyroku SO w Krakowie",
+          "url": "https://biznes.wprost.pl/firmy-i-rynki/343057/listy-z-blaszka-poczta-polska-przegrywa-proces.html",
+          "note": "Potwierdzenie daty 25 stycznia 2012 roku ogłoszenia wyroku oddalającego pozew o ponad 60 mln zł."
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i wywiady wideo",
+      "items": [
+        {
+          "title": "Paczkomaty InPost (26 października 2009): „Jak działa Paczkomat InPost”",
+          "url": "https://www.youtube.com/watch?v=cld3qCjaUEI",
+          "note": "Autentyczna prezentacja pierwszej generacji Paczkomatów z metalową klawiaturą, kodem z SMS oraz opcją nadania na sam adres mailowy."
+        },
+        {
+          "title": "Pocztowokurierski (6 maja 2010): „Rozmowa z prezesem firmy InPost cz1.flv”",
+          "url": "https://www.youtube.com/watch?v=25RZ0Z_snmI",
+          "note": "Archiwalny wywiad Rafała Brzoski z okresu sporu listowego („strzelanie z haubicy do małego królika” i zasięg niemal 1200 małych miejscowości)."
+        },
+        {
+          "title": "Business Class (29 czerwca 2025): Historia Rafała Brzoski",
+          "url": "https://www.youtube.com/watch?v=O4ZYLF7aRtY",
+          "note": "Szczegóły startu w 1999 roku z ostatnimi 500 zł, strajku z 2006 roku, woreczków z piaskiem i telefonu Anny Streżyńskiej."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Materiały archiwalne i wywiady wideo",
+      "items": [
+        {
+          "title": "Paczkomaty InPost: „Jak działa Paczkomat InPost” (2009)",
+          "url": "https://www.youtube.com/watch?v=cld3qCjaUEI",
+          "meta": "2009 · YouTube"
+        },
+        {
+          "title": "Pocztowokurierski: „Rozmowa z prezesem firmy InPost cz1.flv” (2010)",
+          "url": "https://www.youtube.com/watch?v=25RZ0Z_snmI",
+          "meta": "2010 · YouTube"
+        },
+        {
+          "title": "Business Class: Wywiad z Rafałem Brzoską (2025)",
+          "url": "https://www.youtube.com/watch?v=O4ZYLF7aRtY",
+          "meta": "2025 · YouTube"
+        },
+        {
+          "title": "Kanał Zero: „INPOST: NOWI WŁAŚCICIELE, ALE BRZOSKA ZOSTAJE” (2026)",
+          "url": "https://www.youtube.com/watch?v=3j-8ScJU1S8",
+          "meta": "2026 · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Akty prawne, dokumenty urzędowe i prasa archiwalna",
+      "items": [
+        {
+          "title": "Dziennik Ustaw (Dz.U. 2003 nr 130 poz. 1188, Dz.U. 2008 nr 189 poz. 1159, Dz.U. 2012 poz. 1529)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2008/1159",
+          "meta": "Sejm RP"
+        },
+        {
+          "title": "Wyrok Sądu Apelacyjnego w Krakowie I ACa 731/12 (Portal Orzeczeń SAOS)",
+          "url": "https://www.saos.org.pl/judgments/4481",
+          "meta": "2012 · SAOS"
+        },
+        {
+          "title": "Raport Najwyższej Izby Kontroli nr 168/2015 oraz Raport UKE o rynku pocztowym za 2025 rok",
+          "url": "https://www.nik.gov.pl/najnowsze-informacje-o-wynikach-kontroli/nik-o-dostarczaniu-pism-sadowych-i-prokuratorskich.html",
+          "meta": "NIK / UKE"
+        },
+        {
+          "title": "Komunikat InPost z 3 września 2026 roku (30 000 Paczkomatów) oraz materiały XYZ.pl i Newsweek",
+          "url": "https://inpost.pl/sites/default/files/docs/dla-prasy/2026-09-03%20Grupa%20InPost%20ma%20juz%2030%20000%20maszyn%20Paczkomat%20w%20Polsce%20i%2070%20000%20w%20calej%20Europie_WCAG.pdf",
+          "meta": "2026 · Materiały prasowe"
+        }
+      ]
+    }
+  ]
+}

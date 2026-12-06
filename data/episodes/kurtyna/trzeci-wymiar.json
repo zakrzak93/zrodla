@@ -1,0 +1,125 @@
+{
+  "channel": "kurtyna",
+  "slug": "trzeci-wymiar",
+  "title": "Jak rozpadł się Trzeci Wymiar? Pieniądze, milczenie i ukryty dokument",
+  "publishedAt": "2026-12-06",
+  "youtubeId": "",
+  "summary": "Historia wałbrzyskiego zespołu Trzeci Wymiar od nocnych zmian w McDonaldzie i 50 groszy od płyty przy „Dla mnie masz stajla”, przez własną wytwórnię Labirynt Records i 1. miejsce OLiS w 2015 roku, aż po rozpad w 2016 roku, podpisany zakaz używania nazwy i losy Szada, Nullo oraz Porka do grudnia 2026 roku.",
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Wywiady wideo z artystami",
+      "items": [
+        {
+          "title": "Nullizmatyk w podcaście Dwa Bieguny (o 50 gr/CD, VIVA/GEMA, ojcu górniku, kredycie CHF, glejcie i rozpadzie)",
+          "url": "https://www.youtube.com/watch?v=qtpiFsPfvW0",
+          "note": "Wypowiedzi Nullo m.in. w 36:25 do 40:30, 70:00 do 73:50 i 78:32 do 81:35"
+        },
+        {
+          "title": "Nullizmatyk u JazBrothers (o pracy na nocki w McDonald's z Szadem, powstaniu „Stajli”, Teleexpressie 2009 i rozpadzie)",
+          "url": "https://www.youtube.com/watch?v=efOWd4JuF1s",
+          "note": "Wypowiedzi Nullo m.in. w 17:02 do 18:30, 30:30 do 31:51, 61:32 do 70:14 i 84:33 do 86:20"
+        },
+        {
+          "title": "Nullizmatyk w CGM.PL (o 7 kontach w sieci, DJ Sph i DJ Creonie, Kłodzku, Woodstocku i lockdownie w Świdnicy)",
+          "url": "https://www.youtube.com/watch?v=GHR8vQGucrw",
+          "note": "Wypowiedzi Nullo m.in. w 13:53 do 14:32, 22:15 do 25:56, 49:38 do 54:38 i 63:28 do 70:00"
+        },
+        {
+          "title": "Szad Akrobata w wywiadzie dla AA TV po rozpadzie zespołu (wrzesień 2016)",
+          "url": "https://www.youtube.com/watch?v=nUj8qmLUEgY",
+          "note": "Wersja Szada o 5 latach bez prywatnego kontaktu i wydarzeniach z 2016 r. (06:40 do 09:05)"
+        },
+        {
+          "title": "Szad Akrobata o idei Labirynt Records i Zdolnego Śląska przy płycie „21 gramów” (2011)",
+          "url": "https://www.youtube.com/watch?v=qbGCv567LVw",
+          "note": "Komentarz o sicie jakościowym dla Dolnego Śląska (19:32 do 24:03)"
+        },
+        {
+          "title": "Wywiad z Trzecim Wymiarem dla TVUrbanCity o albumie „Dolina Klaunoow” (2012)",
+          "url": "https://www.youtube.com/watch?v=mffaHMZQCa8",
+          "note": "Kulisy promocji, gości oraz zamiany głosów w teledysku (00:07 do 09:08)"
+        },
+        {
+          "title": "Pork Pores Porkinson i Nullo w wywiadzie przedpremierowym (2019)",
+          "url": "https://www.youtube.com/watch?v=LdggJ3sDHFs",
+          "note": "Kontekst premier solowych z 2019 roku"
+        }
+      ]
+    },
+    {
+      "category": "Prasa muzyczna, oświadczenia i rejestry publiczne",
+      "items": [
+        {
+          "title": "Popkiller: Kontrola panelu sklepu Dystrykt i przelewów po zarzutach Szada (7 kwietnia 2019)",
+          "url": "https://www.popkiller.pl",
+          "note": "Weryfikacja ciągłej numeracji od #646 do #1570 (1011 płyt w 24 godziny)"
+        },
+        {
+          "title": "Popkiller i GlamRap: Wspólne oświadczenie Nullo, Porka i DJ Creona oraz wpisy Szada (październik 2016)",
+          "url": "https://www.glamrap.pl",
+          "note": "Relacja konfliktu z czerwca i października 2016 r."
+        },
+        {
+          "title": "Doniesienia prasowe o ENA, zatrzymaniu w Słowenii i ekstradycji (grudzień 2021 do wiosny 2022)",
+          "url": "https://www.popkiller.pl",
+          "note": "Ekstradycja 27 grudnia 2021 r. i tymczasowy areszt w Wałbrzychu"
+        },
+        {
+          "title": "OLiS i wyróżnienia ZPAV (podwójna platyna „Czterech pór rapu” w 2024 r. i Złote Płyty 3W)",
+          "url": "https://www.olis.pl",
+          "note": "Notowania OLiS (#28, #40, #30, #1, solowe #26, #11, #29, #2)"
+        },
+        {
+          "title": "Dystrykt.pl i Blenderrap: premiera albumu „W świecie brudnej poezji” Nullizmatyki (4 grudnia 2026)",
+          "url": "https://dystrykt.pl",
+          "note": "Tracklista z udziałem Porka w utworze „Powstań” i koncert premierowy 12 grudnia 2026 r."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Fragmenty utworów (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Trzeci Wymiar: „Dla mnie masz stajla”",
+          "meta": "2003 · album „Cztery pory rapu”"
+        },
+        {
+          "title": "Trzeci Wymiar feat. Teka: „Skamieniali”",
+          "meta": "2003 · album „Cztery pory rapu”"
+        },
+        {
+          "title": "Trzeci Wymiar feat. DonGURALesko: „Wuuuf”",
+          "meta": "2006 · album „Inni niż wszyscy”"
+        },
+        {
+          "title": "Trzeci Wymiar: „Bezpowrotnie”",
+          "meta": "2009 · album „Złodzieje czasu”"
+        },
+        {
+          "title": "Trzeci Wymiar: „Dolina Klaunoow”",
+          "meta": "2012 · album „Dolina Klaunoow”"
+        },
+        {
+          "title": "Trzeci Wymiar: „Odmienny stan świadomości”",
+          "meta": "2015 · album „Odmienny stan świadomości”"
+        }
+      ]
+    },
+    {
+      "category": "Okładki wydawnictw i wywiady wideo",
+      "items": [
+        {
+          "title": "Oficjalne okładki albumów Trzeciego Wymiaru, Szada, Nullo i Porka",
+          "meta": "Apple Music / Deezer / MusicBrainz Cover Art Archive"
+        },
+        {
+          "title": "Rozmowy z Nullo, Szadem i Porkiem (Dwa Bieguny, JazBrothers, CGM.PL, AA TV, UrbanCity)",
+          "meta": "Archiwum YouTube (2011 do 2024)"
+        }
+      ]
+    }
+  ]
+}

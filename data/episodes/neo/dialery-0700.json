@@ -1,0 +1,171 @@
+{
+  "channel": "neo",
+  "slug": "dialery-0700",
+  "title": "Dialery 0 700 w Polsce. Jak jedno kliknięcie w internecie rujnowało rodziny rachunkami od TP SA",
+  "publishedAt": "2026-12-06",
+  "youtubeId": "",
+  "summary": [
+    "Na początku lat dwutysięcznych wdzwaniany internet przez numer 0 20 21 22 kosztował 35 groszy za 6 minut w nocy, ale pojedynczy program ukryty w oknie przeglądarki potrafił wyciszyć głośnik modemu komendą ATM0 i przełączyć domowy komputer na linię 0 700 po 7,63 zł brutto za minutę albo na egzotyczne wyspy Pacyfiku i Afryki.",
+    "Poniżej zebrano oryginalne wystąpienia Rzecznika Praw Obywatelskich, wyrok Sądu Najwyższego I CSK 332/08, archiwalne komunikaty UKE i UOKiK, cenniki taryfowe oraz relacje prasowe z lat 2003 do 2009 wykorzystane w odcinku."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty urzędowe i orzeczenia sądowe (źródła pierwotne)",
+      "items": [
+        {
+          "title": "Wyrok Sądu Najwyższego z dnia 5 lutego 2009 roku (sygn. akt I CSK 332/08)",
+          "url": "https://www.saos.org.pl/judgments/89595",
+          "note": "Pełne uzasadnienie z Portalu Orzeczeń SAOS: rachunki 15 abonentów TP SA za numery 0 700 od 544,14 zł do 131 981,55 zł (styczeń 2002 do styczeń 2003), sprzedaż wierzytelności firmom windykacyjnym, ustalenie nieistnienia roszczeń oraz 57 400 zł opłaty sądowej i 10 800 zł kosztów."
+        },
+        {
+          "title": "Rzecznik Praw Obywatelskich prof. Andrzej Zoll: Pismo z dnia 30 lipca 2003 roku (RPO-428054-VI/03/JB) do Prezesa URTiP Witolda Grabosia",
+          "url": "https://sprawy-generalne.brpo.gov.pl/pdf//2003/01/428054/855402.pdf",
+          "note": "Oryginalny PDF Biura RPO: opis wyroku Sądu Okręgowego w Warszawie z 10 lipca 2003 roku oddalającego pozew TP SA o 850 tys. zł, wskazanie konfliktu interesów w podziale przychodów za 0 700 oraz problemu dzieci korzystających z internetu."
+        },
+        {
+          "title": "Zastępca RPO Stanisław Trociuk: Pismo z dnia 13 maja 2005 roku (RPO-488025-VI/04/JB) do Prezesa UOKiK Cezarego Banasińskiego",
+          "url": "https://sprawy-generalne.brpo.gov.pl/pdf//2004/10/488025/1028116.pdf",
+          "note": "Oryginalny PDF Biura RPO: spór o bezpłatne obowiązkowe bilingi, stanowisko Ministerstwa Infrastruktury i UKIE z grudnia 2004 roku, przykłady rachunków z Wyspy Świętego Tomasza oraz ocena wpływu lobby operatorów."
+        },
+        {
+          "title": "Wystąpienie RPO prof. Andrzeja Zolla w Sejmie (2 lipca 2004 roku, informacja za 2003 rok)",
+          "url": "https://bip.brpo.gov.pl/pl/content/wyst%C4%85pienie-rpo-andrzeja-zolla-02072004-informacja-za-2003",
+          "note": "Podsumowanie interwencji Rzecznika w sprawach połączeń 0 700 i ochrony abonentów telekomunikacyjnych."
+        },
+        {
+          "title": "Urząd Komunikacji Elektronicznej (17 maja 2006): „Akcja antydialerowa” (kampania Klikaj rozważnie)",
+          "url": "https://archiwum.uke.gov.pl/aktualnosci/biezace-informacje/komunikaty/akcja-antydialerowa,223.html",
+          "note": "Oficjalny opis mechanizmu dialerów (ActiveX, aplety Javy, strony edukacyjne, archiwa czasopism i porad prawnych), braku rozróżnienia człowieka od modemu na centrali oraz braku jurysdykcji wobec zagranicznych autorów."
+        },
+        {
+          "title": "Urząd Komunikacji Elektronicznej (27 lipca 2006): „Ochrona przed dialerami” oraz komunikaty o karze 1 mln zł dla TP SA (12 września 2008 i 28 maja 2009)",
+          "url": "https://archiwum.uke.gov.pl/aktualnosci/biezace-informacje/komunikaty/prawomocna-kara-tp-za-brak-zapowiedzi-sownej-na-0700,1793.html",
+          "note": "Kara 1 mln zł z 27 lipca 2006 roku za ponad 20 miesięczne opóźnienie we wdrożeniu bezpłatnych zapowiedzi słownych o cenie (obowiązek od 3 września 2004 roku z art. 64 ust. 2 Prawa telekomunikacyjnego, pełne wdrożenie 26 maja 2006 roku), utrzymana prawomocnie 27 maja 2009 roku przez Sąd Apelacyjny w Warszawie."
+        },
+        {
+          "title": "Orange Polska: Oficjalny wykaz międzynarodowych numerów kierunkowych oraz struktura progów taryfowych 700",
+          "url": "https://orange.binaries.pl/bw/20155/0/11841/9b00ccf4-8ad5-4dfa-9417-0a80f8068904.pdf",
+          "note": "Potwierdzenie prefiksów międzynarodowych Wysp Świętego Tomasza i Książęcej (00 239), Wysp Cooka (00 682) i Tuvalu (00 688) oraz systemu klas cenowych po prefiksie 700."
+        },
+        {
+          "title": "Biuro Prasowe Orange Polska (20 maja 2026): „0 20 21 22 numer, który otworzył drzwi do internetu”",
+          "url": "https://biuroprasowe.orange.pl/blog/0-20-21-22-numer-ktory-otworzyl-drzwi-do-internetu/",
+          "note": "Historia numeru uruchomionego pod koniec maja 1996 roku (wzrost z 800 modemów do 18 tys. w 1999 roku) oraz potwierdzenie, że w maju 2026 roku usługa nadal działa dla pojedynczych klientów."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa prasowe z lat 2003 do 2006",
+      "items": [
+        {
+          "title": "GSMOnline (14 lutego 2003): „Telekomunikacja Polska ostrzega Internautów przed dialerami”",
+          "url": "https://gsmonline.pl/artykuly/telekomunikacja-polska-ostrzega-internautow-przed-dialerami",
+          "note": "Oficjalny list Dyrektora Pionu Multimediów TP SA zrzucający odpowiedzialność na użytkowników oraz porównanie z bezpłatną usługą Telia Kod w Szwecji."
+        },
+        {
+          "title": "GSMOnline / Gazeta Wyborcza (9 maja 2003) oraz URTiP (14 maja 2003): Blokady na centralach i kontrola 0 700",
+          "url": "https://gsmonline.pl/artykuly/rzecznik-praw-obywatelskich-walczy-o-prawa-abonentow-tp",
+          "note": "Interwencje prof. Andrzeja Zolla w sprawie odmowy blokad na centralach analogowych oraz kontrola URTiP prowadzona od 12 maja do 16 czerwca 2003 roku."
+        },
+        {
+          "title": "GSMOnline / TP S.A. (27 czerwca 2003): „Sieć ma być bezpieczna dzięki SS antydialer”",
+          "url": "https://gsmonline.pl/artykuly/siec-ma-byc-bezpieczna-dzieki-ss-antydialer",
+          "note": "Rozstrzygnięcie konkursu Bezpieczni w sieci (22 tys. zł, 50 prac, informatycy z Tarnowa), współpraca TP SA z 9 dostawcami 0 700 oraz pełna treść Dekalogu antydialerowego TP."
+        },
+        {
+          "title": "GSMOnline / PAP (11 lutego 2004) oraz UOKiK (7 maja 2004): Decyzje UOKiK wobec 0 700 i Błękitnej Linii",
+          "url": "https://gsmonline.pl/artykuly/uokik-uderzyl-w-przychody-tp-z-dialerow",
+          "note": "Zakaz pobierania opłat za dialery bez odrębnej umowy, zakaz opłat za blokadę i odcinania linii, a także zarzuty wobec obsługi skarg na Błękitnej Linii."
+        },
+        {
+          "title": "GSMOnline / Tele2 Polska (23 września 2004): „Tele2 chroni klientów przed dialerami międzynarodowymi”",
+          "url": "https://gsmonline.pl/artykuly/tele2-chroni-klientow-przed-dialerami-miedzynarodowymi",
+          "note": "Wycofanie z cennika i blokada połączeń na Wyspy Świętego Tomasza i Książęcą, Wyspy Cooka oraz Tuvalu od 24 września 2004 roku."
+        },
+        {
+          "title": "WP Wiadomości / PAP (8 października 2004): „Nie zapłaci rachunku za połączenia na numer 0 700”",
+          "url": "https://wiadomosci.wp.pl/nie-zaplaci-rachunku-za-polaczenia-na-numer-0-700-6031224398668929a",
+          "note": "Odrzucenie pozwu TP SA o ponad 20 tys. zł przez Sąd Okręgowy w Gdańsku z powodu niedostarczenia cennika i nieprzedstawienia stawek mimo dwóch wezwań sądu."
+        },
+        {
+          "title": "Telepolis (listopad 2004 i 28 kwietnia 2006): Uchylenie rygoru i wygrana TP z UOKiK przed SOKiK",
+          "url": "https://www.telepolis.pl/wiadomosci/wygrana-tp-z-sokik-ws-0-700",
+          "note": "Zniesienie rygoru natychmiastowej wykonalności w listopadzie 2004 roku oraz uchylenie decyzji UOKiK z lutego 2004 roku wyrokiem SOKiK z 26 kwietnia 2006 roku."
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo",
+      "items": [
+        {
+          "title": "Saper ElektroZłomiarz: „Uruchomiłem internet dial up (wdzwaniany) i okazuje się to nie być takie trudne”",
+          "url": "https://www.youtube.com/watch?v=U9uFuJJVKUA",
+          "note": "Praktyczny pokaz naliczania impulsów 3 i 6 minutowych oraz autentycznej negocjacji połączenia modemowego."
+        },
+        {
+          "title": "Rusty Bits: „Łączenie z Internetem przez numer 0 202122 Orange (TPSA) w 2023 nadal działa”",
+          "url": "https://www.youtube.com/watch?v=tvflV-CgbFM",
+          "note": "Współczesne nagranie aktywnego połączenia modemowego na numer 0 20 21 22."
+        },
+        {
+          "title": "Archiwalne spoty telewizyjne numerów 0 700 (1998 do 2000)",
+          "url": "https://www.youtube.com/watch?v=GmbkNDIAQBU",
+          "note": "Materiał ilustracyjny pokazujący reklamowanie usług o podwyższonej opłacie na przełomie lat 90. i dwutysięcznych."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Nagrania wideo i dźwięk modemu",
+      "items": [
+        {
+          "title": "Saper ElektroZłomiarz: pokaz internetu wdzwanianego i impulsów",
+          "url": "https://www.youtube.com/watch?v=U9uFuJJVKUA",
+          "meta": "YouTube"
+        },
+        {
+          "title": "Rusty Bits: łączenie na numer 0 20 21 22",
+          "url": "https://www.youtube.com/watch?v=tvflV-CgbFM",
+          "meta": "2023 · YouTube"
+        },
+        {
+          "title": "William Termini: dźwięk modemu analogowego 56k",
+          "url": "https://www.youtube.com/watch?v=gsNaR6FRuO0",
+          "meta": "YouTube"
+        },
+        {
+          "title": "Archiwalne spoty telewizyjne 0 700 (1998 do 2000)",
+          "url": "https://www.youtube.com/watch?v=GmbkNDIAQBU",
+          "meta": "1998 do 2000 · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Dokumenty urzędowe, wyroki i prasa archiwalna",
+      "items": [
+        {
+          "title": "Wyrok Sądu Najwyższego I CSK 332/08 (Portal Orzeczeń SAOS)",
+          "url": "https://www.saos.org.pl/judgments/89595",
+          "meta": "2009 · SAOS"
+        },
+        {
+          "title": "Pisma Rzecznika Praw Obywatelskich (RPO-428054-VI/03/JB oraz RPO-488025-VI/04/JB)",
+          "url": "https://sprawy-generalne.brpo.gov.pl/pdf//2003/01/428054/855402.pdf",
+          "meta": "2003 i 2005 · Biuro RPO"
+        },
+        {
+          "title": "Komunikaty archiwalne Urzędu Komunikacji Elektronicznej (2006 do 2009)",
+          "url": "https://archiwum.uke.gov.pl/aktualnosci/biezace-informacje/komunikaty/prawomocna-kara-tp-za-brak-zapowiedzi-sownej-na-0700,1793.html",
+          "meta": "2006 do 2009 · Archiwum UKE"
+        },
+        {
+          "title": "Biuro Prasowe Orange Polska (30 lecie numeru 0 20 21 22) oraz archiwa GSMOnline, WP/PAP i Telepolis",
+          "url": "https://biuroprasowe.orange.pl/blog/0-20-21-22-numer-ktory-otworzyl-drzwi-do-internetu/",
+          "meta": "2003 do 2026 · Materiały prasowe"
+        }
+      ]
+    }
+  ]
+}
