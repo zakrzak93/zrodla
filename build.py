@@ -6,6 +6,7 @@ from __future__ import annotations
 import html
 import json
 import pathlib
+import shutil
 from typing import Any
 from urllib.parse import urlparse
 
@@ -70,7 +71,13 @@ def plural_episodes(n: int) -> str:
     return f"{n} odcinków"
 
 
-def load_episodes() -> list[dict[str, Any]]:
+def is_published(ep: dict[str, Any]) -> bool:
+    if ep.get("published") is False:
+        return False
+    return bool((ep.get("youtubeId") or "").strip())
+
+
+def load_all_episodes() -> list[dict[str, Any]]:
     episodes: list[dict[str, Any]] = []
     if not DATA_DIR.exists():
         return episodes
@@ -79,6 +86,10 @@ def load_episodes() -> list[dict[str, Any]]:
         episodes.append(data)
     episodes.sort(key=lambda e: (e.get("publishedAt", ""), e.get("slug", "")), reverse=True)
     return episodes
+
+
+def load_episodes() -> list[dict[str, Any]]:
+    return [ep for ep in load_all_episodes() if is_published(ep)]
 
 
 def render_nav(active_channel: str | None = None) -> str:
@@ -424,13 +435,25 @@ if (copyBtn) {
 
 
 def build() -> None:
-    episodes = load_episodes()
+    all_episodes = load_all_episodes()
+    episodes = [ep for ep in all_episodes if is_published(ep)]
+    drafts = len(all_episodes) - len(episodes)
 
     (ROOT / "index.html").write_text(render_index(episodes, None), encoding="utf-8")
 
+    published_by_channel: dict[str, set[str]] = {code: set() for code in CHANNELS}
+    for ep in episodes:
+        if ep["channel"] in published_by_channel:
+            published_by_channel[ep["channel"]].add(ep["slug"])
+
+    removed_dirs: list[str] = []
     for code in CHANNELS:
         ch_dir = ROOT / code
         ch_dir.mkdir(parents=True, exist_ok=True)
+        for child in sorted(ch_dir.iterdir()):
+            if child.is_dir() and child.name not in published_by_channel[code]:
+                shutil.rmtree(child)
+                removed_dirs.append(f"{code}/{child.name}")
         (ch_dir / "index.html").write_text(render_index(episodes, code), encoding="utf-8")
 
     for ep in episodes:
@@ -444,7 +467,11 @@ def build() -> None:
         body_html='<div class="empty-state"><h1>404</h1><p>Nie znaleziono listy źródeł pod tym adresem.</p><p><a class="source-title" href="/">Wróć do spisu wszystkich odcinków</a></p></div>',
     )
     (ROOT / "404.html").write_text(not_found, encoding="utf-8")
-    print(f"Built site successfully: {len(episodes)} episode(s).")
+    removed_info = f", removed {len(removed_dirs)} unpublished dir(s)" if removed_dirs else ""
+    print(
+        f"Built site successfully: {len(episodes)} published episode(s), "
+        f"{drafts} draft(s) skipped{removed_info}."
+    )
 
 
 if __name__ == "__main__":
