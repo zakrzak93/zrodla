@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Statyczny generator serwisu zrodla.nos.com.pl w stylu dokumentalnym."""
+"""Statyczny generator serwisu zrodla.nos.com.pl w stylu archiwum dokumentalnego."""
 
 from __future__ import annotations
 
@@ -16,26 +16,29 @@ SITE_URL = "https://zrodla.nos.com.pl"
 
 CHANNELS: dict[str, dict[str, str]] = {
     "kurtyna": {
+        "code": "KUR",
         "name": "Kurtyna",
         "full_name": "Kurtyna - Historie zza sceny",
-        "color": "#dc2626",
-        "rgb": "220, 38, 38",
+        "color": "#d9383a",
+        "rgb": "217, 56, 58",
         "youtube": "https://www.youtube.com/@kurtynamuzyka",
         "desc": "Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.",
     },
     "neo": {
+        "code": "NEO",
         "name": "Neostradamus2000",
         "full_name": "Neostradamus2000",
-        "color": "#10b981",
-        "rgb": "16, 185, 129",
+        "color": "#1eb980",
+        "rgb": "30, 185, 128",
         "youtube": "https://www.youtube.com/@neostradamus2000",
         "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus2000.",
     },
     "katastrofa": {
+        "code": "KAT",
         "name": "Przepis Na Katastrofę",
         "full_name": "Przepis Na Katastrofę",
-        "color": "#f59e0b",
-        "rgb": "245, 158, 11",
+        "color": "#e59a1a",
+        "rgb": "229, 154, 26",
         "youtube": "https://www.youtube.com/@Przepis_Na_Katastrofe",
         "desc": "Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.",
     },
@@ -53,6 +56,10 @@ def extract_domain(url: str) -> str:
     if host.startswith("www."):
         host = host[4:]
     return host
+
+
+def fmt_date(d: str) -> str:
+    return (d or "").replace("-", ".")
 
 
 def plural_sources(n: int) -> str:
@@ -88,19 +95,19 @@ def load_all_episodes() -> list[dict[str, Any]]:
     return episodes
 
 
-def load_episodes() -> list[dict[str, Any]]:
-    return [ep for ep in load_all_episodes() if is_published(ep)]
-
-
 def render_nav(active_channel: str | None = None) -> str:
     pills = [
         f'<a class="nav-pill{" active" if active_channel is None else ""}" href="/">Wszystkie</a>'
     ]
     for code, ch in CHANNELS.items():
         cls = " active" if active_channel == code else ""
-        pills.append(f'<a class="nav-pill{cls}" href="/{code}/">{esc(ch["name"])}</a>')
+        pills.append(
+            f'<a class="nav-pill{cls}" href="/{code}/">'
+            f'<span class="nav-dot" style="--dot-color:{ch["color"]}"></span>'
+            f'{esc(ch["name"])}</a>'
+        )
     brand_icon = (
-        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
         'stroke-linecap="round" stroke-linejoin="round">'
         '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>'
         "</svg>"
@@ -108,7 +115,9 @@ def render_nav(active_channel: str | None = None) -> str:
     return (
         '<header class="topbar">'
         '<div class="topbar-inner">'
-        f'<a class="brand" href="/"><span class="brand-mark">{brand_icon}</span>Źródła odcinków</a>'
+        f'<a class="brand" href="/"><span class="brand-mark">{brand_icon}</span>'
+        '<span class="brand-text"><span class="brand-title">Źródła odcinków</span>'
+        '<span class="brand-sub">zrodla.nos.com.pl</span></span></a>'
         f'<nav class="nav-links">{"".join(pills)}</nav>'
         "</div>"
         "</header>"
@@ -120,8 +129,8 @@ def render_shell(
     title: str,
     description: str,
     body_html: str,
-    accent: str = "#dc2626",
-    accent_rgb: str = "220, 38, 38",
+    accent: str = "#d9383a",
+    accent_rgb: str = "217, 56, 58",
     active_channel: str | None = None,
     canonical_path: str = "/",
     container_class: str = "container",
@@ -150,7 +159,7 @@ def render_shell(
     {body_html}
   </main>
   <footer class="footer">
-    <span>Archiwum źródeł i bibliografii (zrodla.nos.com.pl)</span>
+    <span>Archiwum źródeł i bibliografii · zrodla.nos.com.pl</span>
     <span>Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę</span>
   </footer>
 </body>
@@ -162,9 +171,10 @@ def render_episode_card(ep: dict[str, Any]) -> str:
     ch = CHANNELS[ep["channel"]]
     href = f'/{ep["channel"]}/{ep["slug"]}/'
     total_sources = sum(len(g.get("items", [])) for g in ep.get("sources", []))
+    total_montage = sum(len(g.get("items", [])) for g in ep.get("montageCredits", []))
     excerpt = ep.get("summary", [""])[0]
     yt_id = ep.get("youtubeId", "").strip()
-    search_blob = f'{ep["title"]} {ch["name"]} {ep["slug"]}'.lower()
+    search_blob = f'{ep["title"]} {ch["name"]} {ch["full_name"]} {ep["slug"]}'.lower()
 
     thumb_html = ""
     if yt_id:
@@ -172,17 +182,21 @@ def render_episode_card(ep: dict[str, Any]) -> str:
         fallback_url = f"https://i.ytimg.com/vi/{esc(yt_id)}/hqdefault.jpg"
         thumb_html = f"""<div class="card-thumb">
   <img src="{thumb_url}" onerror="this.onerror=null;this.src='{fallback_url}';" alt="{esc(ep['title'])}" loading="lazy">
-  <div class="card-thumb-overlay"></div>
-  <span class="card-thumb-badge" style="color:{ch['color']}">{esc(ch['name'])}</span>
-  <span class="card-thumb-count">{plural_sources(total_sources)}</span>
 </div>"""
 
     return f"""<a class="episode-card" href="{esc(href)}" data-search="{esc(search_blob)}">
   {thumb_html}
+  <div class="card-meta-bar">
+    <span class="card-channel-tag" style="color:{ch['color']}">{esc(ch['name'])}</span>
+    <span class="card-date">{esc(fmt_date(ep.get("publishedAt", "")))}</span>
+  </div>
   <div class="card-body">
-    <div class="card-date">{esc(ep.get("publishedAt", ""))}</div>
     <h2 class="card-title">{esc(ep["title"])}</h2>
     <p class="card-excerpt">{esc(excerpt)}</p>
+    <div class="card-footer-counts">
+      <span>Źródła: <strong>{total_sources}</strong></span>
+      <span>Montaż: <strong>{total_montage}</strong></span>
+    </div>
   </div>
 </a>"""
 
@@ -191,21 +205,21 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
     if channel_code:
         ch = CHANNELS[channel_code]
         filtered = [e for e in episodes if e["channel"] == channel_code]
-        eyebrow = ch["name"]
+        eyebrow = f'Archiwum kanału · {ch["code"]}'
         heading = ch["full_name"]
         subtitle = ch["desc"]
         accent = ch["color"]
         accent_rgb = ch["rgb"]
         canonical_path = f"/{channel_code}/"
-        page_title = f'{ch["name"]}: źródła i bibliografia'
+        page_title = f'{ch["full_name"]}: źródła i bibliografia'
         showcase_html = ""
     else:
         filtered = episodes
-        eyebrow = "Archiwum bibliografii"
-        heading = "Źródła i materiały do odcinków"
-        subtitle = "Książki, archiwa, kroniki filmowe, raporty techniczne oraz sprostowania do materiałów z kanałów Kurtyna - Historie zza sceny, Neostradamus2000 i Przepis Na Katastrofę."
-        accent = "#dc2626"
-        accent_rgb = "220, 38, 38"
+        eyebrow = "Katalog bibliografii i materiałów"
+        heading = "Źródła do odcinków"
+        subtitle = "Książki, akta, kroniki filmowe, raporty techniczne oraz pełne zestawienia materiałów wykorzystanych w odcinkach kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę."
+        accent = "#d9383a"
+        accent_rgb = "217, 56, 58"
         canonical_path = "/"
         page_title = "Źródła odcinków (zrodla.nos.com.pl)"
         tiles = []
@@ -214,22 +228,35 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
             tiles.append(
                 f'<a class="channel-tile" href="/{code}/" style="--tile-color:{ch["color"]}">'
                 f'<div class="channel-tile-top">'
-                f'<span class="channel-tile-name">{esc(ch["name"])}</span>'
+                f'<span class="channel-code">{esc(ch["code"])}</span>'
                 f'<span class="channel-tile-count">{plural_episodes(cnt)}</span>'
                 f"</div>"
+                f'<div class="channel-tile-name">{esc(ch["full_name"])}</div>'
                 f'<p class="channel-tile-desc">{esc(ch["desc"])}</p>'
                 f"</a>"
             )
         showcase_html = f'<section class="channel-showcase">{"".join(tiles)}</section>'
 
+    total_srcs = sum(sum(len(g.get("items", [])) for g in e.get("sources", [])) for e in filtered)
+    total_mont = sum(sum(len(g.get("items", [])) for g in e.get("montageCredits", [])) for e in filtered)
+    ledger_html = f"""<div class="hero-ledger" aria-label="Statystyki archiwum">
+  <div class="ledger-stat">
+    <span class="ledger-num">{len(filtered)}</span>
+    <span class="ledger-label">Odcinków</span>
+  </div>
+  <div class="ledger-stat">
+    <span class="ledger-num">{total_srcs}</span>
+    <span class="ledger-label">Źródeł</span>
+  </div>
+  <div class="ledger-stat">
+    <span class="ledger-num">{total_mont}</span>
+    <span class="ledger-label">Materiałów</span>
+  </div>
+</div>"""
+
     if filtered:
         cards = "\n".join(render_episode_card(ep) for ep in filtered)
-        list_html = (
-            '<div class="section-heading-row">'
-            f'<span class="section-label">Opublikowane odcinki ({len(filtered)})</span>'
-            "</div>"
-            f'<div class="episode-grid" id="episodeGrid">{cards}</div>'
-        )
+        list_html = f'<div class="episode-grid" id="episodeGrid">{cards}</div>'
     else:
         list_html = '<div class="empty-state">Brak jeszcze opublikowanych list źródeł dla tego kanału. Kolejne odcinki pojawią się tutaj automatycznie.</div>'
 
@@ -240,26 +267,37 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
     )
     search_script = """<script>
 const input = document.getElementById('searchInput');
+const counter = document.getElementById('visibleCount');
 if (input) {
   input.addEventListener('input', () => {
     const q = input.value.trim().toLowerCase();
+    let vis = 0;
     document.querySelectorAll('.episode-card').forEach(card => {
       const hay = card.getAttribute('data-search') || '';
-      card.style.display = !q || hay.includes(q) ? '' : 'none';
+      const show = !q || hay.includes(q);
+      card.style.display = show ? '' : 'none';
+      if (show) vis++;
     });
+    if (counter) counter.textContent = vis + ' poz.';
   });
 }
 </script>"""
 
     body = f"""<section class="hero">
-  <span class="hero-eyebrow">{esc(eyebrow)}</span>
-  <h1>{esc(heading)}</h1>
-  <p>{esc(subtitle)}</p>
+  <div>
+    <span class="hero-eyebrow">{esc(eyebrow)}</span>
+    <h1>{esc(heading)}</h1>
+    <p>{esc(subtitle)}</p>
+  </div>
+  {ledger_html}
 </section>
 {showcase_html}
-<div class="search-box">
-  {search_icon}
-  <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
+<div class="catalog-toolbar">
+  <div class="search-box">
+    {search_icon}
+    <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
+  </div>
+  <span class="section-label" id="visibleCount">{len(filtered)} poz.</span>
 </div>
 {list_html}
 {search_script}"""
@@ -339,16 +377,18 @@ def render_episode_page(ep: dict[str, Any]) -> str:
             f"</div>"
         )
 
+    total_sources = counter - 1
     montage_credits = ep.get("montageCredits") or []
+    total_credits = sum(len(g.get("items", [])) for g in montage_credits)
     credits_html = ""
     if montage_credits:
-        total_credits = sum(len(g.get("items", [])) for g in montage_credits)
         c_groups = []
         for grp in montage_credits:
             g_title = esc(grp.get("category", "Materiały"))
             c_rows = []
             for it in grp.get("items", []):
-                label = esc(it.get("title", ""))
+                raw_label = it.get("title", "")
+                label = esc(raw_label)
                 url = (it.get("url") or "").strip()
                 meta = esc(it.get("meta", ""))
                 if url:
@@ -356,21 +396,33 @@ def render_episode_page(ep: dict[str, Any]) -> str:
                 else:
                     label_html = f"<span>{label}</span>"
                 meta_html = f'<span class="credits-meta">{meta}</span>' if meta else ""
-                c_rows.append(f'<li class="credits-item">{label_html}{meta_html}</li>')
+                c_rows.append(
+                    f'<li class="credits-item" data-credit="{esc(raw_label.lower())}">{label_html}{meta_html}</li>'
+                )
             c_groups.append(
                 f'<div class="credits-group">'
                 f"<h4>{g_title}</h4>"
                 f'<ul class="credits-list">{"".join(c_rows)}</ul>'
                 f"</div>"
             )
-        credits_html = f"""<section class="section-block">
-  <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">{total_credits}</span></h2>
+        filter_box = (
+            '<div class="credits-filter-wrap">'
+            '<input id="creditsFilter" class="credits-filter" type="search" '
+            'placeholder="Filtruj materiały montażowe (np. TVP, reklama, nazwa kanału)..." '
+            'aria-label="Filtruj materiały montażowe">'
+            "</div>"
+            if total_credits > 12
+            else ""
+        )
+        credits_html = f"""<section class="section-block" id="montaz">
+  <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">{total_credits} poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
-      <span>Archiwa wideo, fragmenty utworów i okładki</span>
+      <span>Archiwa wideo, fragmenty utworów, okładki i klipy</span>
       <span class="credits-chevron">▼</span>
     </summary>
     <div class="credits-body">
+      {filter_box}
       {"".join(c_groups)}
     </div>
   </details>
@@ -382,7 +434,9 @@ def render_episode_page(ep: dict[str, Any]) -> str:
         else ""
     )
 
-    copy_script = """<script>
+    montage_jump = f'<a href="#montaz">Montaż ({total_credits})</a>' if total_credits else ""
+
+    page_script = """<script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
   copyBtn.addEventListener('click', async () => {
@@ -393,36 +447,62 @@ if (copyBtn) {
     } catch {}
   });
 }
+const cFilter = document.getElementById('creditsFilter');
+if (cFilter) {
+  cFilter.addEventListener('input', () => {
+    const q = cFilter.value.trim().toLowerCase();
+    document.querySelectorAll('.credits-group').forEach(grp => {
+      let anyVis = false;
+      grp.querySelectorAll('.credits-item').forEach(item => {
+        const hay = item.getAttribute('data-credit') || '';
+        const show = !q || hay.includes(q);
+        item.style.display = show ? '' : 'none';
+        if (show) anyVis = true;
+      });
+      grp.style.display = anyVis ? '' : 'none';
+    });
+  });
+}
 </script>"""
 
     body = f"""<nav class="breadcrumb">
-  <a href="/">Źródła</a>
+  <a href="/">Archiwum</a>
   <span>/</span>
-  <a href="/{ep['channel']}/">{esc(ch['name'])}</a>
+  <a href="/{ep['channel']}/">{esc(ch['full_name'])}</a>
 </nav>
-{video_html}
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:{ch['color']}">{esc(ch['name'])}</span>
+    <span class="channel-badge" style="color:{ch['color']}">{esc(ch['full_name'])}</span>
     <div class="episode-actions">
       {yt_watch_btn}
       <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
     </div>
   </div>
   <h1>{esc(ep["title"])}</h1>
-  <div class="episode-date">Data publikacji: {esc(ep.get("publishedAt", ""))}</div>
-  <div class="episode-summary">{summary_html}</div>
+  <div class="dossier-strip">
+    <div class="dossier-facts">
+      <span>Publikacja: <strong>{esc(fmt_date(ep.get("publishedAt", "")))}</strong></span>
+      <span>Źródła: <strong>{total_sources}</strong></span>
+      <span>Montaż: <strong>{total_credits}</strong></span>
+    </div>
+    <div class="dossier-jumps">
+      <a href="#zrodla">Źródła ({total_sources})</a>
+      {montage_jump}
+    </div>
+  </div>
 </header>
+{video_html}
+<div class="episode-summary">{summary_html}</div>
 {corrections_html}
-<section class="section-block">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">{counter - 1}</span></h2>
+<section class="section-block" id="zrodla">
+  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">{total_sources} poz.</span></h2>
   {"".join(groups_html)}
 </section>
 {credits_html}
-{copy_script}"""
+{page_script}"""
 
     return render_shell(
-        title=f'{ep["title"]} | {ch["name"]}',
+        title=f'{ep["title"]} | {ch["full_name"]}',
         description=ep.get("summary", [""])[0],
         body_html=body,
         accent=ch["color"],
