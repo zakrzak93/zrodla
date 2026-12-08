@@ -1,0 +1,174 @@
+{
+  "channel": "neo",
+  "slug": "oszukiwanie-budek-tp",
+  "title": "Jak oszukiwano budki TP. Monopolista przegrał",
+  "publishedAt": "2026-12-07",
+  "youtubeId": "B0M14mS0L5E",
+  "summary": [
+    "We wrześniu 2001 roku Telekomunikacja Polska zapewniała przed kamerą, że straty na fałszywych kartach telefonicznych nie przekraczają jednego procenta. Niecałe trzy lata później nowy szwajcarski system nadzoru pokazał, że w jednej budce pod Stadionem Dziesięciolecia aż 27 tysięcy z 30 tysięcy impulsów miesięcznie pochodziło z podróbek.",
+    "Poniżej znajduje się zestawienie dokumentów, orzeczeń sądowych, opracowań technicznych, archiwalnych artykułów prasowych oraz materiałów wideo wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty urzędowe, orzecznictwo i opracowania techniczne",
+      "items": [
+        {
+          "title": "Ustawa z dnia 6 czerwca 1997 r. Kodeks karny (Dz.U. 1997 nr 88 poz. 553)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1997/553/text.pdf",
+          "note": "Art. 285 § 1 k.k. (obowiązujący od 1 września 1998 roku), przewidujący karę do 3 lat pozbawienia wolności za uruchamianie na cudzy rachunek impulsów telefonicznych, oraz art. 310 § 1 k.k. dotyczący fałszowania środków płatniczych."
+        },
+        {
+          "title": "Uchwała Sądu Najwyższego z dnia 23 października 2002 r., sygn. I KZP 31/02",
+          "url": "https://www.inforlex.pl/dok/tresc,OSN.2002.001.003817600,Uchwala-SN-z-dnia-23-pazdziernika-2002-r-sygn-I-KZP-31-02.html",
+          "note": "Przełomowa uchwała (skład: P. Hofmański, E. Gaberle, L. Misiurkiewicz) na pytanie prawne Sądu Apelacyjnego w Katowicach. SN orzekł, że magnetyczna karta telefoniczna nie jest innym środkiem płatniczym w rozumieniu art. 310 § 1 k.k., porównując ją do biletu komunikacyjnego, karnetu do kina i karty parkingowej."
+        },
+        {
+          "title": "Stowarzyszenie Inżynierów Telekomunikacji (Eugeniusz Gołębiewski): „Historia powstania i rozwoju PAS”",
+          "note": "Opracowanie inżynieryjne: opis systemu teletaxe (impulsy 16 000 Hz, s. 8), zestawienie przychodów z automatów wg GUS i UKE w latach 2002 do 2005 (spadek z 368,99 mln zł do 104,43 mln zł, s. 9) oraz pełny katalog nadużyć i manipulacji (rozdz. 9.6.7, s. 18)."
+        },
+        {
+          "title": "Telesfor.org: Archiwum polskich automatów telefonicznych (na karty, wrzutowe i żetony)",
+          "url": "https://telesfor.org/automaty/na-karty/",
+          "note": "Dokumentacja techniczna aparatów PWATT (1931), AW 7, żetonów A, B i C z 1990 roku (https://telesfor.org/automaty/zetony/), aparatów wrzutowych (https://telesfor.org/automaty/wrzutowe/) oraz generacji Urmet TSP 91, TPE 97, CTP I i Ascom eXanto."
+        },
+        {
+          "title": "Archiwum Polskiego Phreakingu (repozytorium zine'ów i tekstów technicznych z lat 1998 do 2000)",
+          "url": "https://github.com/JanuszSpiewa/Archiwum-Polskiego-Phreakingu",
+          "note": "Archiwalne dokumenty sceny: CzytnikOpis.txt (THE EYE), URMET.TXT (SPIRYTUS, 1998), A7N_PHR.TXT (Asturn, 2000), tnt_phrk.txt oraz KOLNIERZ.TXT (Kolnierzyk, 1998) z opisem układu Siemens SLE 4436 i dialogu kryptograficznego."
+        },
+        {
+          "title": "Rafał Wiosna (No Such Meetup, 21 listopada 2019): Prezentacja „Phreaking”",
+          "url": "https://nosuchmeetup.pl/assets/talks/2019-11-21_0_Rafal-Wiosna_Phreaking.pdf",
+          "note": "Relacja z historii polskiego phreakingu: centrale cyfrowe 5ESS z aktywnym przekierowaniem *21*numer#, obieg faksów z Dyrekcji Okręgu TP oraz trik 974 + FC + 997 na srebrnym automacie TPE 97."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa i depesze policyjne",
+      "items": [
+        {
+          "title": "Gazeta Wyborcza (29 czerwca 2004, Paweł Rożyński): „Koniec kart magnetycznych w TP SA”",
+          "url": "https://wiadomosci.gazeta.pl/wiadomosci/7,53600,2154061.html",
+          "note": "Dane z systemu Ascom PMS: 27 tys. z 30 tys. impulsów miesięcznie w budce pod Stadionem Dziesięciolecia pochodziło z podróbek. Kontrakt na żółte automaty eXanto (ok. 15 mln euro), cennik SMS z budki (25 i 35 gr vs 5 do 10 gr w GSM) oraz wypowiedzi Macieja Owczarka (TP PubliTel) i Stefana Serwińskiego (Ascom)."
+        },
+        {
+          "title": "Gazeta Wyborcza Poznań nr 142 (20 czerwca 1996): „Blokada na złodziei”",
+          "note": "Archiwalny artykuł o młodzieżowych gangach blokujących dolną szczelinę automatów Urmet zgiętą kartą (dworzec PKP, Winogrady, Rataje) i wprowadzeniu mechanicznej osłony z pokrętłem."
+        },
+        {
+          "title": "Gazeta Wyborcza (13 stycznia 1997, Paweł Rożyński): „Czas chipów”",
+          "note": "Przetarg na automaty chipowe wart blisko 150 mln dolarów, czterech finalistów (GPT, Hellascom, Schlumberger, Urmet), testy odporności ze skakaniem ze stołu oraz dane o 93% udziale kart 25 i 50 impulsów w sprzedaży."
+        },
+        {
+          "title": "Gazeta Wyborcza Poznań (2 lutego 1998, Maria Konieczna): „Telefony i chipy”",
+          "note": "Informacja o umowie TP S.A. z polsko włoską spółką Telefonica na 5 tysięcy nowych aparatów chipowych w cenie 1325 dolarów za sztukę."
+        },
+        {
+          "title": "Gazeta Wyborcza Częstochowa nr 219 (19 września 2001): „Pytanie o żetony i karty”",
+          "note": "Wypowiedź Zbigniewa Drohobyckiego, rzecznika śląskiego okręgu Telekomunikacji, tłumaczącego wycofanie kart 50 i 100 impulsów ich rzekomą nieopłacalnością i zbyt małym popytem."
+        },
+        {
+          "title": "Interia Wydarzenia (grudzień 2001): „Łódź: Fałszerz zatrzymany”",
+          "url": "https://wydarzenia.interia.pl/lodzkie/news-lodz-falszerz-zatrzymany,nId,1119773",
+          "note": "Sprawa 20 latka z Koluszek zatrzymanego z nagrywarką, kilkuset kartami i dwoma przerobionymi automatami ulicznymi."
+        },
+        {
+          "title": "Interia Wydarzenia (marzec 2002): „Kujawsko pomorskie: Zatrzymano fałszerzy kart telefonicznych”",
+          "url": "https://wydarzenia.interia.pl/kujawsko-pomorskie/news-kujawsko-pomorskie-zatrzymano-falszerzy-kart-telefonicznych,nId,1120384",
+          "note": "Rozbicie grupy w Bydgoszczy: skup zużytych kart za 1 zł, wielokrotne dogrywanie do 25 impulsów, sprzedaż po 3 do 4 zł i zarzuty zagrożone karą minimum 5 lat więzienia."
+        },
+        {
+          "title": "RMF24 (czerwiec 2002): „Wrocław: Rozbity gang fałszerzy kart telefonicznych”",
+          "url": "https://www.rmf24.pl/fakty/ekonomia/news-wroclaw-rozbity-gang-falszerzy-kart-telefonicznych,nId,154419",
+          "note": "Grupa studentów informatyki i prawa działająca od maja 2001 roku: sprzedaż kart na 100 impulsów za 19 zł (16 zł w hurcie) na telefon komórkowy oraz sprzęt do kart chipowych."
+        },
+        {
+          "title": "WP Wiadomości (grudzień 2004): „Olsztyn: Fałszywe karty telefoniczne”",
+          "url": "https://wiadomosci.wp.pl/olsztyn/falszywe-karty-telefoniczne-6039115434422913a",
+          "note": "Zatrzymanie pięciu osób w Olsztynie z ponad 300 przerobionymi kartami telefonicznymi."
+        }
+      ]
+    },
+    {
+      "category": "Reportaże telewizyjne i materiały archiwalne",
+      "items": [
+        {
+          "title": "Raport TVN24 „Phreaking w Polsce” (Andrzej Rębacz, wrzesień 2001, części 1 do 5)",
+          "url": "https://www.youtube.com/watch?v=j7DEmiHjg8U",
+          "note": "Pięcioczęściowy reportaż śledczy TVN24: rozmowy z phreakerami i przedstawicielami TP S.A., pokaz nagrywarki kart, deklaracja TP o stratach poniżej 1% wobec szacunków konkurencji (ponad 40 mln zł rocznie), sprawa linii 0700 i włamań do centralek ponad 60 firm (8 mln zł strat), socjotechnika oraz akcja w Krakowie z numerem FBI."
+        },
+        {
+          "title": "Archiwum TVP (Telesfor.org): Wiadomości TVP z 5 stycznia 1990 roku oraz materiał o automatach w PRL",
+          "url": "https://telesfor.org/wp-content/uploads/Wiadomosci_1990_01_05_automaty.mp4",
+          "note": "Archiwalne relacje telewizyjne o inflacji, braku monet dwudziestozłotowych i problemach z publicznymi aparatami wrzutowymi na przełomie lat 1989 i 1990."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne reportaże telewizyjne i klipy wideo",
+      "items": [
+        {
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 1 (wrzesień 2001)",
+          "url": "https://www.youtube.com/watch?v=j7DEmiHjg8U",
+          "meta": "Materiał archiwalny · YouTube"
+        },
+        {
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 2 (wrzesień 2001)",
+          "url": "https://www.youtube.com/watch?v=S_EgW5u0sns",
+          "meta": "Materiał archiwalny · YouTube"
+        },
+        {
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 3 (wrzesień 2001)",
+          "url": "https://www.youtube.com/watch?v=J7C5WZCdiwM",
+          "meta": "Materiał archiwalny · YouTube"
+        },
+        {
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 4 (wrzesień 2001)",
+          "url": "https://www.youtube.com/watch?v=MPWvyeJImfI",
+          "meta": "Materiał archiwalny · YouTube"
+        },
+        {
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 5 (wrzesień 2001)",
+          "url": "https://www.youtube.com/watch?v=Umz5yUJA4Nk",
+          "meta": "Materiał archiwalny · YouTube"
+        },
+        {
+          "title": "Archiwum TVP: Podwyżki i automaty telefoniczne w PRL",
+          "url": "https://telesfor.org/wp-content/uploads/TVP_podwyzki_automaty_telefoniczne_PRL.mp4",
+          "meta": "Archiwum telewizyjne · Telesfor.org"
+        },
+        {
+          "title": "Archiwum TVP: Wiadomości z 5 stycznia 1990 roku (automaty i drobne)",
+          "url": "https://telesfor.org/wp-content/uploads/Wiadomosci_1990_01_05_automaty.mp4",
+          "meta": "Archiwum telewizyjne · Telesfor.org"
+        }
+      ]
+    },
+    {
+      "category": "Dokumenty źródłowe, skany prasy i zdjęcia archiwalne",
+      "items": [
+        {
+          "title": "Stowarzyszenie Inżynierów Telekomunikacji: „Historia powstania i rozwoju PAS” (strony 8, 9 i 18)",
+          "meta": "Oryginał PDF"
+        },
+        {
+          "title": "Wycinki archiwalne Gazety Wyborczej (1996, 1997, 1998 i 2001)",
+          "meta": "Skany prasowe PDF"
+        },
+        {
+          "title": "Uchwała Sądu Najwyższego z 23 października 2002 r. (sygn. I KZP 31/02)",
+          "url": "https://www.inforlex.pl/dok/tresc,OSN.2002.001.003817600,Uchwala-SN-z-dnia-23-pazdziernika-2002-r-sygn-I-KZP-31-02.html",
+          "meta": "Orzecznictwo SN"
+        },
+        {
+          "title": "Telesfor.org: Dokumentacja fotograficzna aparatów PWATT, AW 7, Urmet TSP 91, TPE 97, CTP I, Ascom eXanto oraz żetonów A, B i C",
+          "url": "https://telesfor.org/automaty/na-karty/",
+          "meta": "Archiwum fotograficzne"
+        }
+      ]
+    }
+  ]
+}
