@@ -13,7 +13,7 @@ from urllib.parse import urlparse
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data" / "episodes"
 SITE_URL = "https://zrodla.nos.com.pl"
-CSS_VER = "4"
+CSS_VER = "5"
 
 GOOGLE_FONTS_LINK = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">\n'

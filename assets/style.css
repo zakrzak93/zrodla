@@ -363,10 +363,13 @@ a {
 
 .featured-thumb {
   position: relative;
+  min-height: 100%;
+  height: 100%;
   aspect-ratio: 16 / 9;
   background: #000;
   overflow: hidden;
   border-right: 1px solid var(--rule-strong);
+  align-self: stretch;
 }
 
 .featured-thumb img {
