@@ -108,42 +108,317 @@
   ],
   "montageCredits": [
     {
-      "category": "Archiwalne reportaże telewizyjne i klipy wideo",
+      "category": "Reportaże telewizyjne, kroniki i archiwalne reklamy",
       "items": [
         {
-          "title": "Raport TVN24 „Phreaking w Polsce” cz. 1 (wrzesień 2001)",
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 1 (wrzesień 2001, kanał hctkko)",
           "url": "https://www.youtube.com/watch?v=j7DEmiHjg8U",
-          "meta": "Materiał archiwalny · YouTube"
+          "meta": "Reportaż TVN24 · YouTube"
         },
         {
-          "title": "Raport TVN24 „Phreaking w Polsce” cz. 2 (wrzesień 2001)",
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 2 (wrzesień 2001, kanał hctkko)",
           "url": "https://www.youtube.com/watch?v=S_EgW5u0sns",
-          "meta": "Materiał archiwalny · YouTube"
+          "meta": "Reportaż TVN24 · YouTube"
         },
         {
-          "title": "Raport TVN24 „Phreaking w Polsce” cz. 3 (wrzesień 2001)",
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 3 (wrzesień 2001, kanał hctkko)",
           "url": "https://www.youtube.com/watch?v=J7C5WZCdiwM",
-          "meta": "Materiał archiwalny · YouTube"
+          "meta": "Reportaż TVN24 · YouTube"
         },
         {
-          "title": "Raport TVN24 „Phreaking w Polsce” cz. 4 (wrzesień 2001)",
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 4 (wrzesień 2001, kanał hctkko)",
           "url": "https://www.youtube.com/watch?v=MPWvyeJImfI",
-          "meta": "Materiał archiwalny · YouTube"
+          "meta": "Reportaż TVN24 · YouTube"
         },
         {
-          "title": "Raport TVN24 „Phreaking w Polsce” cz. 5 (wrzesień 2001)",
+          "title": "Raport TVN24 „Phreaking w Polsce” cz. 5 (wrzesień 2001, kanał hctkko)",
           "url": "https://www.youtube.com/watch?v=Umz5yUJA4Nk",
-          "meta": "Materiał archiwalny · YouTube"
-        },
-        {
-          "title": "Archiwum TVP: Podwyżki i automaty telefoniczne w PRL",
-          "url": "https://telesfor.org/wp-content/uploads/TVP_podwyzki_automaty_telefoniczne_PRL.mp4",
-          "meta": "Archiwum telewizyjne · Telesfor.org"
+          "meta": "Reportaż TVN24 · YouTube"
         },
         {
           "title": "Archiwum TVP: Wiadomości z 5 stycznia 1990 roku (automaty i drobne)",
           "url": "https://telesfor.org/wp-content/uploads/Wiadomosci_1990_01_05_automaty.mp4",
           "meta": "Archiwum telewizyjne · Telesfor.org"
+        },
+        {
+          "title": "Żyrafa TV: Polska Kronika Filmowa (7 grudnia 1994, denominacja złotego)",
+          "url": "https://www.youtube.com/watch?v=iZab_HV5raE",
+          "meta": "Kronika filmowa · YouTube"
+        },
+        {
+          "title": "Retro TVP3 Wrocław: „Karty telefoniczne nie tylko do telefonowania” (1999)",
+          "url": "https://www.youtube.com/watch?v=BLDbsXwceSw",
+          "meta": "Archiwum TVP3 · YouTube"
+        },
+        {
+          "title": "Lubuskie archiwum TVP3: „Nowa placówka Telekomunikacji Polskiej w Zielonej Górze” (22.06.2001)",
+          "url": "https://www.youtube.com/watch?v=5TUYiH6ZH8k",
+          "meta": "Archiwum TVP3 · YouTube"
+        },
+        {
+          "title": "TVN Turbo: „Korzystanie z więziennego telefonu to wyścig z czasem” (Zakład karny)",
+          "url": "https://www.youtube.com/watch?v=ha35rSLyq74",
+          "meta": "Reportaż TVN Turbo · YouTube"
+        },
+        {
+          "title": "Gazeta.pl: „Budki telefoniczne znikną z polskiego krajobrazu?”",
+          "url": "https://www.youtube.com/watch?v=RogbcL63ZiU",
+          "meta": "Materiał reporterski · YouTube"
+        },
+        {
+          "title": "PORTAL TU LEGNICA / DAMI TV: „Budki telefoniczne wyprowadziły się z Legnicy”",
+          "url": "https://www.youtube.com/watch?v=Zs5AMjUDluY",
+          "meta": "Telewizja lokalna · YouTube"
+        },
+        {
+          "title": "Telpol INFO: „Budka telefoniczna: relikt przeszłości?”",
+          "url": "https://www.youtube.com/watch?v=7rN9TCVwwfs",
+          "meta": "Telewizja lokalna · YouTube"
+        },
+        {
+          "title": "SRF Archiv: „Vandalismus in Telefonkabinen” (1977)",
+          "url": "https://www.youtube.com/watch?v=j-wlSTN1hWQ",
+          "meta": "Archiwum SRF · YouTube"
+        },
+        {
+          "title": "RTBF Archives: „Monsieur Zygo: la cabine téléphonique mystérieuse”",
+          "url": "https://www.youtube.com/watch?v=K90ktmqOCr0",
+          "meta": "Archiwum RTBF · YouTube"
+        },
+        {
+          "title": "Kiedyś To Było: Jedna z pierwszych reklam Telekomunikacji Polskiej TP S.A. z lat 90.",
+          "url": "https://www.youtube.com/watch?v=mY1ou-4FxqY",
+          "meta": "Archiwalna reklama TV · YouTube"
+        },
+        {
+          "title": "VHS Maniak: „To ludzka rzecz pogadać: Karta magnetyczna 252 impulsy”",
+          "url": "https://www.youtube.com/watch?v=NXAGbgXgc34",
+          "meta": "Archiwalny spot TP S.A. · YouTube"
+        },
+        {
+          "title": "Throwbacktvads: British Telecom phonecard advert (1990)",
+          "url": "https://www.youtube.com/watch?v=2kDJtfcmyJo",
+          "meta": "Archiwalna reklama TV · YouTube"
+        },
+        {
+          "title": "Archiwalne Reklamy: Reklama Heyah (2004, Polska)",
+          "url": "https://www.youtube.com/watch?v=TfJ8Jet13a4",
+          "meta": "Archiwalna reklama TV · YouTube"
+        },
+        {
+          "title": "Stare i nowe archiwa TV: RTL7, reklama 0700 i zapowiedź programu (1997)",
+          "url": "https://www.youtube.com/watch?v=MqjCX7BLKzU",
+          "meta": "Archiwalna reklama TV · YouTube"
+        },
+        {
+          "title": "Stare i nowe archiwa TV: Polsat, spot 0700 (1998/1999)",
+          "url": "https://www.youtube.com/watch?v=GmbkNDIAQBU",
+          "meta": "Archiwalna reklama TV · YouTube"
+        },
+        {
+          "title": "Stare i nowe archiwa TV: Nasza TV, reklamy 0700 z 1999 roku",
+          "url": "https://www.youtube.com/watch?v=3mRqrk0eYXg",
+          "meta": "Archiwalna reklama TV · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Materiały techniczne, historyczne i kolekcjonerskie (YouTube)",
+      "items": [
+        {
+          "title": "Mateusz Lubecki: „Legendy Polskiego Phreakingu: automat telefoniczny Urmet TSP 91 Niebieski” cz. 1",
+          "url": "https://www.youtube.com/watch?v=JIsBTOqZYaA",
+          "meta": "Prezentacja sprzętu · YouTube"
+        },
+        {
+          "title": "Mateusz Lubecki: „Legendy Polskiego Phreakingu: automat telefoniczny Urmet TSP 91 Niebieski” cz. 2",
+          "url": "https://www.youtube.com/watch?v=JUIzh1MJowI",
+          "meta": "Prezentacja sprzętu · YouTube"
+        },
+        {
+          "title": "TELEPOLIS: „Witek nadaje #33: o historii automatów z Wojtkiem Jabczyńskim z Orange”",
+          "url": "https://www.youtube.com/watch?v=lIakoamfjoY",
+          "meta": "Wywiad · YouTube"
+        },
+        {
+          "title": "Komputer Świat: „Jakie tajemnice kryją dawne karty telefoniczne?”",
+          "url": "https://www.youtube.com/watch?v=1Bb6iPxm2sU",
+          "meta": "Materiał edukacyjny · YouTube"
+        },
+        {
+          "title": "Grzesiek Opowiada: „Od budki telefonicznej po internet z satelity: Co reklamowano na kartach TP S.A.?”",
+          "url": "https://www.youtube.com/watch?v=hKrl-rovCC8",
+          "meta": "Kolekcja kart · YouTube"
+        },
+        {
+          "title": "TheAmisiek: „Automat telefoniczny AW 7”",
+          "url": "https://www.youtube.com/watch?v=MarXdC3vqUY",
+          "meta": "Prezentacja sprzętu · YouTube"
+        },
+        {
+          "title": "COJESTGRANE123456789: „Automat telefon, obrona pracy dyplomowej 1992, ul. Siennicka”",
+          "url": "https://www.youtube.com/watch?v=vnYmrjluoFc",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Connections Museum: „5ESS Switch: Ready For Tomorrow”",
+          "url": "https://www.youtube.com/watch?v=1EMLAukUMEA",
+          "meta": "Archiwum telekomunikacyjne · YouTube"
+        },
+        {
+          "title": "Wojciech Apel: „Hicom300 COIG: Centrala telefoniczna górnictwa”",
+          "url": "https://www.youtube.com/watch?v=EzSYTccOGmU",
+          "meta": "Prezentacja centrali · YouTube"
+        },
+        {
+          "title": "Urmet UK: „The History of Urmet”",
+          "url": "https://www.youtube.com/watch?v=BAc_Cp1lg_Y",
+          "meta": "Materiał firmowy · YouTube"
+        },
+        {
+          "title": "The Blind Walkers & Friends: „Telekomunikacja Polska, stare automaty telefoniczne na monety i karty”",
+          "url": "https://www.youtube.com/watch?v=Gr20P1njqFU",
+          "meta": "Prezentacja sprzętu · YouTube"
+        },
+        {
+          "title": "Saracen: „Fonotelistyka: Karty Magnetyczne”",
+          "url": "https://www.youtube.com/watch?v=cn0Hy4wS1XQ",
+          "meta": "Kolekcja kart · YouTube"
+        },
+        {
+          "title": "equlibrium: „Kolekcja ponad 1500 kart telefonicznych polskich i zagranicznych (pasek i chip)”",
+          "url": "https://www.youtube.com/watch?v=kDyUhIvt2rU",
+          "meta": "Kolekcja kart · YouTube"
+        },
+        {
+          "title": "Kwadrans z Numizmatyką: „Historia żetonów A, B, C i monet w budkach telefonicznych”",
+          "url": "https://www.youtube.com/watch?v=obfocofdfYg",
+          "meta": "Numizmatyka · YouTube"
+        },
+        {
+          "title": "Antique collection: „Rare historical telephone token (A type) of Poland of 1990 of Kremnica mint”",
+          "url": "https://www.youtube.com/watch?v=jx2FyKy-yYs",
+          "meta": "Numizmatyka · YouTube"
+        },
+        {
+          "title": "78rostek Numizmatyka: „PRL 2 Złote 1980”",
+          "url": "https://www.youtube.com/watch?v=2Ai_1ED309o",
+          "meta": "Numizmatyka · YouTube"
+        },
+        {
+          "title": "Zakapior PRL: „5 groszy 1990: katalog numizmatyczny”",
+          "url": "https://www.youtube.com/watch?v=-FO9Ya2xsSE",
+          "meta": "Numizmatyka · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Archiwalne ujęcia miast, miejsc i instytucji",
+      "items": [
+        {
+          "title": "NINATEKA.PL: „Stadion czyli Jarmark Europa” (reż. Andrzej Sapija)",
+          "url": "https://www.youtube.com/watch?v=3Kex92HIqd4",
+          "meta": "Film dokumentalny · YouTube"
+        },
+        {
+          "title": "Korfmaker: „Stadion Dziesięciolecia 1998 Warszawa”",
+          "url": "https://www.youtube.com/watch?v=utZFJ5LLa2I",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "KRONIKA FILMOWA: „Warszawa 1930”",
+          "url": "https://www.youtube.com/watch?v=GmteaKZV6Eg",
+          "meta": "Kronika przedwojenna · YouTube"
+        },
+        {
+          "title": "shakypam: „Warszawa Poland '91”",
+          "url": "https://www.youtube.com/watch?v=fkX14VABP8Q",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Film Tested: „Spacer po Warszawie w roku 1998”",
+          "url": "https://www.youtube.com/watch?v=QgTuvljn9JM",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Januszek00nasz: „VI Światowe Dni Młodzieży Częstochowa, 14 i 15 sierpnia 1991”",
+          "url": "https://www.youtube.com/watch?v=KghNTOCScAE",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "budmac sto: „Centrum Poznania 1993”",
+          "url": "https://www.youtube.com/watch?v=MnU39BcSsRk",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Poland Silesia: „Poznań, lata 90. XX wieku” cz. 3",
+          "url": "https://www.youtube.com/watch?v=qYPq14ASEtU",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "RTK Poznan: „Mój Poznań, moja Wielkopolska: Na Ratajach, między blokami”",
+          "url": "https://www.youtube.com/watch?v=vw4tTGB9BeA",
+          "meta": "Archiwum lokalne · YouTube"
+        },
+        {
+          "title": "Marcin Zaremba: „50 lat Winograd: Winogrady dawniej i dziś”",
+          "url": "https://www.youtube.com/watch?v=uARv5qBppDE",
+          "meta": "Archiwum lokalne · YouTube"
+        },
+        {
+          "title": "FoundVintageVHS: „Bydgoszcz, Poland (1992 VHS)”",
+          "url": "https://www.youtube.com/watch?v=mHoaRW6bM3M",
+          "meta": "Nagranie VHS · YouTube"
+        },
+        {
+          "title": "archiwum kasetowe: „Mini bazar w Koluszkach, wczesne lata 90. (VHS)”",
+          "url": "https://www.youtube.com/watch?v=kP2bzglMBmk",
+          "meta": "Nagranie VHS · YouTube"
+        },
+        {
+          "title": "Olof Nevenius: „Kraków, lipiec 1998”",
+          "url": "https://www.youtube.com/watch?v=eV9FC0OkMqA",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Marek Buczak: „Kraków 2000”",
+          "url": "https://www.youtube.com/watch?v=nwVN6vgwuqM",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Radca Medyczny: „Maluchem przez Wrocław (2004)”",
+          "url": "https://www.youtube.com/watch?v=bl7lfDVbB2E",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Piotr C: „Olsztyn 2004”",
+          "url": "https://www.youtube.com/watch?v=BJ5yc0pCU8g",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "Aleksander Żukowski: „Telefony: Kargowa 1998”",
+          "url": "https://www.youtube.com/watch?v=hjS2Zh62RMM",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "FAMILIA: „Telekomunikacja Polska w Brzegu Dolnym, rok 2000”",
+          "url": "https://www.youtube.com/watch?v=JcQ9uc6FTso",
+          "meta": "Nagranie archiwalne · YouTube"
+        },
+        {
+          "title": "budownictwotv: „Gmach Sądu Najwyższego w Warszawie”",
+          "url": "https://www.youtube.com/watch?v=Skgau9bkPQY",
+          "meta": "Ujęcia instytucji · YouTube"
+        },
+        {
+          "title": "Render Film: „Sąd Najwyższy: architektura”",
+          "url": "https://www.youtube.com/watch?v=snxLKj5red0",
+          "meta": "Ujęcia instytucji · YouTube"
+        },
+        {
+          "title": "WolnyCzyn: „Sąd Apelacyjny w Katowicach (2011)”",
+          "url": "https://www.youtube.com/watch?v=DyNv2tWO4dc",
+          "meta": "Ujęcia instytucji · YouTube"
         }
       ]
     },
