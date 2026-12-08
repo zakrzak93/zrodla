@@ -1,0 +1,104 @@
+{
+  "channel": "kurtyna",
+  "slug": "doda-i-virgin",
+  "title": "Dostał 5 procent od płyty, która zbudowała Virgin",
+  "publishedAt": "2026-10-10",
+  "youtubeId": "tPBRKq70Z_g",
+  "summary": [
+    "W 1973 roku dziewiętnastoletni Mike Oldfield wydał w raczkującej wytwórni Virgin Records instrumentalny album „Tubular Bells”, otrzymując na mocy pierwotnej umowy zaledwie 5 procent tantiem. Wielomilionowa sprzedaż płyty położyła fundament pod biznesowe imperium Richarda Bransona, jednak spory o wynagrodzenie i naciski na komercyjne przeboje doprowadziły do głębokiego konfliktu oraz ukrytej wiadomości alfabetem Morse’a na płycie „Amarok” z 1990 roku.",
+    "Poniżej znajduje się zestawienie autobiografii, wspomnień, artykułów prasowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Autobiografie i wspomnienia",
+      "items": [
+        {
+          "title": "Mike Oldfield: „Changeling: The Autobiography of Mike Oldfield”, Virgin Books, 2007",
+          "url": "https://en.wikipedia.org/wiki/Changeling:_The_Autobiography_of_Mike_Oldfield",
+          "note": "Autobiografia artysty opisująca sesje nagraniowe w studiu The Manor, warunki kontraktu z Virgin Records, ataki paniki przed występem w Queen Elizabeth Hall oraz tło powstania płyty „Amarok”."
+        },
+        {
+          "title": "Richard Branson: „Losing My Virginity: How I Survived, Had Fun, and Made a Fortune Doing Business My Way”, Virgin Books, 1998",
+          "note": "Wspomnienia założyciela Virgin dotyczące odkrycia dema „Tubular Bells”, roli płyty w finansowaniu całej grupy kapitałowej oraz historii przekonania Oldfielda do koncertu za pomocą kluczyków do bentleya."
+        },
+        {
+          "title": "Richard Branson Blog (Virgin.com): „The album that changed my life”",
+          "url": "https://www.virgin.com/branson-family/richard-branson-blog/the-album-that-changed-my-life",
+          "note": "Autorski wpis Richarda Bransona przypominający okoliczności wydania „Tubular Bells” w maju 1973 roku i znaczenie albumu dla Virgin Records."
+        },
+        {
+          "title": "Richard Branson Blog (Virgin.com): „Turning back the clock with Mike Oldfield”",
+          "url": "https://www.virgin.com/branson-family/richard-branson-blog/turning-back-the-clock-with-mike-oldfield",
+          "note": "Wpis dokumentujący pojednanie po latach i wspólne spojrzenie na historyczny początek współpracy."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły i opracowania muzyczne",
+      "items": [
+        {
+          "title": "EskaROCK: „»Tubular Bells« Mike’a Oldfielda: jak mroczny horror zbudował imperium Richarda Bransona”",
+          "url": "https://www.eskarock.pl/radar/tubular-bells-mikea-oldfielda-jak-mroczny-horror-zbudowal-imperium-richarda-bransona-aa-TBYX-k4gH-HEoV.html",
+          "note": "Omówienie odrzucenia dema przez wielkie wytwórnie, wykorzystania motywu muzycznego w filmie „Egzorcysta” oraz finansowych skutków sukcesu płyty."
+        },
+        {
+          "title": "ArtRock.pl: Recenzja i historia albumu „Amarok” Mike’a Oldfielda",
+          "url": "https://artrock.pl/recenzje/52644/oldfield_mike_amarok.html",
+          "note": "Szczegółowa analiza godzinnego protest albumu z 1990 roku oraz ukrytego w nim przekazu alfabetem Morse’a."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa dyskograficzne i encyklopedyczne",
+      "items": [
+        {
+          "title": "Mike Oldfield Official: Archiwum wydawnicze „Tubular Bells (Deluxe Edition)”",
+          "url": "https://www.mikeoldfieldofficial.com/releases-archive/tubular-bells-deluxe-edition/",
+          "note": "Dane produkcyjne, daty sesji nagraniowych w The Manor oraz dokumentacja późniejszego odzyskania praw przez artystę."
+        },
+        {
+          "title": "Wikipedia (EN): Hasła „Tubular Bells”, „Amarok (Mike Oldfield album)” oraz „Mike Oldfield”",
+          "url": "https://en.wikipedia.org/wiki/Tubular_Bells",
+          "note": "Zestawienie sprzedaży światowej, historii kontraktu 5 procent tantiem, notowań oraz odniesień do sporu z Richardem Bransonem."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Fragmenty utworów (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Mike Oldfield: „Tubular Bells (Part One)”",
+          "meta": "1973 · album „Tubular Bells”, Virgin Records"
+        },
+        {
+          "title": "Mike Oldfield: „Moonlight Shadow”",
+          "meta": "1983 · album „Crises”, Virgin Records"
+        },
+        {
+          "title": "Mike Oldfield: „Amarok” (fragment z sygnałem alfabetem Morse’a)",
+          "meta": "1990 · album „Amarok”, Virgin Records"
+        },
+        {
+          "title": "Mike Oldfield: „Tubular Bells II”",
+          "meta": "1992 · Warner Music UK"
+        }
+      ]
+    },
+    {
+      "category": "Okładki albumów i materiały archiwalne",
+      "items": [
+        {
+          "title": "Okładki albumów: „Tubular Bells” (1973), „Earth Moving” (1989), „Amarok” (1990) oraz „Tubular Bells II” (1992)",
+          "meta": "Virgin Records / Warner Music"
+        },
+        {
+          "title": "Archiwalne nagrania z premiery koncertowej w Queen Elizabeth Hall (1973) oraz wywiady z Mike’em Oldfieldem i Richardem Bransonem",
+          "meta": "Archiwa telewizyjne BBC i Virgin"
+        }
+      ]
+    }
+  ]
+}

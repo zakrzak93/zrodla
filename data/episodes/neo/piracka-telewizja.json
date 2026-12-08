@@ -1,0 +1,427 @@
+{
+  "channel": "neo",
+  "slug": "piracka-telewizja",
+  "title": "Piraci w polskim eterze. Nieopowiedziana historia",
+  "publishedAt": "2026-11-23",
+  "youtubeId": "mQ6xJxZlSSI",
+  "summary": [
+    "29 sierpnia 1994 roku o godzinie 10:02 inspektorzy Państwowej Agencji Radiokomunikacyjnej wraz z policją przerwali emisję serialu MacGyver i zaplombowali nadajniki sześciu stacji sieci Polonia 1, w tym szczecińskiej PTV Morze. Choć lokalni nadawcy bez koncesji działali od końca lat osiemdziesiątych, dopiero rozstrzygnięcie pierwszego ogólnopolskiego konkursu koncesyjnego na korzyść Polsatu i zarzuty zajmowania pasm wojskowych doprowadziły do masowej czystki w eterze.",
+    "Poniżej znajduje się zestawienie publikacji urzędowych, raportów rynkowych, archiwalnych artykułów prasowych oraz nagrań telewizyjnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty regulacyjne, raporty i analizy branżowe",
+      "items": [
+        {
+          "title": "Krajowa Rada Radiofonii i Telewizji: Publikacja „Między misją, rynkiem i polityką” (historia początków KRRiT i pierwszego procesu koncesyjnego)",
+          "url": "http://www.archiwum.krrit.gov.pl/Data/Files/_public/Portals/0/publikacje-krrit/miedzy-misja-rynkiem-i-polityka.pdf",
+          "note": "Kontekst wejścia w życie ustawy o radiofonii i telewizji z 1992 roku, początków działalności Rady w 1993 roku, pułapki karnej art. 52 oraz przyznania ogólnopolskiej koncesji telewizji Polsat 1 marca 1994 roku."
+        },
+        {
+          "title": "Kwartalnik Policyjny Centrum Szkolenia Policji (2/2021): „Wspólnie w walce z piractwem w Internecie. 20 lat działalności Stowarzyszenia Sygnał”",
+          "url": "https://kwartalnik.csp.edu.pl/kp/archiwum-1/2021/22021/4818,Wspolnie-w-walce-z-piractwem-w-Internecie-20-lat-dzialalnosci-Stowarzyszenia-Syg.html",
+          "note": "Geneza Porozumienia Przeciw Piractwu z wiosny 2001 roku (Canal+, HBO, UPC, Wizja TV), zwalczanie nielegalnych podłączeń kablowych i przerabiania kart satelitarnych oraz przejście do walki z cardsharingiem i IPTV."
+        },
+        {
+          "title": "Press.pl (2023): Omówienie raportu Deloitte Advisory dla Stowarzyszenia Sygnał o kradzieży treści wideo w internecie",
+          "url": "https://www.press.pl/tresc/77641,raport-deloitte-advisory-o-piractwie-w-sieci_-kradnie-mniej-osob_-ale-kwoty-coraz-wyzsze",
+          "note": "Szacunki Deloitte za 2023 rok wskazujące na około 7,3 mln użytkowników pirackiego wideo w Polsce, blisko 3 mld zł rocznych strat branży audiowizualnej oraz ponad 110 mln zł strat na samym nielegalnym IPTV."
+        },
+        {
+          "title": "Wirtualne Media (lipiec 2026): Skala piractwa IPTV w Polsce i wypowiedź prezes Stowarzyszenia Sygnał Teresy Wierzbowskiej",
+          "url": "https://www.wirtualnemedia.pl/piractwo-iptv-liczba-uzytkownikow-polska-canal-plus-eleven-sports-polsat-eurosport-konferencja-listy-m3u-blokada-konsekwencje,7355220483537056a",
+          "note": "Dane Audiovisual Anti Piracy Alliance o około 444 tysiącach użytkowników nielegalnych list IPTV w Polsce, średnia cena pakietu około 4,5 euro oraz diagnoza zmian modelu pirackiego w stronę zagranicznych serwerów."
+        },
+        {
+          "title": "Sondaż CBOS z września 1994 roku oraz kontrola Najwyższej Izby Kontroli dotycząca pasm częstotliwości",
+          "note": "Badanie opinii publicznej pokazujące 59% brak zasięgu pirackich stacji w kraju, 60% poparcie dla ich zamknięcia i 71% pozytywnych ocen wśród samych widzów, a także ustalenia NIK w sprawie blokowania cywilnych pasm przez resorty siłowe."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa i historia stacji lokalnych",
+      "items": [
+        {
+          "title": "wSzczecinie.pl: Kulisy zamknięcia szczecińskiej PTV Morze z 29 sierpnia 1994 roku",
+          "url": "https://wszczecinie.pl/powstal-film-o-jednej-z-pierwszych-prywatnych-telewizji-w-polsce-zamkniecie-szczecinskiej-ptv-morze-wywolalo-poruszenie/51239",
+          "note": "Relacja z policyjnego wejścia do redakcji podczas emisji serialu MacGyver o 10:02, nagrania ulicznej sondy Roberta Abelite oraz protestów mieszkańców."
+        },
+        {
+          "title": "Kurier Szczeciński (24kurier.pl): „Prywatna Telewizja Morze. Rejs na nieznany ląd”",
+          "url": "https://24kurier.pl/ekurier/prywatna-telewizja-morze-rejs-na-nieznany-lad/",
+          "note": "Historia szczecińskiej stacji wchodzącej w skład sieci Polonia 1 Nicoli Grauso oraz okoliczności wyłączenia nadajników w sierpniu 1994 roku."
+        },
+        {
+          "title": "Prestiż Trójmiasto: „Piracka telewizja lat 90.” (historia gdańskiej Sky Oruni)",
+          "url": "https://prestiztrojmiasto.pl/magazyn/162/kultura-sztuka-i-rozrywka/piracka-telewizja-lat-90",
+          "note": "Wspomnienia założyciela Zbigniewa Klewiado z warsztatu przy ul. Nowiny, nadawania z gwoździem zamiast anteny, kontroli PAR oraz umarzanych spraw przed kolegium przy ul. Piwnej w Gdańsku."
+        },
+        {
+          "title": "Kronika policyjna i sądowa: Sprawy piractwa kablowego i satelitarnego (2001 do 2024)",
+          "note": "Komunikaty i relacje z akcji przeciwko pirackim filtrom Canal+ z 1996 roku, zatrzymania na giełdzie w Krakowie (maj 2001) i Radomiu (czerwiec 2002), rozbicia sieci cardsharingu w powiecie mrągowskim (luty 2020) oraz wyroku Sądu Rejonowego w Wieliczce (listopad 2020)."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalne nagrania telewizyjne",
+      "items": [
+        {
+          "title": "Archiwum PTV Morze (YouTube): Ostatnia minuta emisji stacji z 29 sierpnia 1994 roku (godz. 10:02)",
+          "url": "https://www.youtube.com/watch?v=B4ro24-d5b4",
+          "note": "Oryginalny zapis przerwanej transmisji odcinka serialu MacGyver i plombowania nadajnika w Szczecinie."
+        },
+        {
+          "title": "Archiwum PTV Morze (YouTube): Ostatni program dnia stacji na 29 sierpnia 1994 roku",
+          "url": "https://www.youtube.com/watch?v=8ZWYsJ_7wAA",
+          "note": "Zapis zapowiedzi programowej i ramówki PTV Morze z dnia policyjnego zamknięcia nadajników Polonii 1."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa telewizyjne, nagrania VHS i materiały prasowe",
+      "items": [
+        {
+          "title": "Archiwalne nagrania emisji PTV Morze, Sky Orunia, PTV Echo, Top Canal, Polonia 1 i wczesnego Polsatu",
+          "meta": "Archiwum telewizyjne"
+        },
+        {
+          "title": "Skan przepisów ustawy o radiofonii i telewizji, raporty Stowarzyszenia Sygnał oraz komunikaty policyjne o cardsharingu",
+          "meta": "Dokumentacja i raporty"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "arch5000: „20 lat Polsatu cz 2”",
+          "url": "https://www.youtube.com/watch?v=-1gbOiS7M6o",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rychu: „Pierwsza telewizja kablowa w Polsce: Koło”",
+          "url": "https://www.youtube.com/watch?v=0SqXhTayN7E",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AnalogNoise: „Polonia 1 (PTV Krater): Zapowiedzi, reklamy i ident (23.07.1994)”",
+          "url": "https://www.youtube.com/watch?v=1gIG-tFIySs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PTV MORZE 1991-94: „CO DALEJ Z PTV MORZE”",
+          "url": "https://www.youtube.com/watch?v=1jqjfCi9ZW4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Pomorska Policja: „ZATRZYMANY ZA NIELEGALNE UDSOTĘPNIANIE SYGNAŁU TELEWIZYJNEGO”",
+          "url": "https://www.youtube.com/watch?v=1vaOD977C9U",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "analizafilmu: „PKF 1994 Bez przedawnienia & Spotkanie & Unia Wolności”",
+          "url": "https://www.youtube.com/watch?v=34w3fcvag6w",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „LITHUANIA: FILM MAKERS FIGHT AGAINST PIRATE VIDEO INDUSTRY”",
+          "url": "https://www.youtube.com/watch?v=3fazYFa5JZY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "szyziel: „Echa Miasta (m.in. przygotowania do sylwestra), PTV Echo Wrocław (30.12.1993)”",
+          "url": "https://www.youtube.com/watch?v=4Vz9dwfr458",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TheTapeVault: „Polonia 1 (PTV Morze): Zapowiedzi, spot Klubu Polonii 1 i reklamy (1993-94)”",
+          "url": "https://www.youtube.com/watch?v=4iiFgE-uMjA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Gazeta.pl: „Knapik: Lektor nie może byś drewnem. Nie może mówić: \"Kocham cię, kocham cię, zabije cię\".”",
+          "url": "https://www.youtube.com/watch?v=4xGrKKzBCmA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Radio Wrocław: „PTV #Echo: Pierwsza #prywatna #telewizja w Polsce”",
+          "url": "https://www.youtube.com/watch?v=6CmndGtqhmY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Archiwizator TV: „FRAGMENT INFORMACJI POLSAT-u 30.08.1994”",
+          "url": "https://www.youtube.com/watch?v=6KhANNPmY_E",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Paul Morgan: „Kodi Box Prosecution on the BBC One Show 25/10/17”",
+          "url": "https://www.youtube.com/watch?v=6d1j-riQStM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "qwerk1: „Polonia 1: Reklamy, oświadczenie rzecznika prasowego stacji, studio, zapowiedzi (09.1994) BETAMAX”",
+          "url": "https://www.youtube.com/watch?v=7qcHR5p9_Iw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Onet Rano: „\"Piractwo treści się opłaca, dlatego funkcjonuje\": Teresa Wierzbowska | #OnetRANO”",
+          "url": "https://www.youtube.com/watch?v=8oPRJtVJq_o",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "arch5000: „W kanale: PKF 92-46 Kronika 1992”",
+          "url": "https://www.youtube.com/watch?v=DYOQIsa8MU4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "BBC Archive: „1982: The PERILS of COUNTERFEIT Video Tapes | Inside Information | Retro Tech | BBC Archive”",
+          "url": "https://www.youtube.com/watch?v=DrxhRFOi0Aw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TheTapeVault: „Polonia 1 (PTV Echo): Zapowiedzi, reklamy, ident PTV Echo, reklamy lokalne i konkurs (30.01.1995)”",
+          "url": "https://www.youtube.com/watch?v=FNe8BDwFSd0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "itvm pl: „Elektroniczna giełda przeniosła się do Mysłowic”",
+          "url": "https://www.youtube.com/watch?v=GafViWod87w",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KRONIKA FILMOWA: „Sieroty po PGR-ach: rok 1994”",
+          "url": "https://www.youtube.com/watch?v=Gz3qbV3aJSs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Analog Retro TV: „Analog Retro TV: Reklama polskiego Canal+ zakodowana w Nagravision Syster”",
+          "url": "https://www.youtube.com/watch?v=I7AIVcZZF6c",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "EUROPOL: „Illegal streaming service with over 2 million subscribers worldwide switched off”",
+          "url": "https://www.youtube.com/watch?v=JBP2I-6ZGi8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "DobaTV: „54-latek udostępniał nielegalny sygnał telewizyjny”",
+          "url": "https://www.youtube.com/watch?v=JWxHBDeHpc0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "thisisvhshell: „Drużyna A: czołówka serialu, Polonia 1”",
+          "url": "https://www.youtube.com/watch?v=KRBcgkiDB4w",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Banister306: „Canal+ Polska reklama kanału.wmv”",
+          "url": "https://www.youtube.com/watch?v=KcFGdTW8jOw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PiotrexArchiwum2: „HBO: Zapowiedź \"Za chwilę\", ident i zapowiedzi (11.1996?)”",
+          "url": "https://www.youtube.com/watch?v=L6bmbvaAb4M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "kraomi: „Polonia 1/TV Krater: fragment przejścia, ident i \"Wiadomości TV Krater\" (13.11.1993)”",
+          "url": "https://www.youtube.com/watch?v=LH-p8O5HZZ0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "City&City TV: „Nicola Grauso spiega il futuro e la rivoluzione Internet nel 1995”",
+          "url": "https://www.youtube.com/watch?v=NTXYjykj7Pk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Maciek: „PolSat Informacje 06.11.1993”",
+          "url": "https://www.youtube.com/watch?v=Na6kOL-fC4U",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MK_2N3055: „PKF: Magnetowidy znad Wisły”",
+          "url": "https://www.youtube.com/watch?v=PKYBVu5GQPY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KWP Olsztyn: „Radiowóz, tramwaj i rowery na ulicach Olsztyna podczas Europejskiego Dnia Bez Samochodu”",
+          "url": "https://www.youtube.com/watch?v=TLPg9UZ0BLk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Andrzej Tadeusz Kijowski MisjaTV: „Nicola Grauso w rozmowie z A.T.Kijowskim: Prawo do istnienia”",
+          "url": "https://www.youtube.com/watch?v=TitOe5ArDmk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "martek104: „Reklama Cyfra+ (fuzja z WizjaTV)”",
+          "url": "https://www.youtube.com/watch?v=V2Hzmpny8BY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ArchiwumTV: „PTV Rondo (sieć Polonia 1): blok reklamowy (pocz. lat 90)”",
+          "url": "https://www.youtube.com/watch?v=VFWcSO_lNc4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Fan Polsat Fun HD: „Canal+ Polska: ident na zakończenie programu z lat 1995-1997”",
+          "url": "https://www.youtube.com/watch?v=VPE3lNX3jFE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CBC News Nova Scotia: „How an illegal IPTV streaming service got busted”",
+          "url": "https://www.youtube.com/watch?v=WJ093vxs3-o",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Sport: „SKOKI I GEST WŁADYSŁAWA KOZAKIEWICZA PODCZAS IO 1980 W MOSKWIE. ZŁOTY MEDAL POLAKA”",
+          "url": "https://www.youtube.com/watch?v=WZQIaKLSJo0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KWPBydgoszcz: „Policjanci przerwali proceder sharingu”",
+          "url": "https://www.youtube.com/watch?v=X1kHYnm2B2Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "BartStar24TV: „Polsat: Oprawa graficzna (1994: 1996)”",
+          "url": "https://www.youtube.com/watch?v=ZpYNT3DOPrw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "POLSKA KRONIKA FILMOWA TV: „Polska Kronika Filmowa nr 49 z 7.12.1994 R.”",
+          "url": "https://www.youtube.com/watch?v=_1oRHZoLhGE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Polsat: „Grupa Polsat Plus. Wybierz swoje wszystko.”",
+          "url": "https://www.youtube.com/watch?v=b1t7gHjeCAo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "VHS ARCHEO: „1993: Polsat: Studio: 1993.04.12”",
+          "url": "https://www.youtube.com/watch?v=b42mxBGMMxg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Michał Kropiwnicki: „MacGyver: intro PL HD”",
+          "url": "https://www.youtube.com/watch?v=b69VvpFMKk4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retro TVP3 Wrocław: „Prywatna Telewizja \"Echo\" nadaje nielegalnie?: Retro TVP Wrocław”",
+          "url": "https://www.youtube.com/watch?v=bOt9UvK4Pz0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retro TVP3 Wrocław: „Pospolite ruszenie ws. TV ECHO: Retro TVP Wrocław”",
+          "url": "https://www.youtube.com/watch?v=bhm7DR-EFe0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MMC Polska: „Z. Benbenek, Prezes Grupy ZPR Media o nagrodzie w kategorii Człowiek Roku 2015”",
+          "url": "https://www.youtube.com/watch?v=eePF0DM07nA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "BartStar24TV: „Oprawa graficzna CANAL+ z okazji 25 lecia (16.05.2020: 31.12.2020)”",
+          "url": "https://www.youtube.com/watch?v=fohZ-eFGNbM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "arch5000: „Komu kanał? PKF 94/04 Kronika 1994”",
+          "url": "https://www.youtube.com/watch?v=h2AwH76cS7s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "inconnu du quatre-vingt douze: „Canal Plus pologne (Polish: Polska) 1995: ouverture antenne: surprise at 2mns 24 s (opening)”",
+          "url": "https://www.youtube.com/watch?v=jYAd4tAPI24",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TheTapeVault: „Polonia 1 (TV-ES): Zapowiedzi, reklamy, identy i przejście na program lokalny (20.03.1993)”",
+          "url": "https://www.youtube.com/watch?v=l4eHr7zFfaI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Igi TV i Radio: „[REUPLOAD] Polonia 1: Kompilacja opraw graficznych lokalnych stacji”",
+          "url": "https://www.youtube.com/watch?v=m3v-THyeoxE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MarcArchiwum: „Polsat: Fragment zapowiedzi i Informacje (18:45) (fragmenty): 08.07.1997”",
+          "url": "https://www.youtube.com/watch?v=mR9qjoZsy2k",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "dakra1: „Giełda Elektroniczna w Sosnowcu Milowicach 2010 rok.”",
+          "url": "https://www.youtube.com/watch?v=oVcU2V-9P9c",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Polsat: „Gala 25-lecia Telewizji Polsat: Historia”",
+          "url": "https://www.youtube.com/watch?v=pyuEDk1esBw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TheTapeVault: „Polonia 1: Reklamy i studio (1994)”",
+          "url": "https://www.youtube.com/watch?v=qGNfIWYtUDU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Stare i nowe archiwa TV: „Polonia 1/PTV Echo: Zapowiedzi, blok reklamowy i nagłe wyłączenie nadajnika (luty/marzec 1994)”",
+          "url": "https://www.youtube.com/watch?v=qmKFGRGbKxo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TheTapeVault: „Polonia 1 (TV-ES): Zapowiedzi, reklamy, ident i studio (10.03.1994)”",
+          "url": "https://www.youtube.com/watch?v=qxH41QBSydM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "EUROPOL: „Huge hit to illegal IPTV distributors in Bulgaria”",
+          "url": "https://www.youtube.com/watch?v=rZ4zm6_NvUY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVpica: „Canal+: Reklama Cyfry+ i zapowiedzi dnia 10 marca 2002 roku”",
+          "url": "https://www.youtube.com/watch?v=rhvdnNfvugk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Linus Tech Tips: „This $20 Android TV Streaming Box is Great for Pirates: Android TV Device Roundup”",
+          "url": "https://www.youtube.com/watch?v=sdLnieL90d0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "raf alpl: „Tuner Pioneer BCT 1330 zaping programów z kartą PrePaid Cyfra + pl”",
+          "url": "https://www.youtube.com/watch?v=siLHk8oqmMc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PKaseterPL: „PoIsat: reklamy, zapowiedź, telezakupy, studio, fragment Informacji: 29.03.1994”",
+          "url": "https://www.youtube.com/watch?v=uDqFKoXXaEc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Robert Molski: „MTK Miechowicka Telewizja Kablowa Miechowice 1992   HD 720p”",
+          "url": "https://www.youtube.com/watch?v=vPkeZeYePaQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jakiś TypOfficial: „Canal+: Zapowiedzi I zakończenie programu 23.11.1995”",
+          "url": "https://www.youtube.com/watch?v=xQVCsgXmEYk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Niezależny Serwis Wiadomości 2: „Nielegalnie udostępniał cyfrową telewizję. 35-latek zatrzymany za sharing.”",
+          "url": "https://www.youtube.com/watch?v=yc-KSJiSUF8",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

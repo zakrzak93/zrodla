@@ -1,0 +1,87 @@
+{
+  "channel": "neo",
+  "slug": "chomikuj",
+  "title": "Chomik miał miliard plików. Co z niego zostało?",
+  "publishedAt": "2026-09-28",
+  "youtubeId": "0741S5DqCds",
+  "summary": [
+    "Założony w 2006 roku za około 700 złotych przez braci Mariusza i Piotra Truszkowskich serwis Chomikuj.pl zaczynał jako studencki dysk do wymiany notatek, by dzień po zamknięciu Megaupload przekroczyć miliard plików. Podczas gdy użytkownik z Olsztyna musiał zapłacić 3500 złotych za udostępniony w folderze podręcznik do włoskiego, piętnaście wydawnictw procesowało się ze spółkami stojącymi za portalem od 2012 roku na Cyprze i w Belize, a sprawa w 2024 roku wróciła do ponownego rozpoznania.",
+    "Poniżej znajduje się zestawienie orzeczeń sądowych, raportów międzynarodowych oraz publikacji prasowych i branżowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Orzecznictwo sądowe i raporty międzynarodowe",
+      "items": [
+        {
+          "title": "Wyrok Sądu Najwyższego z dnia 27 maja 2022 roku (sygn. akt II CSKP 3/22) w sprawie Stowarzyszenia Filmowców Polskich przeciwko Chomikuj.pl",
+          "url": "https://zapa.org.pl/aktualnosci/korzystny-wyrok-sadu-najwyzszego-w-sprawie-chomikuj-pl",
+          "note": "Prawomocne oddalenie skargi kasacyjnej w procesie o filmy „Katyń”, „Wenecja” i „Dzień świra”. SN uznał, że płatny model transferu i system punktów wyraźnie stymulują naruszenia praw autorskich."
+        },
+        {
+          "title": "Kancelaria Wiński: Omówienie wyroku Sądu Najwyższego II CSKP 3/22",
+          "url": "https://winski.pl/aktualnosci/wazny-wyrok-sadu-najwyzszego-w-sprawie-portali-oferujacych-hosting-plikow/",
+          "note": "Analiza argumentacji Sądu Najwyższego w sprawie braku statusu biernego pośrednika oraz obowiązku wyłapywania kolejnych kopii filmów objętych pozwem."
+        },
+        {
+          "title": "Polska Izba Książki: Wyrok Sądu Apelacyjnego w Warszawie w sprawie FS File Solutions Limited przeciwko PIK",
+          "url": "https://www.pik.org.pl/upload/files/FS%20File%20Solutions%20v%20PIK%20wyrok%20SA%20z%20uzasadnieniem.pdf",
+          "note": "Oryginalny dokument PDF potwierdzający oddalenie pozwu cypryjskiej spółki prowadzącej Chomikuj.pl przeciwko Polskiej Izbie Książki za nazwanie serwisu pirackim."
+        },
+        {
+          "title": "Prawo.pl (2023 i 2024): Proces piętnastu wydawnictw przeciwko operatorom Chomikuj.pl",
+          "url": "https://www.prawo.pl/prawo/chomikujpl-vs-wydawcy-ksiazek-wolters-kluwer,529768.html",
+          "note": "Historia pozwu złożonego 15 listopada 2012 roku, oddalenia go w kwietniu 2023 roku ze względu na przeniesienie serwisu z cypryjskiej spółki do Kelo Corporation w Belize oraz uchylenia wyroku przez sąd apelacyjny w 2024 roku."
+        },
+        {
+          "title": "Office of the United States Trade Representative (USTR): Review of Notorious Markets (2019 oraz 2021)",
+          "url": "https://ustr.gov/sites/default/files/IssueAreas/IP/2021%20Notorious%20Markets%20List.pdf",
+          "note": "Oficjalne raporty rządu USA umieszczające Chomikuj.pl wśród światowych rynków naruszających prawa autorskie, opisujące system punktów, nieustaloną lokalizację serwerów oraz późniejsze zdjęcie serwisu z listy po zapowiedzi kasowania niepobieranych plików."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa, dochodzenia i dane rynkowe",
+      "items": [
+        {
+          "title": "Wirtualne Media (2019): „Serwis Chomikuj.pl ścigany przez organizację RIAA”",
+          "url": "https://www.wirtualnemedia.pl/serwis-chomikuj-pl-scigany-przez-organizacje-riaa-zablokowalismy-dostep-do-plikow-dlaczego,7171053033006721a",
+          "note": "Wystąpienie amerykańskiego stowarzyszenia RIAA o nakaz sądowy wobec firmy Cloudflare w celu ujawnienia nazwisk, adresów i danych płatniczych właścicieli Chomikuj.pl."
+        },
+        {
+          "title": "TorrentFreak (22 czerwca 2019): „RIAA Targets Large Polish File Hosting Site Chomikuj”",
+          "url": "https://torrentfreak.com/riaa-targets-large-polish-file-hosting-site-chomikuj-190622/",
+          "note": "Szczegóły wniosku RIAA w Stanach Zjednoczonych oraz statystyki zgłoszeń naruszeń praw autorskich kierowanych do wyszukiwarek."
+        },
+        {
+          "title": "CD Action: Wyrok Sądu Najwyższego w sprawie filmów na Chomikuj.pl",
+          "url": "https://cdaction.pl/newsy/zapadl-wyrok-w-sprawie-serwisu-chomikuj-pl/",
+          "note": "Podsumowanie przełomowego rozstrzygnięcia kończącego spór Stowarzyszenia Filmowców Polskich oraz zasad usuwania kont naruszających prawa."
+        },
+        {
+          "title": "Relacje prasowe i blogowe (2012 do 2022): Sprawy użytkowników z Olsztyna i Gorzowa Wielkopolskiego, dane Megapanel oraz publikacje Polityki, Dziennik.pl i Spider's Web",
+          "note": "Wyrok Sądu Rejonowego w Olsztynie z listopada 2014 roku (3500 zł dla wydawnictwa Longpress za podręcznik „Italiano Metodo Diretto”), sprawa z Gorzowa, przekroczenie miliarda plików 20 stycznia 2012 roku dzień po zamknięciu Megaupload oraz odpływ użytkowników po wejściu Spotify i Netfliksa."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Zrzuty archiwalne serwisu, dokumenty sądowe i materiały prasowe",
+      "items": [
+        {
+          "title": "Archiwalne zrzuty strony głównej Chomikuj.pl z lat 2007 do 2013 (licznik plików, Chomik Player, pakiety transferu SMS oraz aplikacja ChomikBox)",
+          "meta": "Archiwum internetowe"
+        },
+        {
+          "title": "Skany uzasadnienia wyroku Sądu Najwyższego II CSKP 3/22 oraz raportów USTR Notorious Markets (2018 do 2021)",
+          "meta": "Dokumenty urzędowe i orzecznictwo"
+        },
+        {
+          "title": "Materiały telewizyjne i prasowe o zamknięciu Megaupload (styczeń 2012) oraz rozwoju platform streamingowych w Polsce",
+          "meta": "Archiwum telewizyjne i prasowe"
+        }
+      ]
+    }
+  ]
+}

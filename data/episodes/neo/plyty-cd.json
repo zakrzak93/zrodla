@@ -1,0 +1,105 @@
+{
+  "channel": "neo",
+  "slug": "plyty-cd",
+  "title": "Płyty CD były za dobre, żeby przetrwać",
+  "publishedAt": "2026-09-19",
+  "youtubeId": "Yc-kUQugSNk",
+  "summary": [
+    "Standard płyty kompaktowej opracowany wspólnie przez Philipsa i Sony w 1980 roku miał oferować trwały i odporny na zużycie dźwięk cyfrowy, a album Brothers in Arms zespołu Dire Straits z 1985 roku jako pierwszy przekroczył próg miliona sprzedanych płyt CD. Ta sama cyfrowa doskonałość bezstratnego zapisu sprawiła jednak, że wraz z pojawieniem się domowych nagrywarek, formatu MP3, Napstera w 1999 roku oraz później sklepu iTunes i streamingu płyta CD stała się najłatwiejszym źródłem idealnych kopii.",
+    "Poniżej znajduje się zestawienie dokumentów technicznych, baz pomiarów dynamiki, publikacji muzycznych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Specyfikacje techniczne i bazy danych",
+      "items": [
+        {
+          "title": "Dutch Audio Classics: Komunikat prasowy firmy Philips z okazji 25 lecia płyty CD (2007)",
+          "url": "https://dutchaudioclassics.nl/philips_press_cd_25_year_anniversary_2007/",
+          "note": "Archiwalny komunikat dokumentujący współpracę Philipsa i Sony, parametry formatu oraz uruchomienie pierwszej komercyjnej tłoczni w Langenhagen w sierpniu 1982 roku."
+        },
+        {
+          "title": "Wikipedia: „Compact Disc Digital Audio” (standard Red Book)",
+          "url": "https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio",
+          "note": "Parametry techniczne specyfikacji Red Book z 1980 roku: zapis PCM 16 bitów, częstotliwość próbkowania 44,1 kHz oraz pojemność czasowa płyty."
+        },
+        {
+          "title": "Dynamic Range Database: Pomiary zakresu dynamiki wydań albumów Dire Straits na CD",
+          "url": "https://dr.loudness-war.info/?artist=dire%20straits",
+          "note": "Baza danych dokumentująca zjawisko wojny o głośność na przykładzie różnic dynamiki między wczesnymi tłoczeniami CD z lat 80. a późniejszymi remasterami."
+        }
+      ]
+    },
+    {
+      "category": "Publikacje muzyczne, prasa i historia branży fonograficznej",
+      "items": [
+        {
+          "title": "High Fidelity (luty 2006): „Dire Straits: Brothers in Arms”",
+          "url": "https://www.highfidelity.pl/artykuly/0602/brothers.html",
+          "note": "Polska analiza historyczna i realizacyjna piątego albumu Dire Straits z 1985 roku, zrealizowanego całkowicie w domenie cyfrowej (kod SPARS: DDD)."
+        },
+        {
+          "title": "Classical Music / BBC Music Magazine: Historia sukcesu płyty CD „Brothers in Arms”",
+          "url": "https://www.classical-music.com/features/recordings/dire-straits-brothers-in-arms",
+          "note": "Opis partnerstwa promocyjnego Philipsa i Dire Straits oraz przekroczenia granicy miliona egzemplarzy sprzedanych na płytach kompaktowych."
+        },
+        {
+          "title": "What Hi Fi?: Analiza roli albumu Brothers in Arms w popularyzacji odtwarzaczy CD",
+          "url": "https://www.whathifi.com/hi-fi/vinyl/this-album-was-the-1980s-poster-boy-for-cd-but-i-massively-prefer-it-on-vinyl",
+          "note": "Kontekst cen sprzętu oraz płyt CD w pierwszej dekadzie istnienia standardu na tle winyli i kaset magnetofonowych."
+        },
+        {
+          "title": "Wikipedia: „Napster”, „Loudness war” oraz „iPod” (uruchomienie iTunes Music Store w 2003 roku)",
+          "url": "https://en.wikipedia.org/wiki/Napster",
+          "note": "Przebieg rewolucji wymiany plików MP3 z 1999 roku, kompresji dynamiki na płytach CD (https://en.wikipedia.org/wiki/Loudness_war) oraz legalnego modelu sprzedaży pojedynczych utworów."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalne materiały telewizyjne i dokumentalne",
+      "items": [
+        {
+          "title": "Archiwum telewizyjne z 1982 roku (YouTube): „Introducing The Compact Disc 1982”",
+          "url": "https://www.youtube.com/watch?v=ISILksWz7N0",
+          "note": "Współczesna premierze prezentacja telewizyjna pierwszych odtwarzaczy i płyt kompaktowych."
+        },
+        {
+          "title": "The New York Times Retro Report (YouTube): „Napster Documentary: Culture of Free”",
+          "url": "https://www.youtube.com/watch?v=CKrdsGdLVQ8",
+          "note": "Materiał dokumentalny podsumowujący upadek sprzedaży płyt CD po starcie sieci Napster oraz reakcję wytwórni muzycznych."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa telewizyjne i filmy dokumentalne (YouTube)",
+      "items": [
+        {
+          "title": "Introducing The Compact Disc (1982): archiwalna prezentacja nowej technologii",
+          "url": "https://www.youtube.com/watch?v=ISILksWz7N0",
+          "meta": "Archiwum TV 1982 · YouTube"
+        },
+        {
+          "title": "HistoryPod: 17 sierpnia 1982 roku w tłoczni w Langenhagen",
+          "url": "https://www.youtube.com/watch?v=lRUjBsQilY4",
+          "meta": "Materiał historyczny · YouTube"
+        },
+        {
+          "title": "The New York Times Retro Report: Dokument o serwisie Napster",
+          "url": "https://www.youtube.com/watch?v=CKrdsGdLVQ8",
+          "meta": "Reportaż dokumentalny · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Materiały sprzętowe, okładki i interfejsy cyfrowe",
+      "items": [
+        {
+          "title": "Pierwsze odtwarzacze CD Philipsa i Sony, wydanie DDD albumu Brothers in Arms, nagrywarki CD oraz interfejsy Napster i iTunes",
+          "meta": "Archiwum sprzętowe i interfejsy"
+        }
+      ]
+    }
+  ]
+}

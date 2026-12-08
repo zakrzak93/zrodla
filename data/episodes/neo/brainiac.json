@@ -1,0 +1,101 @@
+{
+  "channel": "neo",
+  "slug": "brainiac",
+  "title": "Dlaczego Brainiac zniknął? Nie przez sfałszowane eksperymenty",
+  "publishedAt": "2026-10-26",
+  "youtubeId": "VCfp6Ux2Bls",
+  "summary": [
+    "Dwa gramy cezu wpadają do wanny, a wybuch rozrywa ją na kawałki. W lipcu 2006 roku lekarz i dziennikarz Ben Goldacre ujawnił w dzienniku „The Guardian” za sprawą konsultanta naukowego Toma Pringle'a, że reakcja metalu nie wywołała eksplozji, lecz ekipa na planie w Pinewood Studios podłożyła ładunek wybuchowy. Mimo skandalu oraz odejścia Richarda Hammonda we wrześniu 2006 roku program przetrwał na antenie Sky One jeszcze trzy serie i został skasowany dopiero w 2008 roku z powodu wyczerpania formuły.",
+    "Poniżej znajduje się zestawienie publikacji prasowych, opracowań chemicznych, relacji twórców oraz materiałów wideo wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Publikacje prasowe i dziennikarskie śledztwa",
+      "items": [
+        {
+          "title": "The Guardian (15 lipca 2006, Ben Goldacre): „Sky's limit for big bangs”",
+          "url": "https://www.theguardian.com/science/2006/jul/15/badscience.uknews",
+          "note": "Pierwszy artykuł z cyklu Bad Science ujawniający relację konsultanta Toma Pringle'a (Dr Bunhead) o tym, że w słynnym segmencie z metalami alkalicznymi w Pinewood Studios cez poszedł na dno, a wannę rozsadziła ukryta bomba."
+        },
+        {
+          "title": "The Guardian (22 lipca 2006, Ben Goldacre): „Brainiac admits faking stunts”",
+          "url": "https://www.theguardian.com/science/2006/jul/22/badscience.uknews",
+          "note": "Kontynuacja śledztwa po przyznaniu się telewizji Sky do sfałszowania wybuchów bez informowania widzów oraz analiza linii obrony opartej na podtytule Science Abuse."
+        },
+        {
+          "title": "Bad Science (28 lipca 2006, Ben Goldacre): „Brainiac fake experiments scandal make it to the Evening Standard”",
+          "url": "https://www.badscience.net/2006/07/brainiac-fake-experiments-scandal-make-it-to-the-evening-standard/",
+          "note": "Omówienie materiałów z dzienników Evening Standard oraz The Independent z końca lipca 2006 roku, w tym widocznego na nagraniu przewodu detonacyjnego w wannie i stanowiska rzeczniczki Sky."
+        },
+        {
+          "title": "The Guardian (28 lipca 2008, Leigh Holmwood): „Sky1 axes Brainiac”",
+          "url": "https://www.theguardian.com/media/2008/jul/28/bskyb.television",
+          "note": "Informacja o skasowaniu programu po sześciu seriach i wyczerpaniu formuły ze słynnym komentarzem ze stacji, że przyczepę kempingową można wysadzić tylko określoną liczbę razy."
+        },
+        {
+          "title": "Times Higher Education (21 listopada 2003): „Lab stunts hit the screen”",
+          "note": "Wczesna relacja prasowa z listopada 2003 roku o odpowiedzi 150 naukowców na apel producentów z Granady, udziale prof. Jacka Cohena z Uniwersytetu Warwick oraz pierwszych odcinkach programu."
+        }
+      ]
+    },
+    {
+      "category": "Opracowania chemiczne i analiza eksperymentu",
+      "items": [
+        {
+          "title": "Royal Society of Chemistry, Education in Chemistry (Declan Fleming): „Alkali metals: the camera lies”",
+          "url": "https://edu.rsc.org/analysis/alkali-metals-the-camera-lies/2010008.article",
+          "note": "Analiza dydaktyczna wykorzystania nagrania z wanny na lekcjach chemii, odwołania do klasycznego filmu Open University z 1978 roku Davida Johnsona oraz porównanie masy atomowej cezu i litu."
+        },
+        {
+          "title": "Theodore Gray (26 lipca 2014): „Alkali Metal Bangs (and the Brainiac Fiasco)”",
+          "url": "http://home.theodoregray.com/blog/2014/7/26/alkali-metal-bangs-and-the-brainiac-fiasco",
+          "note": "Szczegółowy opis własnych testów z rubidem, cezem i sodem (w tym próby z kilogramem sodu na jeziorze) oraz wyjaśnienie, dlaczego dwa lub pięć gramów cezu nie wytwarza ilości wodoru zdolnej rozsadzić wannę."
+        },
+        {
+          "title": "Wikipedia: „Brainiac: Science Abuse”",
+          "url": "https://en.wikipedia.org/wiki/Brainiac:_Science_Abuse",
+          "note": "Zestawienie serii z lat 2003 do 2008, zmian prowadzących (odejście Richarda Hammonda po czwartej serii i przejęcie programu przez Vica Reevesa) oraz historii emisji w Sky One."
+        }
+      ]
+    },
+    {
+      "category": "Wywiady, programy telewizyjne i archiwa",
+      "items": [
+        {
+          "title": "Podcast „Remember Me?” (2026): Rozmowa z Jonem Tickle'em",
+          "url": "https://www.youtube.com/watch?v=pj36y1Ccgbs",
+          "note": "Wspomnienia Jona Tickle'a o budżecie 105 tysięcy funtów za godzinę programu, kręceniu dwóch segmentów dziennie na urlopie z etatu, chodzeniu po skrobi kukurydzianej w posiadłości Hammonda i wizycie na Downing Street."
+        },
+        {
+          "title": "Discovery Channel / MythBusters (19 listopada 2008): Odcinek „Viewer Special Threequel”",
+          "note": "Test drugiej ekipy Pogromców Mitów (Kari Byron, Grant Imahara, Tory Belleci) na poligonie w hrabstwie Alameda z użyciem 25 gramów rubidu, cezu, 2,5 kilograma sodu oraz porównaniem z ładunkiem C4."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa telewizyjne, eksperymenty i wywiady",
+      "items": [
+        {
+          "title": "Brainiac: Science Abuse (Sky One / Discovery Channel Polska, 2003 do 2008)",
+          "meta": "Archiwum TV · segmenty z wanną, przyczepami i basenem"
+        },
+        {
+          "title": "MythBusters / Pogromcy Mitów: odcinek „Viewer Special Threequel” (2008)",
+          "meta": "Archiwum TV · test metali alkalicznych na poligonie"
+        },
+        {
+          "title": "Archiwalne nagrania reakcji cezu i rubidu (Open University, 1978)",
+          "meta": "Materiały edukacyjne · archiwum wideo"
+        },
+        {
+          "title": "Podcast Remember Me? z udziałem Jona Tickle'a",
+          "url": "https://www.youtube.com/watch?v=pj36y1Ccgbs",
+          "meta": "Wywiad wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

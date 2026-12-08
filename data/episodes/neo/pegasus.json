@@ -1,0 +1,105 @@
+{
+  "channel": "neo",
+  "slug": "pegasus",
+  "title": "Co naprawdę sprzedawano nam z Pegasusem?",
+  "publishedAt": "2026-10-22",
+  "youtubeId": "miGj3KYeK6M",
+  "summary": [
+    "W 1991 roku Marek Jutkiewicz i Dariusz Wojdyga założyli spółkę Bobmark International i wprowadzili na polski rynek konsolę Pegasus, tajwańską kopię japońskiego Famicoma z pirackim kartridżem 168 in 1. W rekordowym 1993 roku spółka wypracowała 6,2 miliona złotych zysku netto po denominacji, a późniejsze wycofanie się z gier pod naporem bazarowych podróbek, ustawy o prawie autorskim z 1994 roku oraz konkurencji ze strony Sony nie zatrzymało biznesu twórców, którzy przenieśli kapitał do firmy napojowej Hoop.",
+    "Poniżej znajduje się zestawienie aktów prawnych, archiwalnych tekstów prasowych, opracowań historycznych oraz dokumentów transakcyjnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Akty prawne i dane statystyczne",
+      "items": [
+        {
+          "title": "Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz.U. 1994 nr 24 poz. 83)",
+          "url": "https://eli.gov.pl/eli/DU/1994/83/ogl",
+          "note": "Przełomowa ustawa podpisana 14 lutego 1994 roku (weszła w życie w maju 1994 roku), która w art. 1 wprost objęła ochroną prawną programy komputerowe oraz gry wideo."
+        },
+        {
+          "title": "Główny Urząd Statystyczny: Przeciętne miesięczne wynagrodzenie w gospodarce narodowej w latach 1992 do 1995",
+          "note": "Zestawienie danych płacowych GUS wykorzystane do porównania zysków spółki Bobmark International i cen detalicznych Pegasusa (ok. 293,50 zł w 1992 roku, 399,50 zł w 1993 roku oraz 702,62 zł w 1995 roku po denominacji)."
+        },
+        {
+          "title": "Raporty USTR Special 301 (1992) oraz International Intellectual Property Alliance (2001)",
+          "note": "Raporty amerykańskich instytucji handlowych i organizacji wydawców wskazujące Polskę w 1992 roku jako kraj o wysokim poziomie piractwa oraz opisujące handel nielegalnymi kartridżami i płytami na Stadionie Dziesięciolecia w 2001 roku."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa i historia polskiego rynku gier",
+      "items": [
+        {
+          "title": "Gazeta Wyborcza (27 grudnia 1993): „Nieuchwytny Pegasus”",
+          "note": "Archiwalny artykuł opisujący pojawienie się bazarowych podróbek Pegasusa z niezidentyfikowanych źródeł importowych oraz bezradność oficjalnego dystrybutora."
+        },
+        {
+          "title": "PurePC: „PureRetro: Historia Pegasusa, czyli pirackiej wersji Nintendo NES”",
+          "url": "https://www.purepc.pl/pureretro-historia-pegasusa-pirackiej-wersji-nintendo-nes?page=0,1",
+          "note": "Szczegółowa historia techniczna i rynkowa konsoli Pegasus, różnic między 60 stykowym złączem Famicoma i 72 stykowym NESa, procesora UMC oraz przejścia Bobmarku na gry licencyjne i model IQ 502."
+        },
+        {
+          "title": "PlanetaGracza.pl: „Złota Piątka (Golden 5) na Pegasus, czyli najbardziej kultowa składanka z lat 90.”",
+          "url": "https://planetagracza.pl/zlota-piatka-golden-5-pegasus-retro-lata-90-polska/",
+          "note": "Opis zawartości słynnego złotego kartridża z pięcioma grami studia Codemasters (Micro Machines, Fantastic Adventures of Dizzy, Ultimate Stuntman, Big Nose the Caveman, Big Nose Freaks Out) oraz sporu o status licencyjny."
+        },
+        {
+          "title": "Pegasus Online: „Złota Piątka (Golden Five)”",
+          "url": "https://pegasus-online.pl/blog/zlota-5-piatka",
+          "note": "Dokumentacja kolekcjonerska wydania Bobmark International wraz z omówieniem zachodniej wersji Camerica na rynek NES oraz cennika wysyłkowego z połowy lat dziewięćdziesiątych."
+        },
+        {
+          "title": "GRYOnline.pl: „Historia Pegasusa, pierwszej konsoli, która podbiła serca Polaków”",
+          "url": "https://www.gry-online.pl/opinie/historia-pegasusa-pierwszej-konsoli-ktora-podbila-serca-polakow/atak-klonow/z3496",
+          "note": "Analiza fali bazarowych klonów Pegasusa, składanek z tysiącami powtarzających się gier oraz zmierzchu popularności konsoli po wejściu PlayStation i komputerów PC."
+        },
+        {
+          "title": "Pismo Widok (2015): „The Capitalist Game: Digital Games and the Construction of Memory”",
+          "url": "https://www.pismowidok.org/en/archive/2015/11-capitalist-realism.-transformations-of-polish-visual-culture/the-capitalist-game.-digital-games-and-the-construction-of-memory1",
+          "note": "Opracowanie kulturoznawcze na temat polskiego rynku gier lat dziewięćdziesiątych, magazynu Top Secret, list przebojów i roli Pegasusa w początkach rodzimego kapitalizmu."
+        }
+      ]
+    },
+    {
+      "category": "Historia biznesowa Bobmark International i Hoop",
+      "items": [
+        {
+          "title": "Onet: „Ta konsola królowała w Polsce, była marzeniem dzieciaków lat 90.”",
+          "url": "https://www.onet.pl/informacje/kronikidziejow-2/ta-konsola-krolowala-byla-marzeniem-dzieciakow-lat-90/tswdfk4,0666d3f1",
+          "note": "Biografia biznesowa Marka Jutkiewicza i Dariusza Wojdygi od handlu odzieżą na bazarach i spółki Bobmark International po inwestycje w branżę napojową."
+        },
+        {
+          "title": "Wikipedia: „Bobmark International”",
+          "url": "https://pl.wikipedia.org/wiki/Bobmark_International",
+          "note": "Kalendarium spółki od rejestracji w czerwcu 1991 roku przez duńskiego wspólnika Petera Horlycka, dystrybucję Sega Saturn aż po transfer kapitału do Hoop S.A."
+        },
+        {
+          "title": "Fidea Corporate Finance (2008): „Sale of a significant stake in Kofola Hoop to Enterprise Investors”",
+          "url": "https://fidea.pl/en/transakcje/sale-of-a-significant-stake-in-kofola-hoop-to-enterprise-investors/",
+          "note": "Dokumentacja transakcyjna sprzedaży pakietu akcji założycieli Hoopa funduszowi Enterprise Investors w listopadzie 2008 roku za łączną kwotę 332,8 miliona złotych."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa telewizyjne, prasa komputerowa i materiały kolekcjonerskie",
+      "items": [
+        {
+          "title": "Archiwalne spoty telewizyjne Bobmark International (Pegasus oraz Hoop, 1992 do 1996)",
+          "meta": "Archiwum TV · reklamy telewizyjne"
+        },
+        {
+          "title": "Magazyn „Top Secret” (numery z lat 1993 do 1994, dział „w standardzie Nintendo”)",
+          "meta": "Archiwalna prasa · skany czasopisma"
+        },
+        {
+          "title": "Archiwalne cenniki wysyłkowe Bobmark International i okładki kartridży (168 in 1, Złota Piątka)",
+          "meta": "Materiały kolekcjonerskie · poligrafia i pudełka"
+        }
+      ]
+    }
+  ]
+}

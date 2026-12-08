@@ -1,0 +1,98 @@
+{
+  "channel": "neo",
+  "slug": "aparaty-cyfrowe-megapiksele",
+  "title": "Jak Producenci Aparatów Cyfrowych Naciągali Nas Na Megapiksele!",
+  "publishedAt": "2026-09-12",
+  "youtubeId": "ccIS1UZyxWU",
+  "summary": [
+    "Przez lata producenci aparatów kompaktowych używali liczby megapikseli na pudełku jako głównego argumentu sprzedażowego, mimo że upychanie większej liczby pikseli na tej samej powierzchni matrycy zmniejszało pojedyncze fotodiody i pogarszało pracę w słabym świetle. Zderzenie modeli Sony Cyber shot F717 (5 MP) i F828 (8 MP na identycznej matrycy 2/3 cala), słynny test wydruków Davida Pogue'a w The New York Times z 2007 roku oraz późniejszy powrót wielkich liczb w smartfonach z techniką pixel binning pokazują granice tego wyścigu.",
+    "Poniżej znajduje się zestawienie testów fotograficznych, publikacji technicznych, analiz prasowych oraz materiałów wideo wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Testy laboratoryjne i specyfikacje aparatów",
+      "items": [
+        {
+          "title": "Fotopolis.pl (2004): Test aparatu Sony Cyber shot DSC F828",
+          "url": "https://www.fotopolis.pl/testy/aparaty/1781-test-aparatu-sony-cyber-shot-dsc-f828",
+          "note": "Polski test flagowego kompaktu Sony z pierwszą matrycą 8 MP 2/3 cala i czterobarwnym filtrem RGBE, opisujący zachowanie przy wyższych czułościach ISO."
+        },
+        {
+          "title": "Fotopolis.pl (2004): Podsumowanie testu Sony Cyber shot DSC F828",
+          "url": "https://www.fotopolis.pl/testy/aparaty/1781-test-aparatu-sony-cyber-shot-dsc-f828/strona/6-podsumowanie",
+          "note": "Wnioski dotyczące kompromisów między wyższą rozdzielczością na papierze a szumami oraz artefaktami na tej samej powierzchni matrycy co w modelu F717."
+        },
+        {
+          "title": "Fotopolis.pl (2003): Zapowiedź rynkowa aparatu Sony Cyber shot DSC F828",
+          "url": "https://www.fotopolis.pl/newsy-sprzetowe/aparaty-fotograficzne/1214-sony-cyber-shot-dsc-f828",
+          "note": "Szczegółowa specyfikacja fabryczna obiektywu Carl Zeiss, matrycy Super HAD CCD 2/3 cala oraz systemu obróbki obrazu."
+        },
+        {
+          "title": "Wikipedia: „Sony Cyber shot DSC F717” oraz „Sony Cyber shot DSC F828”",
+          "url": "https://en.wikipedia.org/wiki/Sony_Cyber-shot_DSC-F717",
+          "note": "Porównanie parametrów technicznych obu generacji serii F (https://en.wikipedia.org/wiki/Sony_Cyber-shot_DSC-F828), w tym przejścia z 5 MP do 8 MP na matrycy tej samej wielkości."
+        }
+      ]
+    },
+    {
+      "category": "Analizy mitu megapikseli i technologia matryc smartfonów",
+      "items": [
+        {
+          "title": "David Pogue, The New York Times (luty 2007): Felieton i ślepy test wydruków „Breaking the Myth of Megapixels”",
+          "note": "Głośny eksperyment publicystyczny porównujący duże odbitki z różnych rozdzielczości, który wykazał, że widzowie nie odróżniają zdjęć o niższej liczbie megapikseli przy dobrej optyce."
+        },
+        {
+          "title": "Low End Mac (2008): „Busting the Megapixel Myth”",
+          "url": "https://lowendmac.com/2008/busting-the-megapixel-myth/",
+          "note": "Omówienie eksperymentów Davida Pogue'a oraz zależności między fizyczną powierzchnią matrycy, wielkością piksela i jakością zdjęć."
+        },
+        {
+          "title": "Manifest Tech (2007): Analiza rynku kompaktów cyfrowych i wyścigu na rozdzielczość",
+          "url": "https://manifest-tech.com/ce_products/holiday_07_digicams.htm",
+          "note": "Przegląd oferty aparatów z 2007 roku pokazujący, jak marketingowe zwiększanie megapikseli w małych kompaktach odbijało się na poziomie szumów."
+        },
+        {
+          "title": "Wikipedia: „Pixel binning” (technika łączenia pikseli w matrycach fotograficznych)",
+          "url": "https://en.wikipedia.org/wiki/Pixel_binning",
+          "note": "Opis grupowania sąsiednich fotodiod (np. 4 w 1 albo 9 w 1), dzięki któremu nowoczesne smartfony z sensorami 48, 108 i 200 MP uzyskują czystsze zdjęcia w słabym świetle."
+        }
+      ]
+    },
+    {
+      "category": "Materiały wideo",
+      "items": [
+        {
+          "title": "Rowtography (YouTube): „The Megapixel Myth: Are They Weighing You Down”",
+          "url": "https://www.youtube.com/watch?v=5wG_8ZAxDWU",
+          "note": "Materiał fotograficzny omawiający realne znaczenie rozdzielczości matrycy w praktyce druku i kadrowania."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Materiały wideo i archiwalne prezentacje aparatów",
+      "items": [
+        {
+          "title": "Rowtography: Materiał o micie megapikseli w fotografii cyfrowej (YouTube)",
+          "url": "https://www.youtube.com/watch?v=5wG_8ZAxDWU",
+          "meta": "Materiał edukacyjny · YouTube"
+        },
+        {
+          "title": "Archiwalne reklamy aparatów kompaktowych z pierwszej dekady XXI wieku oraz prezentacje modeli Sony F717 i F828",
+          "meta": "Archiwum reklam i sprzętu"
+        }
+      ]
+    },
+    {
+      "category": "Zdjęcia testowe i schematy matryc",
+      "items": [
+        {
+          "title": "Wycinki zdjęć testowych przy wysokim ISO dla modeli Sony F717 i F828, porównania rozmiarów matryc oraz schematy pixel binning w smartfonach",
+          "meta": "Materiały testowe i schematy"
+        }
+      ]
+    }
+  ]
+}

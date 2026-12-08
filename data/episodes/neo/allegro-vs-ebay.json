@@ -1,0 +1,88 @@
+{
+  "channel": "neo",
+  "slug": "allegro-vs-ebay",
+  "title": "Dlaczego eBay przegrał w Polsce z Allegro?",
+  "publishedAt": "2026-09-25",
+  "youtubeId": "8W6aJKhTjDk",
+  "summary": [
+    "21 kwietnia 2005 roku do Polski wszedł eBay, mając 147 milionów kont na świecie i zerową prowizję na start, podczas gdy poznańskie Allegro miało blisko 3 miliony kont. Lokalny lider zatrzymał jednak kupujących i sprzedawców dzięki efektowi sieciowemu, wypracowanej historii ocen, własnym płatnościom i znajomemu interfejsowi, a po wprowadzeniu opłat w lutym 2008 roku liczba aukcji na eBay.pl spadła w miesiąc z blisko 390 tysięcy do 75 tysięcy.",
+    "Poniżej znajduje się zestawienie badań akademickich, relacji prasowych z lat 2005 do 2008 oraz opracowań biznesowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Badania akademickie, dane rynkowe i kalendarium",
+      "items": [
+        {
+          "title": "Paul Resnick, Richard Zeckhauser, John Swanson, Kate Lockwood (2006): „The Value of Reputation on eBay: A Controlled Experiment”",
+          "url": "http://presnick.people.si.umich.edu/papers/postcards/PostcardsFinalPrePub.pdf",
+          "note": "Kontrolowany eksperyment ze sprzedażą par starych pocztówek na eBayu, który wykazał, że kupujący płacili średnio o 8,1 procent więcej u sprzedawcy o ugruntowanej reputacji niż na nowym koncie."
+        },
+        {
+          "title": "Harvard Kennedy School (archiwum publikacji): „The Value of Reputation on eBay”",
+          "url": "https://appext.hks.harvard.edu/publications/getFile.aspx?Id=71",
+          "note": "Wersja robocza badania zespołu Resnicka i Zeckhausera opisująca mechanizm zaufania w aukcjach internetowych."
+        },
+        {
+          "title": "Wikipedia: Historia przedsiębiorstwa Allegro (od Surf Stop Shop po giełdę)",
+          "url": "https://pl.wikipedia.org/wiki/Allegro_(przedsi%C4%99biorstwo)",
+          "note": "Start w grudniu 1999 roku z inicjatywy Arjana Bakkera i Tomasza Dudziaka, przejęcie przez QXL Ricardo za 75 tysięcy dolarów, ugoda z 2006 roku, zakup przez Naspers w 2008 roku za 946 milionów funtów oraz debiut giełdowy w 2020 roku."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa i analizy biznesowe",
+      "items": [
+        {
+          "title": "Fotopolis.pl (kwiecień 2005): „Wystartował eBay.pl”",
+          "url": "https://www.fotopolis.pl/newsy-sprzetowe/branza/2652-wystartowal-ebaypl",
+          "note": "Relacja z premiery polskiej wersji eBaya w kwietniu 2005 roku oraz wskazanie systemu reputacji na Allegro jako głównej bariery przed przenoszeniem kont przez użytkowników."
+        },
+        {
+          "title": "Onet Wiadomości (kwiecień 2005): „Rusza polski eBay”",
+          "url": "https://wiadomosci.onet.pl/rusza-polski-ebay/nb0g3",
+          "note": "Opis wejścia amerykańskiego serwisu do Polski, zerowych prowizji na start, pierwszych ofert oraz braku dostępności systemu PayPal w momencie premiery."
+        },
+        {
+          "title": "PurePC (2006): „Ugoda w sprawie Allegro.pl”",
+          "url": "https://www.purepc.pl/ugoda-w-sprawie-allegro-pl",
+          "note": "Szczegóły porozumienia z 29 czerwca 2006 roku kończącego spór właścicielski między QXL Ricardo a zarządem QXL Poland oraz dane o wynikach finansowych polskiego oddziału."
+        },
+        {
+          "title": "Rzeczpospolita (25 lutego 2008): „eBay gwałtownie traci polski rynek aukcji”",
+          "url": "https://www.rp.pl/biznes/art8297571-ebay-gwaltownie-traci-polski-rynek-aukcji",
+          "note": "Dane o załamaniu liczby aukcji na eBay.pl po wprowadzeniu prowizji 1 lutego 2008 roku (spadek z blisko 390 tysięcy do 75 tysięcy w ciągu miesiąca) oraz komentarze przedstawicieli serwisu."
+        },
+        {
+          "title": "Rzeczpospolita (październik 2008): „eBay po trzech latach żegna się z Polską”",
+          "url": "https://www.rp.pl/media/art16005031-ebay-po-trzech-latach-zegna-sie-z-polska",
+          "note": "Zamknięcie polskiego biura eBay w ramach globalnej restrukturyzacji w 2008 roku przy utrzymaniu działania strony dla zakupów transgranicznych."
+        },
+        {
+          "title": "Business Insider Polska: „Historia Allegro, firmy która wygnała Shopee z Polski”",
+          "url": "https://businessinsider.com.pl/firmy/historia-allegro-firmy-ktora-wygnala-shopee-z-polski/zjg3lcw",
+          "note": "Przegląd najważniejszych etapów rozwoju Allegro od 1999 roku: rozwój Płatności Allegro (PayU), powstanie OtoMoto i Ceneo, transakcja z 2016 roku oraz współczesna skala platformy."
+        },
+        {
+          "title": "Archiwum analiz rynkowych (Bankier.pl, TNS OBOP grudzień 2004, raporty finansowe Allegro 2024)",
+          "note": "Dane o 2,2 miliona Polaków robiących zakupy w sieci w grudniu 2004 roku, około 100 tysiącach Polaków korzystających z zagranicznego eBaya przed startem eBay.pl oraz wynikach grupy Allegro na koniec 2024 roku."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Zrzuty archiwalne platform aukcyjnych i materiały prasowe",
+      "items": [
+        {
+          "title": "Archiwalne zrzuty ekranu serwisów Allegro.pl (lata 1999 do 2008) oraz eBay.pl z dnia premiery 21 kwietnia 2005 roku i późniejszych aktualizacji",
+          "meta": "Archiwum interfejsów WWW"
+        },
+        {
+          "title": "Wycinki prasowe z „Rzeczpospolitej”, „Chip” (grudzień 1999) oraz raportów giełdowych QXL Ricardo i Allegro",
+          "meta": "Archiwum prasowe i finansowe"
+        }
+      ]
+    }
+  ]
+}

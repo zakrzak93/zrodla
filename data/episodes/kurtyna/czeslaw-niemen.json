@@ -1,0 +1,118 @@
+{
+  "channel": "kurtyna",
+  "slug": "czeslaw-niemen",
+  "title": "Co Polska zmyśliła na temat Czesława Niemena?",
+  "publishedAt": "2026-10-23",
+  "youtubeId": "T_oLfR38K1k",
+  "summary": [
+    "Czesław Niemen był zdeklarowanym abstynentem, a mimo to przez lata krążyły o nim historie o alkoholowych skandalach i rzekomym poparciu dla władz PRL. Odcinek rozlicza się z trzema mitami narosłymi wokół artysty: złośliwym montażem dokumentu „Sukces” Marka Piwowskiego z 1968 roku, całkowicie zmyśloną plotką o koncercie w Radomsku z 1971 roku oraz zmanipulowanym w Dzienniku Telewizyjnym wywiadem z grudnia 1981 roku.",
+    "Poniżej znajduje się zestawienie biografii, dokumentów filmowych, relacji archiwalnych oraz opracowań prasowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Książki, biografie i opracowania",
+      "items": [
+        {
+          "title": "Dariusz Michalski, „Niemen. Czy go jeszcze pamiętasz?”, Wydawnictwo MG, 2009",
+          "note": "Obszerna biografia artysty opisująca jego drogę twórczą, kulisy procesu po aferze w Radomsku oraz konsekwencje manipulacji medialnych z okresu PRL."
+        },
+        {
+          "title": "Culture.pl: Biogram i omówienie twórczości Czesława Niemena",
+          "url": "https://culture.pl/pl/tworca/czeslaw-niemen",
+          "note": "Kompendium biograficzne dokumentujące kolejne etapy kariery muzyka od debiutu w latach sześćdziesiątych po twórczość awangardową i elektroniczną."
+        },
+        {
+          "title": "Stowarzyszenie Filmowców Polskich: Czesław Niemen, „Dziwny jest ten świat” i twórczość filmowa",
+          "url": "https://sfp.org.pl/2016/baza_wiedzy,311,20509,1,1,Czeslaw-Niemen-Dziwny-jest-ten-swiat.html",
+          "note": "Opracowanie poświęcone dorobkowi muzycznemu Niemena oraz jego udziałowi w polskich produkcjach filmowych i dokumentach."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa i dokumenty filmowe",
+      "items": [
+        {
+          "title": "Adapter / Wytwórnia Filmów Dokumentalnych: Film dokumentalny „Sukces”, reż. Marek Piwowski (1968)",
+          "url": "https://adapter.pl/filmy/sukces/",
+          "note": "Opis i karta archiwalna krótkometrażowego dokumentu z udziałem Czesława Niemena i zespołu Akwarele."
+        },
+        {
+          "title": "Polskie Radio: Piosenki na stulecie. „Dziwny jest ten świat” Czesława Niemena",
+          "url": "https://www.polskieradio.pl/10/3948/artykul/2070924,piosenki-na-100lecie-dziwny-jest-ten-swiat-spiewal-czeslaw-niemen",
+          "note": "Materiał archiwalny o historycznym występie na V Krajowym Festiwalu Piosenki Polskiej w Opolu w czerwcu 1967 roku."
+        },
+        {
+          "title": "Polskie Radio: Serwis archiwalny poświęcony Czesławowi Niemenowi",
+          "url": "https://www.polskieradio.pl/Czeslaw-Niemen/Tag13682",
+          "note": "Zbiór audycji wspomnieniowych, wywiadów archiwalnych oraz analiz twórczości artysty z archiwum Polskiego Radia."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły i relacje prasowe",
+      "items": [
+        {
+          "title": "TVP3 Łódź: Rocznica śmierci Czesława Niemena i kulisy plotki z Radomska",
+          "url": "https://lodz.tvp.pl/65697239/19-rocznica-smierci-czeslawa-niemena-zaskakujace-fakty",
+          "note": "Przypomnienie fałszywych doniesień prasowych z 1971 roku o rzekomym skandalu w Radomsku oraz wygranego przez Niemena procesu o zniesławienie."
+        },
+        {
+          "title": "Radio ZET: Reżyser „Rejsu” atakował Niemena, później przyznał się do współpracy z SB",
+          "url": "https://rozrywka.radiozet.pl/muzyka/rezyser-rejsu-atakowal-niemena-pozniej-przyznal-sie-do-wspolpracy-z-sb",
+          "note": "Kontekst powstawania filmu „Sukces” Marka Piwowskiego oraz ujawnionych po latach faktów o jego relacjach ze Służbą Bezpieczeństwa."
+        },
+        {
+          "title": "Wprost: Mojżesz rocka",
+          "url": "https://www.wprost.pl/tygodnik/55041/Mojzesz-rocka.html",
+          "note": "Artykuł biograficzny opisujący nagonki prasowe w PRL, plotkę radomszczańską i konsekwencje zmanipulowanego wywiadu z grudnia 1981 roku."
+        },
+        {
+          "title": "Damosfera: Czesław Niemen i prowokacja w stanie wojennym",
+          "url": "https://www.damosfera.pl/czeslaw-niemen-nie-wycofal-sie-przez-prowokacje-w-stanie-wojennym-ale-z-powodu-smierci-przyjaciela/",
+          "note": "Analiza telewizyjnej manipulacji fragmentem wypowiedzi Niemena w Dzienniku Telewizyjnym oraz powodów jego późniejszego wycofania się z mediów."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Fragmenty utworów (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Czesław Niemen i Akwarele: „Dziwny jest ten świat”",
+          "meta": "1967 · album „Dziwny jest ten świat”"
+        },
+        {
+          "title": "Czesław Niemen i Akwarele: „Wspomnienie”",
+          "meta": "1967 · album „Dziwny jest ten świat”"
+        },
+        {
+          "title": "Czesław Niemen: „Sen o Warszawie”",
+          "meta": "1966 · minialbum „Sen o Warszawie”"
+        },
+        {
+          "title": "Czesław Niemen: „Bema pamięci żałobny rapsod”",
+          "meta": "1970 · album „Niemen Enigmatic”"
+        },
+        {
+          "title": "Czesław Niemen: „Jednego serca”",
+          "meta": "1970 · album „Niemen Enigmatic”"
+        }
+      ]
+    },
+    {
+      "category": "Okładki albumów i materiały archiwalne",
+      "items": [
+        {
+          "title": "Albumy: „Dziwny jest ten świat” (1967), „Sukces” (1968), „Czy mnie jeszcze pamiętasz?” (1969), „Niemen Enigmatic” (1970)",
+          "meta": "Okładki wydań płytowych"
+        },
+        {
+          "title": "Archiwa filmowe, telewizyjne i prasowe: dokument „Sukces” (1968), nagrania KFPP Opole i Sopot, wydania Dziennika Telewizyjnego z grudnia 1981 roku oraz archiwa prasy PRL",
+          "meta": "Archiwa WFD, TVP i prasa z epoki"
+        }
+      ]
+    }
+  ]
+}

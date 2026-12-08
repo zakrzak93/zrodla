@@ -1,0 +1,84 @@
+{
+  "channel": "neo",
+  "slug": "pierwszy-mcdonalds",
+  "title": "Dlaczego zamknięto pierwszy McDonald's w Polsce?",
+  "publishedAt": "2026-09-30",
+  "youtubeId": "0Gjh3PSdeOc",
+  "summary": [
+    "17 czerwca 1992 roku przy Spółdzielczym Domu Handlowym Sezam w Warszawie otwarto pierwszy bar sieci McDonald's w Polsce, gdzie Big Mac kosztował 25 tysięcy starych złotych, a pierwszego dnia padł światowy rekord ponad 13 tysięcy transakcji. Po ponad 22 latach, 30 września 2014 roku, kultowy szklany pawilon zamknięto mimo tłumów klientów ze względu na wyburzenie całego kompleksu Sezamu.",
+    "Poniżej znajduje się zestawienie relacji historycznych, publikacji architektonicznych, materiałów firmowych oraz kronik wideo wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Publikacje historyczne, architektoniczne i rocznicowe",
+      "items": [
+        {
+          "title": "Dzieje.pl (PAP): „Historia jednej fotografii z bazy zdjęć PAP: Pierwszy McDonald w Polsce”",
+          "url": "https://dzieje.pl/wiadomosci/historia-jednej-fotografii-z-bazy-zdjec-pap-pierwszy-mcdonald-w-polsce",
+          "note": "Relacja z otwarcia 17 czerwca 1992 roku z udziałem ministra pracy Jacka Kuronia, rekord ponad 13 tysięcy zamówień pierwszego dnia oraz przywołanie komentarza Polskiej Kroniki Filmowej."
+        },
+        {
+          "title": "TVP Polonia: „Pierwszy McDonald w Polsce. Symbol zmian po 1989 roku”",
+          "url": "https://polonia.tvp.pl/kartka-z-kalendarza/pierwszy-mcdonald-w-polsce-symbol-zmian-po-1989-roku,93858844",
+          "note": "Kontekst społeczny i gospodarczy otwarcia restauracji w Warszawie w 1992 roku oraz rekordowej frekwencji w pierwszych godzinach działania."
+        },
+        {
+          "title": "Architektura Muratorplus: „Wyposażenie pierwszej restauracji kosztowało milion dolarów, a Big Mac kosztował 25 tys.”",
+          "url": "https://architektura.muratorplus.pl/krytyka/polska/wyposazenie-pierwszej-restauracji-kosztowalo-milion-dolarow-a-big-mac-kosztowal-25-tys-gdy-zlote-luki-pojawily-sie-w-polsce-aa-Uwfi-j3LV-cnqL.html",
+          "note": "Historia szklanego pawilonu dobudowanego do Spółdzielczego Domu Handlowego Sezam na rogu ulic Marszałkowskiej i Świętokrzyskiej oraz jego rozbiórki pod nowy biurowiec."
+        },
+        {
+          "title": "CiekawostkiHistoryczne.pl: „Pierwszy McDonald's w Polsce”",
+          "url": "https://ciekawostkihistoryczne.pl/2021/10/27/pierwszy-mcdonalds-w-polsce/",
+          "note": "Szczegóły cennika z 1992 roku (Big Mac za 25 tysięcy złotych, hamburger za 17 tysięcy, frytki za 7 do 10 tysięcy), kolejki klientów oraz udział zaproszonych gości kultury i sportu."
+        },
+        {
+          "title": "McDonald's Polska (blog firmowy): „Tłumy na otwarciu pierwszego McDonald's w Polsce”",
+          "url": "https://praca.mcdonalds.pl/blog/tlumy-na-otwarciu-pierwszego-mcdonald-s-w-polsce/",
+          "note": "Wspomnienia pierwszej załogi, przygotowania do otwarcia oraz kulisy rekordowej obsługi gości w czerwcu 1992 roku."
+        }
+      ]
+    },
+    {
+      "category": "Relacje z zamknięcia w 2014 roku i powrotu pod dawny adres",
+      "items": [
+        {
+          "title": "Onet Wiadomości (wrzesień 2014): „Najstarszy McDonald's w Polsce zamknięty”",
+          "url": "https://wiadomosci.onet.pl/warszawa/najstarszy-mcdonalds-w-polsce-zamkniety/ky8zkr5",
+          "note": "Relacja z ostatnich dni pracy pawilonu przy Sezamie 30 września 2014 roku, wspomnień stałych klientów oraz okoliczności zamknięcia wynikających z przebudowy kwartału."
+        },
+        {
+          "title": "INNPoland (2018): „Sezam wraca do Warszawy”",
+          "url": "https://innpoland.pl/143833,sezam-wraca-do-warszawy-kiedy-otwarcie",
+          "note": "Ukończenie biurowca Centrum Marszałkowska w miejscu dawnego Domu Handlowego Sezam oraz powrót restauracji McDonald's pod historyczny adres w centrum Warszawy."
+        },
+        {
+          "title": "Wikipedia: Spółdzielczy Dom Handlowy Sezam w Warszawie",
+          "url": "https://pl.wikipedia.org/wiki/Sp%C3%B3%C5%82dzielczy_Dom_Handlowy_%E2%80%9ESezam%E2%80%9D_w_Warszawie",
+          "note": "Kalendarium historii modernistycznego gmachu z 1969 roku, dobudowy pawilonu McDonald's w 1992 roku, rozbiórki w 2014 roku i powstania Centrum Marszałkowska."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Kroniki filmowe, archiwalne zdjęcia i nagrania z Warszawy",
+      "items": [
+        {
+          "title": "Polska Kronika Filmowa nr 27/1992 „Big Mac nadchodzi” (tekst Michał Ogórek, lektor Tomasz Knapik)",
+          "url": "https://www.youtube.com/watch?v=ZcFGSKPxWOM",
+          "meta": "Kronika filmowa · YouTube"
+        },
+        {
+          "title": "Materiały archiwalne TVP z treningów pierwszej załogi i otwarcia lokalu przy ul. Marszałkowskiej 17 czerwca 1992 roku",
+          "meta": "Archiwum TVP"
+        },
+        {
+          "title": "Fotografie archiwalne z bazy Polskiej Agencji Prasowej (PAP) oraz dokumentacja rozbiórki Sezamu z lat 2014 i 2015",
+          "meta": "Archiwum fotograficzne"
+        }
+      ]
+    }
+  ]
+}

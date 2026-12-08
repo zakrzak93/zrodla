@@ -1,0 +1,429 @@
+{
+  "channel": "neo",
+  "slug": "neostrada-limit",
+  "title": "Usunęli limit Neostrady. Sieć tego nie wytrzymała",
+  "publishedAt": "2026-10-28",
+  "youtubeId": "DMr1R00sg20",
+  "summary": [
+    "W latach 2004 do 2007 Telekomunikacja Polska nakładała miesięczne limity transferu od 5 do 50 GB nawet na najszybsze domowe opcje Neostrady, po których przekroczeniu prędkość spadała do 32 kb/s, a dodatkowe gigabajty można było dokupić kartą zdrapką. Gdy w lutym 2007 roku pod presją UKE i oferty Netii operator zniósł limity dla ponad półtora miliona klientów, ruch wymiany plików w sieci szkieletowej wzrósł o 70 procent i w części stref numeracyjnych sieć straciła przepustowość, pokazując, że limit działał jako zawór chroniący wąskie gardła infrastruktury.",
+    "Poniżej znajduje się zestawienie archiwalnych komunikatów prasowych, analiz rynkowych, wypowiedzi regulatora oraz artykułów branżowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Początki Neostrady i wprowadzenie limitów transferu (2001 do 2005)",
+      "items": [
+        {
+          "title": "GSMonline (6 lutego 2001): „TP SA uruchamia Neostradę”",
+          "url": "https://gsmonline.pl/artykuly/tp-sa-uruchamia-neostrade",
+          "note": "Pilotaż usługi ADSL w części Warszawy z cennikiem od 300 zł za 256 kb/s do 1500 zł brutto miesięcznie za 2 Mb/s, bez limitu przesyłanych danych."
+        },
+        {
+          "title": "GSMonline (9 kwietnia 2002): „Duże kłopoty TP S.A. z Neostradą”",
+          "url": "https://gsmonline.pl/artykuly/duze-klopoty-tp-s-dot-a-z-neostrada",
+          "note": "Relacja o marcowej awarii routera usługowego, rabacie za trzy dni niedostępności oraz decyzji nr 59 wykreślającej planowany od kwietnia 2002 roku limit 5 GB z cennika."
+        },
+        {
+          "title": "GSMonline (2 lutego 2004): „Neostrada TP w nowej opcji 128 kb/s”",
+          "url": "https://gsmonline.pl/artykuly/neostrada-tp-w-nowej-opcji-128-kb-slash-s",
+          "note": "Wprowadzenie tańszego wariantu z limitem 5 GB i spadkiem prędkości do 32 kb/s po przekroczeniu progu oraz aktywacją za 200 zł wobec promocyjnej złotówki w szybszej opcji bez limitu."
+        },
+        {
+          "title": "Telepolis.pl (1 czerwca 2004): „Nowa opcja Neostrady TP za 59 zł miesięcznie”",
+          "url": "https://www.telepolis.pl/wiadomosci/nowa-opcja-neostrady-tp-za-59-zl-miesiecznie",
+          "note": "Wypowiedź Mariusza Gacy, dyrektora Pionu Multimediów TP, szacującego wybór opcji 128 przez przynajmniej połowę nowych klientów przy wzroście bazy z 164 tys. do planowanego pół miliona na koniec 2004 roku."
+        },
+        {
+          "title": "GSMonline (29 sierpnia 2004): „neostrada tp: nowa oferta od 1 września”",
+          "url": "https://gsmonline.pl/artykuly/neostrada-tp-nowa-oferta-od-1-wrzesnia",
+          "note": "Objęcie limitem także szybszych opcji 512 i 1024 kb/s bez opłat karnych za przekroczenie oraz cennik migracji: bezpłatna zmiana na opcję wyższą i 186,92 zł netto za przejście na wolniejszą."
+        },
+        {
+          "title": "GSMonline (7 października 2004): „TP zwiększyła limity danych w neostradzie tp”",
+          "url": "https://gsmonline.pl/artykuly/tp-zwiekszyla-limity-danych-w-neostradzie-tp",
+          "note": "Podniesienie progów do 7, 15 i 25 GB oraz uruchomienie płatnego doładowania 2 GB za 9,90 zł przez numer 0 300 900 300 lub kartę zdrapkę w celu utrzymania jakości usługi."
+        }
+      ]
+    },
+    {
+      "category": "Presja konkurencji, decyzje UKE i zniesienie limitów (2006 do 2007)",
+      "items": [
+        {
+          "title": "CHIP.pl (26 lipca 2006): „Podłączamy się na stałe do Sieci”",
+          "url": "https://www.chip.pl/2006/07/podlaczamy-sie-na-stale-do-sieci",
+          "note": "Porównanie cenników Neostrady (2048 kb/s z limitem 35 GB za 171 zł) z bezlimitowym InternetDSL TP oraz lokalną siecią miejską eWro we Wrocławiu."
+        },
+        {
+          "title": "GSMonline (26 stycznia 2007): „Bitstream Access bez limitów”",
+          "url": "https://gsmonline.pl/artykuly/bitstream-access-bez-limitow",
+          "note": "Rezygnacja TP z dodatkowej opłaty za nadmiarowy ruch ATM w hurtowej ofercie BSA po stanowisku Prezesa Urzędu Komunikacji Elektronicznej."
+        },
+        {
+          "title": "Bankier.pl (2 lutego 2007): „Neostrada bez limitów, na dodatek z przyspieszeniem”",
+          "url": "https://www.bankier.pl/wiadomosc/Neostrada-bez-limitow-na-dodatek-z-przyspieszeniem-1542775.html",
+          "note": "Analiza oferty Netii na kablach TP, prawa do rozwiązania umowy Neostrady bez kary do 14 lutego 2007 roku oraz komentarz Andrzeja Piotrowskiego z Centrum im. Adama Smitha."
+        },
+        {
+          "title": "GSMonline (1 marca 2007): „Problemy z neostradą: wyjaśnienia TP dla UKE”",
+          "url": "https://gsmonline.pl/artykuly/problemy-z-neostrada-wyjasnienia-tp-dla-uke",
+          "note": "Oficjalne wyjaśnienia operatora dla UKE o 70 procentowym skoku ruchu peer to peer w sieci POLPAK, wąskim gardle na wspólnym trakcie ATM w strefach 62 i 65 oraz proponowaniu migracji w dół bez opłat."
+        },
+        {
+          "title": "Telepolis.pl (1 marca 2007): „UKE interweniował ws. zbyt wolnej neostrady tp”",
+          "url": "https://www.telepolis.pl/wiadomosci/uke-interweniowal-ws-zbyt-wolnej-neostrady-tp",
+          "note": "Wnioski z interwencji regulatora wskazujące na konieczność rozbudowy sieci szkieletowej po chwilowym boomie wywołanym zniesieniem limitów transferu."
+        }
+      ]
+    },
+    {
+      "category": "Dalsze losy sieci miedzianej w Polsce",
+      "items": [
+        {
+          "title": "TELKO.in (Łukasz Dec, 10 lutego 2026): „Orange przestaje sprzedawać usługi na miedzi”",
+          "url": "https://www.telko.in/orange-przestaje-sprzedawac-uslugi-na-miedzi",
+          "note": "Informacja o wstrzymaniu przez Orange Polska od lutego 2026 roku nowych zamówień na usługi miedziane i od maja hurtowych ofert BSA oraz LLU przy 315 tys. aktywnych łączy ADSL i unijnych planach wygaszenia miedzi do 2035 roku."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Kampanie reklamowe, cenniki i prasa branżowa",
+      "items": [
+        {
+          "title": "Kampania telewizyjna „neostrada tp bez limitów” (luty 2007, muzyka 2 Unlimited) oraz archiwalne reklamy TP S.A.",
+          "meta": "Archiwum reklam TV"
+        },
+        {
+          "title": "Archiwalne artykuły i tabele cenników z portali GSMonline, Telepolis.pl, Bankier.pl oraz magazynu CHIP",
+          "url": "https://gsmonline.pl/artykuly/problemy-z-neostrada-wyjasnienia-tp-dla-uke",
+          "meta": "Archiwum prasowe"
+        }
+      ]
+    },
+    {
+      "category": "Sprzęt abonencki, interfejsy i pakiety doładowań",
+      "items": [
+        {
+          "title": "Zrzuty ekranu panelu statystyk Neostrady, modemu USB Sagem oraz kart zdrapek doładowujących limit danych",
+          "meta": "Zrzuty ekranu i materiały produktowe"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "korekak: „Netia”",
+          "url": "https://www.youtube.com/watch?v=0JYbLOu1abM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "rafal1982rr: „neostrada tp 2 mb za 72 zł tak chodzi”",
+          "url": "https://www.youtube.com/watch?v=1e4POTyZB_0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Mateusz Caban: „Telekomunikacja Polska S.A.: TPSA”",
+          "url": "https://www.youtube.com/watch?v=1sAFcgZSlYM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MediaMarketingPL: „Reklama: Telekomunikacja Polska”",
+          "url": "https://www.youtube.com/watch?v=24Sd9l6ldSY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „BLOG ORANGE: Centrala Strowger”",
+          "url": "https://www.youtube.com/watch?v=28Ck0xtr6v8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "DoReMi: „Netia: plaża”",
+          "url": "https://www.youtube.com/watch?v=36tfJLramI0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "exdart obrazy bez granic: „Wrocław miasto spotkań 2006”",
+          "url": "https://www.youtube.com/watch?v=4H1AA4su0GU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „Stacja bazowa Orange”",
+          "url": "https://www.youtube.com/watch?v=4XeGR6WXmYE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "DoReMi: „Netia: wieś”",
+          "url": "https://www.youtube.com/watch?v=5CMDRvpeQJw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "korekak: „Netia”",
+          "url": "https://www.youtube.com/watch?v=5EMNCSjkmzE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „Prawie 18 000 000 GB danych : Jak to działa odc #5”",
+          "url": "https://www.youtube.com/watch?v=5v0dQ8bEC7M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "2 Unlimited Official: „2 Unlimited: No Limit (Official Music Video)”",
+          "url": "https://www.youtube.com/watch?v=7kmEEkECFQw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Mateusz Bojanowski: „Telekomunikacja Polska: Stać Cię na szybki Internet | Poland Ad 2000”",
+          "url": "https://www.youtube.com/watch?v=7x9O8oQlsVw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KonferencjePike: „Wywiad z Anną Streżyńską: Urząd Komunikacji Elektronicznej”",
+          "url": "https://www.youtube.com/watch?v=ASd_l1rZbP0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „39 tp neostrada alex”",
+          "url": "https://www.youtube.com/watch?v=Avypy1GtK_c",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „Jak podłączamy światłowód w małych miejscowościach: Jak to działa odc #13”",
+          "url": "https://www.youtube.com/watch?v=BWatv1e6Bfk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Boogi World: „Telekomunikacja na prowincji w Polsce”",
+          "url": "https://www.youtube.com/watch?v=CMNgzziSh6M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ISP Systems: „Cisco 12000 4-Slot Gigabit Swith Router (GSR) Chassis”",
+          "url": "https://www.youtube.com/watch?v=CY9QkeINfaA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jakub Przybyszewski._.69: „(REUPLOAD) Reklama Telekomunikacja Polska: Neostrada TP 1MB z 2006-2007”",
+          "url": "https://www.youtube.com/watch?v=FvcSUSE7vqY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PKaseterPL: „T\\/N: reklamy, zapowiedzi, spoty: 3.08.2007”",
+          "url": "https://www.youtube.com/watch?v=K-fVYu3Q02A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "reklama i Sponsor: Telezakupy: „Neostrada TP Internet bez Limitów reklama 2007 Unlimited    No Limit”",
+          "url": "https://www.youtube.com/watch?v=K3PjrNTdKJw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "archiwum kasetowe: „TP SA: Psychologia obsługi klienta  // VHS”",
+          "url": "https://www.youtube.com/watch?v=Kj6Ju9LO99U",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Qrs PL: „NEOSTRADA TP 10MB -TEST PRĘDKOŚCI”",
+          "url": "https://www.youtube.com/watch?v=MObWtHQGzIs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „82 tp neostrada para 30''”",
+          "url": "https://www.youtube.com/watch?v=N2UzRJxTCdg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Torben Nielsen: „1992 Siemens EWSD Vordingborg”",
+          "url": "https://www.youtube.com/watch?v=PbGbIl7ROiw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Nusza1: „Neostrada TP”",
+          "url": "https://www.youtube.com/watch?v=PvzFzzXQaxk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „Jak przesłać 1 600 000 Mb w sekundę?: Jak to działa #11”",
+          "url": "https://www.youtube.com/watch?v=Ru56OFzZjWY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Go Communications Systems Ltd: „Cisco’s Legendary Router: Where Is It Now?”",
+          "url": "https://www.youtube.com/watch?v=S7olQdW5XXk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „64 tp neostrada wigilia 30”",
+          "url": "https://www.youtube.com/watch?v=SRWZgiM94SU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "DoReMi: „Netia: osiedle mieszkaniowe”",
+          "url": "https://www.youtube.com/watch?v=STAuElrl_gA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MrJutuba: „Ściąganie bezpośrednio przez modem Thomson Speedtouch 330”",
+          "url": "https://www.youtube.com/watch?v=Uyk6Ci5h0EU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Opus Film: „tp motyle 2007”",
+          "url": "https://www.youtube.com/watch?v=W8HIHWKaENg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "slupek: „TP”",
+          "url": "https://www.youtube.com/watch?v=XAiPdl6lQJY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jakub Przybyszewski._.69: „(REUPLOAD) Reklama Telekomunikacja Polska: Nowa Neostrada TP na Godziny z 2006r.”",
+          "url": "https://www.youtube.com/watch?v=XgBwgmzJY-A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Tomek97: „Program Pierwszy: Blok reklamowy (fragment). 12.04.2004 r.”",
+          "url": "https://www.youtube.com/watch?v=ZvCd5jUIDZQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Junaid_2005 Productions / Junaid M: „Reklama TP (2005) Polska”",
+          "url": "https://www.youtube.com/watch?v=_2SbQQPeGO4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "European Commission: „Exterior view of the Berlaymont building with the Austrian flag”",
+          "url": "https://www.youtube.com/watch?v=_P_dnaP1lCw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Chantant Ecorce: „Maanam: reklama Neostrady”",
+          "url": "https://www.youtube.com/watch?v=drjBw-TrZ1I",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „ORANGE: Zaproszenie do Smart Store w Warszawie”",
+          "url": "https://www.youtube.com/watch?v=e2e-ycm5X54",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "skreczyk: „Neostrada reklama 2003”",
+          "url": "https://www.youtube.com/watch?v=fsB0laJiQdw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „tpsa chlopcy 30 08 04 03”",
+          "url": "https://www.youtube.com/watch?v=gPWihWb1Hnc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „Rozpoczynamy testy 5G w Warszawie”",
+          "url": "https://www.youtube.com/watch?v=gP_mjFlvvS8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „67 tp kiesze  30 nowy vo”",
+          "url": "https://www.youtube.com/watch?v=gdoMNQv3qFc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "SztabAntypiracki: „Piractwo w Polsce”",
+          "url": "https://www.youtube.com/watch?v=huLNFTPZfuo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "1000: „0003: Short Scraps #3: Thomson SpeedTouch 330 ADSL Modem”",
+          "url": "https://www.youtube.com/watch?v=iJS2sNPTdZs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „77 tp neostrada masz wiadomo”",
+          "url": "https://www.youtube.com/watch?v=ihzoPRzUZYg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Andrzej Tarnowski: „\"Kultowe\" modemy Neostrady”",
+          "url": "https://www.youtube.com/watch?v=j0YRgheTRHA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "eMule Helper: „eMule: Dodawanie linków eD2k do pobierania”",
+          "url": "https://www.youtube.com/watch?v=kBgQprz680k",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MediaMarketingPL: „Reklama Netia”",
+          "url": "https://www.youtube.com/watch?v=kPK4dqhD6u4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „41 tp randka 45”",
+          "url": "https://www.youtube.com/watch?v=keOxRjTRzPY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „Neostrada Chippendale”",
+          "url": "https://www.youtube.com/watch?v=nBlyFWzylnc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MediaMarketingPL: „Reklama Netia”",
+          "url": "https://www.youtube.com/watch?v=o33KhEklwv0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "jakiś typ TV i Radio: „reklama telekomunikacji polskiej z 2001/2002”",
+          "url": "https://www.youtube.com/watch?v=pNpuDq1UQlY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "computermuseo: „56K modem: load page”",
+          "url": "https://www.youtube.com/watch?v=ra0EG9lbP7Y",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "UKE: „UKE dla Was: Departament Kontroli”",
+          "url": "https://www.youtube.com/watch?v=sOyvBP1OTW0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „ZESTAW DO INTERNETU 5G 🚀 ZTE G51F + ZTE T3000 🔧MONTAŻ I KONFIGURACJA #orangeekspert”",
+          "url": "https://www.youtube.com/watch?v=sb0uBuNaE5g",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jakub Przybyszewski._.69: „(REUPLOAD) Reklama Telekomunikacja Polska: Neostrada TP (Mistrzostwa Świata 2006) z 2006r.”",
+          "url": "https://www.youtube.com/watch?v=spuZfFhn9EU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "neostradainfopl: „Neostrada i nowe promocje: Konferencja TP”",
+          "url": "https://www.youtube.com/watch?v=sx9v2IOSOuI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „\"Światłowód pod Wawelem\" Jak to działa #19”",
+          "url": "https://www.youtube.com/watch?v=vepI9rEVgdI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „64 tp neostrada mikolajki 30”",
+          "url": "https://www.youtube.com/watch?v=virQfip6fv4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retrocet: „Dial Up Modem Sounds, from 300 bps to 56K”",
+          "url": "https://www.youtube.com/watch?v=xalTFH5ht-k",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „Montuję Światłowód : Jak to działa odcinek #1”",
+          "url": "https://www.youtube.com/watch?v=yWVKoTlNa68",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

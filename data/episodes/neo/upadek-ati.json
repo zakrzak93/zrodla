@@ -1,0 +1,115 @@
+{
+  "channel": "neo",
+  "slug": "upadek-ati",
+  "title": "Pobili GeForce'a o 50%, a potem zniknęli. Prawda o upadku ATI",
+  "publishedAt": "2026-11-15",
+  "youtubeId": "DLe_orUZTo0",
+  "summary": [
+    "W sierpniu 2002 roku ATI wysłało do sklepów pierwszego Radeona 9700 Pro ze wsparciem DirectX 9, wyprzedzając GeForce’a 4 Ti 4600 o ponad połowę w rozdzielczości 1600 na 1200, a dwa lata później odebrało Nvidii pozycję lidera na rynku osobnych kart graficznych. Mimo tego sukcesu zyski firmy w 2005 roku stopniały z 204 mln dolarów do niespełna 17 mln, a przy 55% udziale Intela w grafice zintegrowanej kanadyjska spółka bez własnego procesora sprzedała się w 2006 roku AMD za około 5,4 mld dolarów.",
+    "Poniżej znajduje się zestawienie dokumentów giełdowych, orzeczeń nadzorczych, archiwalnych testów sprzętowych, komunikatów korporacyjnych oraz wywiadów z założycielami ATI wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty korporacyjne, giełdowe i postępowania regulacyjne",
+      "items": [
+        {
+          "title": "Komisja Papierów Wartościowych i Giełd USA (SEC): Komunikat o finalizacji przejęcia ATI Technologies przez AMD (Exhibit 99.1, październik 2006)",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-06-217735/dex991.htm",
+          "note": "Oficjalne warunki transakcji o wartości około 5,4 mld dolarów (4,3 mld USD w gotówce oraz 58 mln akcji AMD przy udziale kredytu 2,5 mld USD z banku Morgan Stanley) i zapowiedź zintegrowanych platform łączących CPU i GPU."
+        },
+        {
+          "title": "Capital Markets Tribunal / Komisja Papierów Wartościowych Ontario (OSC): Zarzuty w sprawie obrotu akcjami ATI Technologies z maja 2000 roku",
+          "url": "https://www.capitalmarketstribunal.ca/en/proceedings/ati-technologies-inc-re/statement-allegations-matter-ati-technologies-inc-et-al",
+          "note": "Dokumentacja postępowania z 2003 roku dotyczącego sprzedaży i darowizn blisko pół miliona akcji przez K.Y. Ho i jego żonę przed komunikatem o niższych wynikach z 24 maja 2000 roku."
+        },
+        {
+          "title": "CBC News: „ATI Technologies reaches settlement agreement with regulators”",
+          "url": "https://www.cbc.ca/news/business/ati-technologies-reaches-settlement-agreement-with-regulators-1.552558",
+          "note": "Szczegóły ugody samej spółki ATI opiewającej na 900 tysięcy dolarów oraz spraw pobocznych z udziałem osób powiązanych z relacjami inwestorskimi."
+        },
+        {
+          "title": "The Litigator (grudzień 2005): „OSC panel dismisses insider trading allegations against former ATI Technologies CEO”",
+          "url": "https://www.thelitigator.ca/2005/12/osc-panel-dismisses-insider-trading-allegations-against-former-ati-technologies-ceo/",
+          "note": "Uzasadnienie decyzji składu orzekającego OSC z 14 października 2005 roku o oddaleniu zarzutów wobec K.Y. Ho i jego żony w świetle braku dowodów na wiedzę o anulowaniu zamówienia Fujitsu przed 10 maja 2000 roku."
+        }
+      ]
+    },
+    {
+      "category": "Prasa branżowa, testy sprzętu i historia przejęć",
+      "items": [
+        {
+          "title": "EDN (luty 2000): „ATI buys ArtX for $400M”",
+          "url": "https://www.edn.com/ati-buys-artx-for-400m/",
+          "note": "Kulisy zakupu siedemdziesięcioosobowego zespołu byłych inżynierów Silicon Graphics odpowiedzialnych za grafikę Nintendo GameCube, przyjście Dave’a Ortona oraz geneza architektury R300 w Radeonie 9700 Pro."
+        },
+        {
+          "title": "Benchmark.pl (2004): „Przegląd Radeonów 9800: Yuan 9800SE i 9800 Pro”",
+          "url": "https://www.benchmark.pl/przeglad-radeonow-9800-yuan-9800se-9800-pro-7266782090224193a",
+          "note": "Polskie testy odblokowywania czterech uśpionych potoków renderujących w kartach Radeon 9800 SE z 256 bitową szyną pamięci przy użyciu zmodyfikowanych sterowników Omega."
+        },
+        {
+          "title": "Tom's Hardware: „AMD confirmed $5.4 billion ATI acquisition” (retrospektywa przejęcia z 2006 roku)",
+          "url": "https://www.tomshardware.com/pc-components/gpus/amd-confirmed-usd5-4-billion-ati-acquisition-20-years-ago-today-deal-to-reinvent-our-industry-paved-the-way-for-radeon-gpu-innovation-apus-and-games-console-domination",
+          "note": "Analiza długofalowych skutków transakcji: odpisów wartości powyżej 3,1 mld dolarów, odejścia Hectora Ruiza, powstania układów APU oraz kontraktów konsolowych dla Sony i Microsoftu."
+        },
+        {
+          "title": "CNET (sierpień 2010): „AMD to retire ATI brand”",
+          "url": "https://www.cnet.com/tech/tech-industry/amd-to-retire-ati-brand/",
+          "note": "Decyzja o wycofaniu historycznego szyldu ATI Technologies z pudełek kart graficznych przy jednoczesnym zachowaniu nazwy Radeon i ujednoliceniu marki przed premierą układów Fusion."
+        },
+        {
+          "title": "Stratrix: Analiza sprzedaży mobilnego działu grafiki AMD firmie Qualcomm za 65 milionów dolarów (styczeń 2009)",
+          "url": "https://www.stratrix.com/counterfactuals/the-move-amd-didn-t-make",
+          "note": "Historia przekształcenia technologii Imageon w układy Qualcomm Adreno oraz późniejszego przejścia głównego architekta R300 Erica Demersa do Qualcomma."
+        }
+      ]
+    },
+    {
+      "category": "Wywiady historyczne z twórcami",
+      "items": [
+        {
+          "title": "Computer History Museum (13 lipca 2021): „Oral History of Benny Lau and Lee Lau”",
+          "url": "https://www.youtube.com/watch?v=tajOAUl2xsE",
+          "note": "Obszerny wywiad wideo z dwoma współzałożycielami ATI o początkach firmy w Toronto w latach 1983 do 1985, relacjach z LSI Logic i California Devices, karcie EGA Wonder, szoku po pokazie Acumos oraz odejściu ze spółki przed premierą Radeona."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Wywiady archiwalne i materiały promocyjne ATI (YouTube)",
+      "items": [
+        {
+          "title": "Computer History Museum: „Oral History of Benny Lau and Lee Lau” (2021)",
+          "url": "https://www.youtube.com/watch?v=tajOAUl2xsE",
+          "meta": "Wywiad archiwalny · YouTube"
+        },
+        {
+          "title": "rebelScience: „ATI Radeon 9700 Promotion: John Carmack” (2002)",
+          "url": "https://www.youtube.com/watch?v=IU4cbxxnL0c",
+          "meta": "Materiał promocyjny · YouTube"
+        },
+        {
+          "title": "VN_VIVIDS: „ATI Radeon 9700 Tech Demo: Animusic's Pipedream”",
+          "url": "https://www.youtube.com/watch?v=HZK9zSv1xtg",
+          "meta": "Demo technologiczne · YouTube"
+        },
+        {
+          "title": "ThisOldCPU: „ATI Radeon 9700: Paul Debevec's Rendering With Natural Light”",
+          "url": "https://www.youtube.com/watch?v=FASULnkdzbo",
+          "meta": "Demo technologiczne · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Prasa komputerowa, testy i dokumentacja sprzętowa",
+      "items": [
+        {
+          "title": "Wykresy wydajności z testów Radeon 9700 Pro, GeForce FX 5800 Ultra, Radeon 9800 SE oraz dokumentacja procesów OSC i przejęcia przez AMD",
+          "meta": "Archiwum prasowe i giełdowe"
+        }
+      ]
+    }
+  ]
+}

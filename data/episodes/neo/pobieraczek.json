@@ -1,0 +1,262 @@
+{
+  "channel": "neo",
+  "slug": "pobieraczek",
+  "title": "Założyłeś konto. Pobieraczek wysyłał wezwanie do zapłaty",
+  "publishedAt": "2026-11-03",
+  "youtubeId": "cOirf7PRRu4",
+  "summary": [
+    "W 2009 roku serwis Pobieraczek.pl prowadzony przez gdańską spółkę cywilną Eller Service Rafała Peiserta i Iwony Kwiatkowskiej obiecywał na banerach dziesięć dni pobierania za darmo, a już po rejestracji automatycznie przypisywał roczny abonament płatny z góry w wysokości 94,80 zł. Gdy użytkownicy nie płacili, otrzymywali szablony wezwań z groźbą kary do ośmiu lat więzienia z art. 286 kodeksu karnego i zawiadomienia sądu rodzinnego, co skończyło się dwiema karami UOKiK, zamknięciem serwisu w grudniu 2012 roku oraz przegranym przez spółkę w 2018 roku pozwem zbiorowym prawie sześciuset osób.",
+    "Poniżej znajduje się zestawienie decyzji UOKiK, wyroków sądowych, relacji reporterskich oraz publikacji prasowych z lat 2009 do 2018 wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Decyzje UOKiK i orzeczenia sądowe",
+      "items": [
+        {
+          "title": "Decyzje Prezesa UOKiK wobec spółki cywilnej Eller Service (marzec 2010 i kwiecień 2012)",
+          "note": "Dwie decyzje wrocławskiej delegatury UOKiK nakładające na wspólników Rafała Peiserta i Iwonę Kwiatkowską kary blisko 240 tys. zł za wprowadzającą w błąd reklamę dziesięciu dni za darmo oraz ponad 215 tys. zł za zastraszanie odbiorców, w tym dzieci, artykułem 286 k.k. i sądem rodzinnym."
+        },
+        {
+          "title": "Urząd m.st. Warszawy (marzec 2013): „UOKiK wygrywa w sądzie apelacyjnym: Pobieraczek.pl”",
+          "url": "https://um.warszawa.pl/waw/konsument/-/uokik-wygrywa-w-sadzie-apelacyjnym-pobieraczek-pl",
+          "note": "Potwierdzenie prawomocnego utrzymania w mocy pierwszej decyzji UOKiK i kary niemal 240 tys. zł po wcześniejszym wyroku Sądu Ochrony Konkurencji i Konsumentów z lutego 2012 roku."
+        },
+        {
+          "title": "Press.pl (2012): „Właściciel serwisu Pobieraczek.pl ukarany przez UOKiK”",
+          "url": "https://www.press.pl/tresc/28217,wlasciciel-serwisu-pobieraczek_pl-ukarany-przez-uokik",
+          "note": "Omówienie drugiej kary UOKiK za wezwania windykacyjne straszące odpowiedzialnością karną i kosztami windykacji oraz przypomnienia, że dzieci poniżej 17 roku życia nie odpowiadają karnie."
+        },
+        {
+          "title": "Press.pl (grudzień 2013): „Pobieraczek.pl przegrał w sądzie z UOKiK. Kara 215 tys. zł”",
+          "url": "https://www.press.pl/tresc/33755,pobieraczek_pl-przegral-w-sadzie-z-uokik---kara-215-tys_-zl",
+          "note": "Relacja z wyroku SOKiK podtrzymującego drugą decyzję UOKiK dotyczącą zastraszania konsumentów w korespondencji mailowej."
+        },
+        {
+          "title": "Prawo.pl: „Pobieraczek.pl oszukiwał klientów i łamał prawo”",
+          "url": "https://www.prawo.pl/prawnicy-sady/pobieraczekpl-oszukiwal-klientow-i-lamal-prawo,30892.html",
+          "note": "Podsumowanie oceny prawnej mechanizmu rejestracji, wpisania domyślnego pakietu rocznego do rejestru klauzul niedozwolonych oraz braku pisemnego potwierdzenia warunków umowy."
+        }
+      ]
+    },
+    {
+      "category": "Pozew zbiorowy i wyrok Sądu Okręgowego w Gdańsku",
+      "items": [
+        {
+          "title": "WirtualneMedia.pl (2012): „181 osób pozywa zbiorowo Pobieraczek.pl”",
+          "url": "https://www.wirtualnemedia.pl/181-osob-pozywa-zbiorowo-pobieraczek-pl,7172622727825025a",
+          "note": "Początek pierwszego w Polsce dużego pozwu grupowego organizowanego przez Huberta Osińskiego (Pozywamy Zbiorowo) i adwokata Tomasza Lustyka na mocy ustawy z 2010 roku."
+        },
+        {
+          "title": "Dziennik Gazeta Prawna: „Ofiary Pobieraczka złożą pozew zbiorowy”",
+          "url": "https://www.gazetaprawna.pl/twoje-prawo/finanse-osobiste/artykuly/10976513,ofiary-pobieraczka-zloza-pozew-zbiorowy.html",
+          "note": "Szczegóły przygotowania pozwu zbiorowego, roli serwisu Pozywamy Zbiorowo oraz postulatu unieważnienia umów i zwrotu wpłaconych abonamentów."
+        },
+        {
+          "title": "Wprost.pl (marzec 2018): „Pobieraczek przegrywa w sądzie. Historyczny pozew zbiorowy”",
+          "url": "https://www.wprost.pl/zycie/10120410/pobieraczek-przegrywa-w-sadzie-historyczny-pozew-zbiorowy.html",
+          "note": "Relacja z wyroku Sądu Okręgowego w Gdańsku z 26 marca 2018 roku unieważniającego umowy członków grupy (w finale procesu sprawa objęła około 600 poszkodowanych) i nakazującego zwrot wpłaconych kwot."
+        }
+      ]
+    },
+    {
+      "category": "Prasa, dziennikarstwo śledcze i reportaż telewizyjny",
+      "items": [
+        {
+          "title": "Dziennik Internautów (2009): „Pobieraczek wykorzystuje zapominalstwo internautów”",
+          "url": "https://di.com.pl/news/27717,0,Pobieraczek_wykorzystuje_zapominalstwo_internautow.html",
+          "note": "Jeden z pierwszych artykułów opisujących działanie serwisu Usenetowego Eller Service, wypowiedzi radcy prawnego Ireneusza Lejczaka oraz reakcje UOKiK i prawników."
+        },
+        {
+          "title": "Magazyn Ekspresu Reporterów TVP2 (reportaż Andrzeja Tomczaka, listopad 2009)",
+          "note": "Telewizyjny reportaż przedstawiający historie rodzin i dzieci otrzymujących wezwania do zapłaty, wizytę w lokalu spółki w Gdańsku oraz ustalenia z policji i sądu o braku pozwów wytoczonych przez samą spółkę."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Zrzuty strony, korespondencja mailowa i wycinki prasowe",
+      "items": [
+        {
+          "title": "Archiwalne zrzuty formularza rejestracyjnego Pobieraczek.pl, banerów reklamowych oraz wzorów wezwań do zapłaty („Zespół Pobieraczek”)",
+          "meta": "Zrzuty ekranu i dokumenty archiwalne"
+        },
+        {
+          "title": "Publikacje Dziennika Internautów, Dziennika Bałtyckiego oraz Spider's Web z lat 2009 do 2014",
+          "url": "https://di.com.pl/news/27717,0,Pobieraczek_wykorzystuje_zapominalstwo_internautow.html",
+          "meta": "Archiwum prasowe"
+        }
+      ]
+    },
+    {
+      "category": "Materiały telewizyjne i relacje z procesów",
+      "items": [
+        {
+          "title": "Fragmenty relacji z sali rozpraw Sądu Ochrony Konkurencji i Konsumentów (2012) oraz archiwum TVP",
+          "meta": "Archiwum sądowe i TV"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "E-Sąd Poszkodowani: „E-Sąd w programie \"Po prostu\" TVP”",
+          "url": "https://www.youtube.com/watch?v=3_mWt-NGBos",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Wyłudzali pieniądze w internecie; grozi im 8 lat więzienia (Puls Polski TVP Info, 30.10.2013)”",
+          "url": "https://www.youtube.com/watch?v=3fA5Fv3rPm8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Uwaga na oszustów w sieci! (TVP Info, 12.05.2013)”",
+          "url": "https://www.youtube.com/watch?v=5pfbqhbXx8Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcin Kowalski: „Pobieraczek dobry koleś :).MPG”",
+          "url": "https://www.youtube.com/watch?v=6ZMeewQOPOw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Hubert Osiński: „Złożenie pozwu zbiorowego na pobieraczek.pl”",
+          "url": "https://www.youtube.com/watch?v=7Bv04VOZnWo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Szlachta startupuje: „Marcin Maj, Dziennik Internautów o tym jak zarabiał jako dziecko”",
+          "url": "https://www.youtube.com/watch?v=7RFvd7kDZOQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „W spirali zadłużenia: spłaca długi, które już spłaciła (Raport z Polski, TVP Info 29.05.2013)”",
+          "url": "https://www.youtube.com/watch?v=7hzmWi4tAxY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Skończyła 18 lat; musi spłacić dług ojca (TVP Info, 05.12.2013)”",
+          "url": "https://www.youtube.com/watch?v=BlQn87u34JQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "FeLGa95: „Ostrzeżenie ! Strona Pobieraczek.pl OSZUSTWO !!!”",
+          "url": "https://www.youtube.com/watch?v=EWNfwkRJsig",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "florek05: „pobieraczek_ok.avi”",
+          "url": "https://www.youtube.com/watch?v=FfI88vIVa7g",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Wojciech Bubnowicz: „e-biznes odc.150”",
+          "url": "https://www.youtube.com/watch?v=ID3yKsutvT4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PiotrFredrich: „27.04.12 r., IV K 257/11, IV Wydział Karny, Sąd Okręgowy w Gdańsku”",
+          "url": "https://www.youtube.com/watch?v=KVzhcu0auQk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Telewizja Lubin: „LUBIN/KRAJ. Nabici w butelkę czy nieostrożni?”",
+          "url": "https://www.youtube.com/watch?v=OtAQNHAc0HY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Polskie banknoty będą lepiej zabezpieczone (TVP Info, 18.04.2013)”",
+          "url": "https://www.youtube.com/watch?v=P6TAFk4zYN4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Siedlce: sieć internetowa gotowa; nie może być uruchomiona (Puls Polski TVP Info, 21.01.2014)”",
+          "url": "https://www.youtube.com/watch?v=Qx0QVz1YXxo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Masz firmę? Uważaj na naciągaczy... (Puls Polski TVP Info, 12.12.2013)”",
+          "url": "https://www.youtube.com/watch?v=Z1enCKxxoUA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "WolnyCzyn: „20120920 A. Słomka: wyrok Sądu Apelacyjnego w Warszawie”",
+          "url": "https://www.youtube.com/watch?v=ZBY2tljHKrU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Hubert Osiński: „UOKiK vs. pobieraczek.pl II”",
+          "url": "https://www.youtube.com/watch?v=bB4LDunkWZc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CNN: „Film piracy trial verdict”",
+          "url": "https://www.youtube.com/watch?v=bqCkhmMIEUI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "wendziak: „Dzień z historią w Sądzie Okręgowym w Gdańsku”",
+          "url": "https://www.youtube.com/watch?v=e7j2gc4dcps",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Komornik zapukał do 13-latki (Puls Polski TVP Info, 30.01.2014)”",
+          "url": "https://www.youtube.com/watch?v=fZHFJkkOA7g",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Al Jazeera English: „Debate simmers over illegal downloads: 17 Apr 09”",
+          "url": "https://www.youtube.com/watch?v=hYqn5qtmsls",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MMC Polska: „Małgorzata Krasnodębska-Tomkiel, Prezes, Urząd Ochrony Konkurencji i Konsumentów”",
+          "url": "https://www.youtube.com/watch?v=ixK_rvTWpxQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Liberatore Zappanino: „Life On The Internet: Networking (1996 Usenet Documentary)”",
+          "url": "https://www.youtube.com/watch?v=jNme5DlNaZY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Szpital zapomniał o pacjencie (Raport z Polski, TVP Info 26.04.2013)”",
+          "url": "https://www.youtube.com/watch?v=k3FuUDrBbJs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "NiemadrzyNaukowcy: „Oszustwo pobieraczka”",
+          "url": "https://www.youtube.com/watch?v=mzv28IGGHjQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "stylzyciatvp: „Pytanie na sniadanie: Pobieraczek.pl oszukuje internautów”",
+          "url": "https://www.youtube.com/watch?v=sxvVrAT3h1M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Seniorzy chętnie uczą się korzystania z komputera i internetu (Puls Polski TVP Info, 07.11.2013)”",
+          "url": "https://www.youtube.com/watch?v=vrTmlv8_pHE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Paweł Tobor: „POBIERACZEK OSZUSTWA  MagazynEkspresuReporterów CAŁY REPORTAZ!”",
+          "url": "https://www.youtube.com/watch?v=wm9QoVRJWPk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "di24.pl: „Potęga nudziarstwa: o potencjale informacji publicznych. Marcin Maj InternetBeta 2014”",
+          "url": "https://www.youtube.com/watch?v=xap0rNKNkHk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP Info: „Wzięli pożyczkę, zostali oszukani (Puls Polski TVP Info, 12.12.2013)”",
+          "url": "https://www.youtube.com/watch?v=zRp2Cn99m74",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

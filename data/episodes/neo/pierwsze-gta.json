@@ -1,0 +1,442 @@
+{
+  "channel": "neo",
+  "slug": "pierwsze-gta",
+  "title": "Jak wyreżyserowany skandal uratował pierwsze GTA",
+  "publishedAt": "2026-11-21",
+  "youtubeId": "BFEo4YheQb0",
+  "summary": [
+    "Projekt o roboczym tytule Race'n'Chase powstał w marcu 1995 roku w szkockim studiu DMA Design i w wewnętrznym głosowaniu pracowników zajął ostatnie miejsce jako gra o najmniejszych szansach na sukces. Wydawca BMG Interactive wielokrotnie chciał go skasować, ale przed brytyjską premierą w listopadzie 1997 roku zatrudnił specjalistę od tabloidów Maxa Clifforda, który zaplanował tygodniową burzę medialną sięgającą aż do Izby Lordów.",
+    "Poniżej znajduje się zestawienie stenogramów parlamentarnych, pism urzędowych, publikacji historycznych, recenzji prasowych oraz wywiadów z twórcami gry wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty parlamentarne i urzędowe",
+      "items": [
+        {
+          "title": "Parlament Wielkiej Brytanii (Hansard, 20 maja 1997): Debata w Izbie Lordów „Grand Theft Auto Computer Game”",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1997/may/20/grand-theft-auto-computer-game",
+          "note": "Pierwsze oficjalne pytanie byłego ministra Lorda Campbella of Croy na pół roku przed premierą gry oraz odpowiedź Lorda Williamsa of Mostyn w imieniu rządu o obowiązku klasyfikacji przez BBFC."
+        },
+        {
+          "title": "Parlament Wielkiej Brytanii (Hansard, 9 lutego 1998): Debata nad ustawą Video Recordings Act 1984 w Izbie Lordów",
+          "url": "https://publications.parliament.uk/pa/ld199798/ldhansrd/vo980209/text/80209-22.htm",
+          "note": "Wystąpienie Lorda Campbella of Croy z okładką magazynu PlayStation („CRIME DOES PAY”), porównanie gry do zamachów IRA oraz przywołanie prowokacji zakupowej dziennika The Sunday Times."
+        },
+        {
+          "title": "Rzecznik Praw Obywatelskich (listopad 2013): Oficjalne wystąpienie prof. Ireny Lipowicz do wicepremiera Janusza Piechocińskiego (sygn. VII.715.13.2013)",
+          "url": "https://sprawy-generalne.brpo.gov.pl/pdf//2013/10/751137/1765840.pdf",
+          "note": "Wniosek o nadanie oznaczeniom PEGI mocy prawnej na wzór brytyjski w oparciu o art. 72 ust. 1 Konstytucji RP i wyrok TSUE w sprawie Omega Spielhallen (Laserdrom), wywołany sceną tortur w GTA V."
+        },
+        {
+          "title": "Rzeczpospolita (2013): „RPO: potrzebna kontrola obrotu grami komputerowymi”",
+          "url": "https://www.rp.pl/konsumenci/art12768801-rpo-potrzebna-kontrola-obrotu-grami-komputerowymi",
+          "note": "Omówienie stanowiska prof. Ireny Lipowicz wykluczającego całkowity zakaz sprzedaży, ale postulującego weryfikację wieku przy kasie w przypadku gier od 18 lat."
+        }
+      ]
+    },
+    {
+      "category": "Książki, prasa i publicystyka",
+      "items": [
+        {
+          "title": "British Film Institute (BFI): „Grand Theft Auto: Scottish born, globally dominant”",
+          "url": "https://www.bfi.org.uk/features/grand-theft-auto-scottish-born-globally-dominant",
+          "note": "Analiza początków DMA Design w Dundee, przejścia z Race'n'Chase do GTA, roli BMG Interactive oraz skali późniejszej sprzedaży serii."
+        },
+        {
+          "title": "The Guardian (7 grudnia 2023): „Grand Theft Auto: every game and controversy explained”",
+          "url": "https://www.theguardian.com/games/2023/dec/07/grand-theft-auto-every-game-and-controversy-explained",
+          "note": "Przegląd najważniejszych sporów wokół marki, od kampanii PR Maxa Clifforda w 1997 roku i kontrowersji wokół GTA III po aferę Hot Coffee w San Andreas."
+        },
+        {
+          "title": "Onet Wiadomości (6 listopada 2025): Wystąpienie posła Witolda Tumanowicza w Sejmie RP w sprawie przesunięcia premiery GTA VI",
+          "url": "https://wiadomosci.onet.pl/kraj/posel-konfederacji-viralem-w-sieci-mowil-o-przesunietej-premierze-gta-6/t1zxgfn",
+          "note": "Relacja z oświadczenia poselskiego wygłoszonego godzinę po ogłoszeniu opóźnienia gry oraz reakcji posła Pawła Szrota."
+        },
+        {
+          "title": "David Kushner: „Jacked: The Outlaw Story of Grand Theft Auto” (2012) oraz Magnus Anderson i Rebecca Levene: „Grand Thieves & Tomb Raiders” (2012)",
+          "note": "Książkowe opracowania opisujące kulisy pracy w Dundee, dokument projektowy Keitha Hamiltona z 22 marca 1995 roku, sprzedaż półtora miliona kopii pierwszego GTA, losy modyfikacji Hot Coffee Patricka Wildenborga oraz późniejsze przejęcie praw przez Take Two Interactive."
+        },
+        {
+          "title": "Archiwalna prasa komputerowa: Secret Service nr 52 (grudzień 1997), Computer Gaming World nr 168 (lipiec 1998) oraz CD Action nr 63 (sierpień 2001)",
+          "note": "Polska recenzja Krzysztofa Paplińskiego („Banana Split”) z oceną 8/10 w Secret Service, chłodna recenzja amerykańska 2/5 oraz bezpłatne wydanie pełnej wersji pierwszego GTA na płytach CD Action."
+        }
+      ]
+    },
+    {
+      "category": "Wywiady wideo i wystąpienia publiczne",
+      "items": [
+        {
+          "title": "The Retro Collective: Wywiad z Mikiem Daillym w serii Retro Tea Break (9 września 2019)",
+          "url": "https://youtu.be/C3CY4ZonCKA?t=1779",
+          "note": "Relacja współtwórcy gry o tym, dlaczego zespół zrezygnował z kampanii policjanta w Race'n'Chase i postawił wyłącznie na rolę złodzieja aut."
+        },
+        {
+          "title": "Konferencja Gamelab (16 lipca 2018): Wykład Davida Jonesa „From Lemmings and GTA to Fortnite”",
+          "url": "https://youtu.be/EH-TPLCnwU0?t=1319",
+          "note": "Wspomnienie założyciela DMA Design ze spotkania z Maxem Cliffordem i jego dokładnego tygodniowego scenariusza wywołania oburzenia w Izbie Lordów i telewizji śniadaniowej."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Wypowiedzi wideo, dokumenty urzędowe i archiwa growe",
+      "items": [
+        {
+          "title": "Wystąpienia sejmowe Witolda Tumanowicza (Super Express), odprawa premiera Donalda Tuska (Interia) oraz wywiady Mike’a Dailly’ego i Davida Jonesa",
+          "meta": "Nagrania wideo i wywiady"
+        },
+        {
+          "title": "Stenogramy brytyjskiej Izby Lordów (Hansard 1997 i 1998), pismo RPO z 2013 roku oraz archiwalne okładki i skany prasy growej",
+          "meta": "Dokumentacja archiwalna"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "PlatanoGames: „Grand Theft Auto III: Beating Up Pedestrians: Liberty City: PlayStation 2: HD”",
+          "url": "https://www.youtube.com/watch?v=-GHFk0OGMq4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "gtavideos: „US Congress Discusses GTA: San Andreas”",
+          "url": "https://www.youtube.com/watch?v=1wiJmjw4dp0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Conservatives: „Kemi Badenoch announces plan to reduce screen use in schools | Press Conference”",
+          "url": "https://www.youtube.com/watch?v=3VeIVOdx5zM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CBS News: „Grand Theft Auto breaks entertainment sales records”",
+          "url": "https://www.youtube.com/watch?v=3yTUUt4gklo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Alice Averlong: „Weird super-tray CD-ROM drives from the early 90s”",
+          "url": "https://www.youtube.com/watch?v=4slzdO11FfA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CBS: „Can parents rely on video game ratings?”",
+          "url": "https://www.youtube.com/watch?v=6kN4dEVzK8c",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "BBC Archive: „GRAND THEFT AUTO 1996 Making Of: GTA: | Retro Gaming | BBC Archive”",
+          "url": "https://www.youtube.com/watch?v=7vWSi44ZTSw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "GTA Series Videos: „GTA 2 Opening Intro”",
+          "url": "https://www.youtube.com/watch?v=9Z5O29rLRnw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AT777: „Unboxing #21: Grand Theft Auto GTA: PC COVER CD CD-ACTION 8/2001 PL”",
+          "url": "https://www.youtube.com/watch?v=ABI9jfxp-Dg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Transmit Him: „Grand Theft Auto, multiplatform (BMG Interactive, 1998) UK TV ad”",
+          "url": "https://www.youtube.com/watch?v=BQOWKs3ldlE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Retro Collective: „Making Grand Theft Auto & Lemmings at DMA Design with Mike Dailly: Retro Tea Break”",
+          "url": "https://www.youtube.com/watch?v=C3CY4ZonCKA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "3dfxhistory: „3dfx Voodoo 1: Grand Theft Auto: Liberty City: #2: Heist Almighty [Gameplay/60fps]”",
+          "url": "https://www.youtube.com/watch?v=CKoua2WT5t4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "World-of-Longplays: „PSX Longplay [348] Grand Theft Auto (Part 1 of 3)”",
+          "url": "https://www.youtube.com/watch?v=CsRTpj8TM4A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Ralph Cifaretto: „Dan Houser Interview Discussing GTA 3 At E3 2001 From Electronic Press Kit”",
+          "url": "https://www.youtube.com/watch?v=Csl-q4sy1_E",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "La bible des jeux video: „Gameplay Ps1: Grand Theft Auto PAL FR (1997)”",
+          "url": "https://www.youtube.com/watch?v=DQ2V6cLjNeU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Freddie Starr: „26.An Audience With Freddie Starr (1996 Full And Uncut Version)”",
+          "url": "https://www.youtube.com/watch?v=DcWFME2qt_I",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Gamelab Conference: „#Gamelab2018: Dave Jones: From Lemmings and GTA to Fortnite.”",
+          "url": "https://www.youtube.com/watch?v=EH-TPLCnwU0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Zosimos: „Płyta CD Action DEMO #27 Wydanie 63 SIERPIEŃ 2001”",
+          "url": "https://www.youtube.com/watch?v=H2s3G8cOSU0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TaleWorlds Entertainment: „Mount & Blade II: Bannerlord: War Sails: Announcement Trailer”",
+          "url": "https://www.youtube.com/watch?v=IA0YoFBX60M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "HTCGLF2021 Studios: „BMG Interactive/DMA Design (1997)”",
+          "url": "https://www.youtube.com/watch?v=J-zJETXaO34",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retro Game Trailers: „Carmageddon (1997): Official \"Rolling Demo\" Trailer”",
+          "url": "https://www.youtube.com/watch?v=Kd9QrgQ5wvo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "FifeTayTV: „Dare 2013 Colin MacDonald”",
+          "url": "https://www.youtube.com/watch?v=KpOXK5M6GoI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rockstar Games: „Grand Theft Auto IV Trailer 1 \"Things Will Be Different\"”",
+          "url": "https://www.youtube.com/watch?v=M80K51DosFo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "HitokageProduction: „Grand Theft Auto 1: Trailer”",
+          "url": "https://www.youtube.com/watch?v=MdlhjRlNyA8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Retro Collective: „\"Legends in The Cave\" Mike Dailly: Lemmings, GTA, Game Maker Studio and more”",
+          "url": "https://www.youtube.com/watch?v=N8NL9Yb-zMw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CWG's Logo Archive: „BMG Interactive/Visual Sciences/DMA Design/ViSOS (1997)”",
+          "url": "https://www.youtube.com/watch?v=NYXIsMZza_c",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "/noclip Gameplay Library: „Grand Theft Auto (1997) 4k PC Gameplay: Walking Around, Harekrishna Run Over”",
+          "url": "https://www.youtube.com/watch?v=No_CENBm5gA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "BAFTA Guru: „Quarrel Director & Designer Gary Penn | Games Mini Masterclass”",
+          "url": "https://www.youtube.com/watch?v=QAi3KZxBPI8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Moritz Ernst Jacob: „Gremlin Interactive: Behind the Scenes: 1996”",
+          "url": "https://www.youtube.com/watch?v=QIgCvLvsUdQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rockstar Games: „Grand Theft Auto VI Trailer 1”",
+          "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rockstar Games: „Grand Theft Auto V Trailer”",
+          "url": "https://www.youtube.com/watch?v=QkkoHAzjnUs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "GMTV GOLD: „GMTV 1997”",
+          "url": "https://www.youtube.com/watch?v=RC0I2sxXCkA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Juicy Star: „Ambulance Evolution | Grand Theft Auto (1997: 2025)”",
+          "url": "https://www.youtube.com/watch?v=R_K--V1FRC4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Bloomberg Originals: „Violent Video Game Limits Rejected by U.S. Supreme Court”",
+          "url": "https://www.youtube.com/watch?v=Sv6_rvfBfXg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "E32009Games: „APB: E3 BRIEFING: EA GAMES”",
+          "url": "https://www.youtube.com/watch?v=Ur7tp7R2qWE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Associated Press: „Court: Calif. Can't Ban Violent Video Game Sales”",
+          "url": "https://www.youtube.com/watch?v=V5E9cTYMpzc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rockstar Games: „Grand Theft Auto VI Trailer 2”",
+          "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PlayStation: „Fortnite Battle Royale: Gameplay Trailer | PS4”",
+          "url": "https://www.youtube.com/watch?v=WJW-bzXZM8M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kinolibrary: „1990 Glasgow City Centre Street Scenes, Archive Footage”",
+          "url": "https://www.youtube.com/watch?v=ZM1pOGuxjkE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Associated Press: „Electronic Arts Offers $2B for Take-Two”",
+          "url": "https://www.youtube.com/watch?v=ZTmz5_UMUWo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MrPabsUk: „Car Theft 1992: Crime Monthly: Paul Ross”",
+          "url": "https://www.youtube.com/watch?v=aMnvB7tYdC8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "GeeMeeK: „GTA 3: Grand Theft Auto III: PC Big Box Unboxing”",
+          "url": "https://www.youtube.com/watch?v=b9kONOeZd9A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "/noclip Gameplay Library: „Grand Theft Auto (1997) 4k PC Gameplay: San Andreas, Driving Gameplay”",
+          "url": "https://www.youtube.com/watch?v=be603rUhf64",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retrogames Maniacs: „Grand Theft Auto (DOS): Intro Sequence [1997] | Take-Two Interactive”",
+          "url": "https://www.youtube.com/watch?v=ccelomGaYgM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "/noclip Gameplay Library: „Grand Theft Auto (1997) 4k PC Gameplay: San Andreas, Car Radios”",
+          "url": "https://www.youtube.com/watch?v=dHuiVgUfaP8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AT777: „Unboxing #25: Grand Theft Auto GTA: PC BIG BOX WYDANIE SOLD OUT”",
+          "url": "https://www.youtube.com/watch?v=eID72FDl2FY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Mike Dailly: „DMA Design Office Tour”",
+          "url": "https://www.youtube.com/watch?v=f14k2j9V33Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Janusz Jaskółka: „Adam Bodnar: wystąpienie z 11 września 2019 r.”",
+          "url": "https://www.youtube.com/watch?v=htTjQcjtpGI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rockstar Games: „Grand Theft Auto V: The Official Trailer”",
+          "url": "https://www.youtube.com/watch?v=hvoD7ehZPcM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "NeoGamer: The Video Game Archive: „E3 1997 Showfloor [GoldenEye, Final Fantasy VII, Metal Gear Solid, Resident Evil 2 and More]”",
+          "url": "https://www.youtube.com/watch?v=iJM8xrG4enM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "VE3TRO: „Grand Theft Auto: UK TV Ad: HD 720p”",
+          "url": "https://www.youtube.com/watch?v=j3F8tHNC4WA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "gtavideos: „Grand Theft Auto Intro (1997)”",
+          "url": "https://www.youtube.com/watch?v=m2CHL4ACCEs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Wideoszpargały: Marcin Fall: „Reportaż w PTK   BERSERKER Program o grach komputerowych  (1998)”",
+          "url": "https://www.youtube.com/watch?v=nHlJNmXyxuU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Valve: „Counter-Strike 2: Launch Trailer”",
+          "url": "https://www.youtube.com/watch?v=nSE38xjMLqE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "GTARockstarGamesVids: „Grand Theft Auto 2 (GTA 2): Trailer”",
+          "url": "https://www.youtube.com/watch?v=pCSlPq5d9FQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "/noclip Gameplay Library: „Grand Theft Auto (1997) 4k PC Gameplay: Menu, Character Select, Level Select, Liberty City Start”",
+          "url": "https://www.youtube.com/watch?v=pvSspZWkEXU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "katyac11: „CBS News David Moore”",
+          "url": "https://www.youtube.com/watch?v=qJhQUMpwCCM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "/noclip Gameplay Library: „Grand Theft Auto (1997) 4k PC Gameplay: San Andreas, Hare Krishna GOURANGA Bonus, Police Chase”",
+          "url": "https://www.youtube.com/watch?v=qiWpc4be0r8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "abertayTV: „Dave Jones: Creator of Grand Theft Auto Interview”",
+          "url": "https://www.youtube.com/watch?v=qmC4267D-k0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „USA: PUBLISHERS RANDOM HOUSE PURCHASED BY GERMAN BOOK GROUP”",
+          "url": "https://www.youtube.com/watch?v=rdyYRmZS_mE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rockstar Games: „Grand Theft Auto VI Launch Trailer”",
+          "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "RetroGamerBB: „Body Harvest N64 Demo 1080p”",
+          "url": "https://www.youtube.com/watch?v=vD4DsOoOHYY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "/noclip Gameplay Library: „Grand Theft Auto (1997) 4k PC Gameplay: Liberty City Gameplay”",
+          "url": "https://www.youtube.com/watch?v=vNRJ1SlPjvU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Claude Speed: „GTA 1: Tank #1”",
+          "url": "https://www.youtube.com/watch?v=w3_CAUwyjiY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "/noclip Gameplay Library: „Grand Theft Auto (1997) 4k PC Gameplay: Vice City Gun Chaos”",
+          "url": "https://www.youtube.com/watch?v=xttkT-yEyCI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "GTA Series Videos: „GTA 1: Full Game Walkthrough [All Missions]”",
+          "url": "https://www.youtube.com/watch?v=y0TLzxpmHE0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "All over Dundee: „Driving through Dundee in 1999”",
+          "url": "https://www.youtube.com/watch?v=yFoDaubogXw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "GeeMeeK: „GTA: The Story Behind The Boxes: Grand Theft Auto 1997 PC Big Box”",
+          "url": "https://www.youtube.com/watch?v=yjfhvITxPhQ",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

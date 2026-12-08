@@ -1,0 +1,108 @@
+{
+  "channel": "neo",
+  "slug": "drukarki-tusz",
+  "title": "Dlaczego drukarka kosztuje mniej niż tusz do niej?",
+  "publishedAt": "2026-09-15",
+  "youtubeId": "ziluAQZ3nec",
+  "summary": [
+    "Od wynajmu kopiarek Xerox 914 rozliczanych za stronę w 1959 roku, przez spadek cen domowych drukarek HP w latach 90., aż po aktualizację Dynamic Security z 13 września 2016 roku oraz plany abonamentowe Instant Ink i All In: producenci wypracowali model, w którym tani sprzęt uzależnia użytkownika od drogiego tuszu i zdalnych reguł oprogramowania. Nawet po wyroku Sądu Najwyższego USA w sprawie Lexmarka z maja 2017 roku oraz po karze 10 mln euro nałożonej przez włoski urząd AGCM w 2020 roku kontrolę nad zamiennikami, skanowaniem i subskrypcją przejął kod drukarki.",
+    "Poniżej znajduje się zestawienie decyzji regulatorów, orzeczeń sądowych, testów konsumenckich, publikacji prasowych oraz materiałów wideo wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Orzecznictwo sądowe, decyzje regulatorów i raporty",
+      "items": [
+        {
+          "title": "Autorità Garante della Concorrenza e del Mercato (AGCM, grudzień 2020): Decyzja PS11144 w sprawie praktyk HP",
+          "url": "https://en.agcm.it/en/media/press-releases/2020/12/PS11144",
+          "note": "Oficjalny komunikat o nałożeniu na spółki HP dwóch kar po 5 mln euro (łącznie 10 mln euro) za wprowadzające w błąd komunikaty blokady wkładów, zbieranie danych oraz odmawianie gwarancji."
+        },
+        {
+          "title": "Sąd Najwyższy Stanów Zjednoczonych (30 maja 2017): Wyrok w sprawie Impression Products przeciwko Lexmark International (sygn. 15 1189)",
+          "url": "https://www.law.cornell.edu/supct/cert/15-1189",
+          "note": "Orzeczenie potwierdzające doktrynę wyczerpania praw patentowych przy sprzedaży wkładów laserowych zarówno w kraju, jak i za granicą."
+        },
+        {
+          "title": "Courthouse News Service (sierpień 2023): Decyzja sędzi Beth Labson Freeman w pozwie zbiorowym przeciwko HP",
+          "url": "https://www.courthousenews.com/class-action-against-hp-over-all-in-one-printers-survives-motion-to-dismiss/",
+          "note": "Sąd w Kalifornii odrzucił wniosek HP o oddalenie zarzutów dotyczących blokowania funkcji skanera i faksu w urządzeniach wielofunkcyjnych z pustym wkładem."
+        },
+        {
+          "title": "Consumer Reports: Testy zużycia tuszu w drukarkach atramentowych podczas konserwacji głowicy",
+          "note": "Badania pokazujące, że przy przerywanym drukowaniu znaczna część atramentu (w wybranych modelach ponad połowa, a na papier trafiało tylko 20 do 30 procent) zużywana jest na automatyczne płukanie dysz."
+        }
+      ]
+    },
+    {
+      "category": "Spory konsumenckie, historia sprzętu i dokumentacja usług",
+      "items": [
+        {
+          "title": "Saveri Law Firm: Dokumentacja pozwu zbiorowego przeciwko HP w sprawie Dynamic Security (2016)",
+          "url": "https://www.saverilawfirm.com/our-cases/hp/",
+          "note": "Opis aktualizacji z 13 września 2016 roku blokującej zamienniki ze sklonowanym chipem oraz ugody o wartości około 1,5 mln dolarów dla użytkowników w USA."
+        },
+        {
+          "title": "Euroconsumers: „HP Printergate: działania europejskich organizacji konsumenckich”",
+          "url": "https://www.euroconsumers.org/litigation/hp-printergate/",
+          "note": "Zestawienie postępowań w Europie wobec zdalnego blokowania nieoryginalnych wkładów przez oprogramowanie drukarek."
+        },
+        {
+          "title": "Actionable Intelligence: Archiwum sprawy Leacraft przeciwko Canon U.S.A. (2021 do 2022)",
+          "url": "https://www.action-intell.com/tag/leacraft-v-canon-u-s-a-2021/",
+          "note": "Szczegóły pozwu dotyczącego odmowy skanowania w urządzeniu Canon Pixma przy braku tuszu oraz informacje o zawartej ugodzie pod koniec 2022 roku."
+        },
+        {
+          "title": "The Guardian (29 listopada 2022): „HP Instant Ink service: what happens when you cancel”",
+          "url": "https://www.theguardian.com/money/2022/nov/29/hp-instant-ink-service-printer-cartridges",
+          "note": "Analiza modelu abonamentowego opartego na liczbie stron oraz zdalnego blokowania wkładów dostarczonych w ramach usługi po zakończeniu subskrypcji."
+        },
+        {
+          "title": "HP Tech Takes: Charakterystyka usługi HP Instant Ink oraz planów druku abonamentowego",
+          "url": "https://www.hp.com/us-en/tech-takes/printing/comparison/hp-instant-ink-alternatives-pros-cons.html",
+          "note": "Materiał firmowy prezentujący zasady działania wkładów powiązanych z kontem oraz kontekst późniejszych planów takich jak HP All In (2024)."
+        },
+        {
+          "title": "Wikipedia: „Xerox 914” (historia kopiarki Haloid z 1959 roku)",
+          "url": "https://en.wikipedia.org/wiki/Xerox_914",
+          "note": "Geneza pierwszej komercyjnej kopiarki na zwykły papier opartej na kserografii Chestera Carlsona z 1938 roku oraz modelu wynajmu rozliczanego za liczbę kopii."
+        }
+      ]
+    },
+    {
+      "category": "Materiały wideo",
+      "items": [
+        {
+          "title": "Tracenomics (YouTube): „Printer Ink: The World's Most Profitable Scam”",
+          "url": "https://www.youtube.com/watch?v=DeGMBl0Wtws",
+          "note": "Analiza marż na tuszach do drukarek i mechanizmów blokowania wkładów firm trzecich."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Materiały wideo i archiwalne prezentacje sprzętu",
+      "items": [
+        {
+          "title": "Tracenomics: Analiza biznesu tuszów do drukarek (YouTube)",
+          "url": "https://www.youtube.com/watch?v=DeGMBl0Wtws",
+          "meta": "Materiał analityczny · YouTube"
+        },
+        {
+          "title": "Archiwalne materiały kopiarek Xerox 914 oraz wczesnych drukarek HP LaserJet, ThinkJet i DeskJet",
+          "meta": "Archiwum sprzętowe i reklamowe"
+        }
+      ]
+    },
+    {
+      "category": "Komunikaty systemowe i dokumentacja prawna",
+      "items": [
+        {
+          "title": "Zrzuty ekranu komunikatów błędu HP Dynamic Security, interfejsy usług Instant Ink i All In oraz wyciągi z decyzji AGCM i wyroku Sądu Najwyższego USA",
+          "meta": "Dokumentacja prawna i zrzuty ekranu"
+        }
+      ]
+    }
+  ]
+}

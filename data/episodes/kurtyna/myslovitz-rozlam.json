@@ -1,0 +1,407 @@
+{
+  "channel": "kurtyna",
+  "slug": "myslovitz-rozlam",
+  "title": "Odszedł u szczytu sławy. Prawdziwy powód rozłamu w Myslovitz",
+  "publishedAt": "2026-10-29",
+  "youtubeId": "2pTk-qNb_WI",
+  "summary": [
+    "W kwietniu 2012 roku muzycy Myslovitz i Artur Rojek ogłosili w krótkim komunikacie, że zgodnie kończą współpracę po dwudziestu latach wspólnego grania. Odcinek śledzi narastające napięcia wokół podpisów pod piosenkami, wyjazdów zagranicznych, nieopublikowanego wywiadu w poznańskim Hotelu Rzymskim oraz echa tego sporu na gali Fryderyków w 2024 roku.",
+    "Poniżej znajduje się zestawienie książek, wywiadów oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Książki i wywiady biograficzne",
+      "items": [
+        {
+          "title": "Leszek Gnoiński, „Myslovitz. Życie to surfing”, Wydawnictwo Znak, 2009",
+          "url": "https://www.polskieradio.pl/6/242/artykul/191721,myslovitz-zycie-to-surfing",
+          "note": "Autoryzowana biografia zespołu dokumentująca spory o autorstwo utworów z lat dziewięćdziesiątych, kulisy nagrań płyty „Korova Milky Bar” oraz kryzys relacji wewnątrz grupy."
+        },
+        {
+          "title": "Artur Rojek, Aleksandra Klich, „Inaczej”, Wydawnictwo Agora, 2015",
+          "url": "https://wydawnictwoagora.pl/artur-rojek-inaczej/",
+          "note": "Wywiad rzeka, w którym były wokalista Myslovitz opowiada o okolicznościach odejścia z zespołu, koncertach zagranicznych, zasadach wizerunkowych na scenie oraz założeniu OFF Festivalu."
+        },
+        {
+          "title": "Podcast Interii „Bez uników”: Rozmowa Piotra Witwickiego z Arturem Rojkiem (czerwiec 2024)",
+          "url": "https://wydarzenia.interia.pl/podcasty/piotr-witwicki/news-artur-rojek-o-wspolpracy-z-artystami-seria-odwolan,nId,7572441",
+          "note": "Wypowiedzi Artura Rojka o wieloletnim konflikcie w Myslovitz, równym podziale tantiem oraz reakcji na brak jego nazwiska w podziękowaniach podczas gali Fryderyków."
+        },
+        {
+          "title": "Rozmowa wideo portalu Interia z Arturem Rojkiem (lipiec 2012)",
+          "note": "Pierwsze szersze publiczne wyjaśnienie decyzji o odejściu z zespołu, roli dyrektora artystycznego OFF Festivalu oraz planów solowych."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa i bazy źródłowe",
+      "items": [
+        {
+          "title": "Archiwum Listy Przebojów Programu Trzeciego (LP3): Myslovitz, „Długość dźwięku samotności”",
+          "url": "https://www.lp3.pl/utwor/4564",
+          "note": "Pełna historia notowań najbardziej rozpoznawalnego utworu grupy na liście radiowej Trójki."
+        },
+        {
+          "title": "Archiwum Listy Przebojów Programu Trzeciego (LP3): Notowanie nr 924 z 15 października 1999 roku",
+          "url": "https://www.lp3.pl/notowanie/924",
+          "note": "Debiut singla „Długość dźwięku samotności” promującego album „Miłość w czasach popkultury”."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły i relacje prasowe",
+      "items": [
+        {
+          "title": "Interia Muzyka: „Długość dźwięku samotności” Przebojem trzydziestolecia na Fryderykach 2024",
+          "url": "https://muzyka.interia.pl/wiadomosci/news-dlugosc-dzwieku-samotnosci-przebojem-30-lecia-nie-obeszlo-si,nId,7408096",
+          "note": "Relacja z gali w Gliwicach oraz dyskusji wokół przemówienia Przemysława Myszora bez wymienienia Artura Rojka."
+        },
+        {
+          "title": "Marcin Kostaszuk: Wspomnienia z nieopublikowanego wywiadu z Myslovitz w Poznaniu (2006)",
+          "note": "Relacja dziennikarza muzycznego dotycząca spotkania w poznańskim Hotelu Rzymskim, podczas którego czterej członkowie grupy wskazali wokalistę jako główny problem zespołu."
+        },
+        {
+          "title": "CGM.pl: Omówienie biografii „Myslovitz. Życie to surfing”",
+          "url": "https://cgm.pl/polecamy/myslovitz-zycie-to-surfing/",
+          "note": "Recenzja i kontekst autoryzowanej biografii ujawniającej skalę napięć między członkami formacji na trzy lata przed rozstaniem."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Fragmenty utworów (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Myslovitz: „Długość dźwięku samotności”",
+          "meta": "1999 · album „Miłość w czasach popkultury”"
+        },
+        {
+          "title": "Myslovitz: „Alexander”",
+          "meta": "1999 · album „Miłość w czasach popkultury”"
+        },
+        {
+          "title": "Lenny Valentino: „Chłopiec z plasteliny”",
+          "meta": "2001 · album „Uwaga! Jedzie tramwaj”"
+        },
+        {
+          "title": "Myslovitz: „Acidland”",
+          "meta": "2002 · album „Korova Milky Bar”"
+        },
+        {
+          "title": "Myslovitz: „Ukryte”",
+          "meta": "2011 · album „Nieważne jak wysoko jesteśmy...”"
+        }
+      ]
+    },
+    {
+      "category": "Okładki albumów i materiały archiwalne",
+      "items": [
+        {
+          "title": "Albumy: „Sun Machine” (1996), „Z rozmyślań przy śniadaniu” (1997), „Miłość w czasach popkultury” (1999), „Korova Milky Bar” (2002), „Happiness Is Easy” (2006), „Nieważne jak wysoko jesteśmy...” (2011), „1.577” (2013)",
+          "meta": "Okładki wydań płytowych"
+        },
+        {
+          "title": "Materiały koncertowe i telewizyjne: „Alexander” (reż. D. Gandurski, Rock House Entertainment 2024), koncert na Wyspie Słodowej we Wrocławiu (4 maja 2012), gala Fryderyków w Gliwicach (marzec 2024)",
+          "meta": "Nagrania koncertowe i relacje medialne"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "TVN Talent Show: „Czy Artur Rojek planuje powrót do Myslovitz? \"Mam do tego duży sentyment\" | Dzień Dobry TVN”",
+          "url": "https://www.youtube.com/watch?v=1gIkqNbYubM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Onet: „Artur Rojek: to bardzo znacząca nagroda”",
+          "url": "https://www.youtube.com/watch?v=2iGflPCIRQM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Brasil: „Myslovitz in 30ton”",
+          "url": "https://www.youtube.com/watch?v=3IFJbuzK6ew",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "LennyValentinoVEVO: „Lenny Valentino: Chłopiec z plasteliny (Official Video)”",
+          "url": "https://www.youtube.com/watch?v=4jgTfjPeUoA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Passion TV: „Artur Rojek: Wywiad (Lubelskie Kozienalia 2014)”",
+          "url": "https://www.youtube.com/watch?v=6926VWeGzfw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PanSonyES: „Myslovitz: Ukryte: premiera singla z nowej płyty NJWJ (Dzień Dobry TVN 26.03.2011)”",
+          "url": "https://www.youtube.com/watch?v=Ce6EZ_Uy-P0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Brasil: „Myslovitz | Z twarzą Marilyn Monroe”",
+          "url": "https://www.youtube.com/watch?v=E3fqn1aBZ5Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MyslovitzOfficial: „Myslovitz: Wieczorami chłopcy wychodzą na scenę, cz. 2”",
+          "url": "https://www.youtube.com/watch?v=HMDLs7peyMs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MyslovitzOfficial: „Myslovitz: Wieczorami chłopcy wychodzą na scenę, cz.1”",
+          "url": "https://www.youtube.com/watch?v=IOP3N7Dy3pU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz: „Myslovitz: Dreamsellers”",
+          "url": "https://www.youtube.com/watch?v=KldK6dAIjQI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Musicom: „Snowman: Znów jesteś sobą (official video)”",
+          "url": "https://www.youtube.com/watch?v=L7upURnEWL4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Metallica: „Metallica: Some Kind of Monster (DVD Trailer)”",
+          "url": "https://www.youtube.com/watch?v=LFX6IA_4hH8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Paulo Pedrosa: „Myslovitz: Mieć czy być (live @ onet.pl)”",
+          "url": "https://www.youtube.com/watch?v=LciKfGVVz1s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "myslovitznews: „Wojtek Powaga: Myslovitz”",
+          "url": "https://www.youtube.com/watch?v=N37vHCZMoJs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz: Topic: „Ukryte”",
+          "url": "https://www.youtube.com/watch?v=NDZeya-aSZ0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TelewizjaElk: „Myslovitz”",
+          "url": "https://www.youtube.com/watch?v=NR6ZHdymxog",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "muzykatvp: „Myslovitz w nowym skladzie”",
+          "url": "https://www.youtube.com/watch?v=PfFHfJ1WKTk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Corrs: „The Corrs: Live 38 Amsterdam 2001 [Full Concert]”",
+          "url": "https://www.youtube.com/watch?v=PwPEIeMXtRE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslofans: „Myslovitz: koncert w klubie Polsatu 1996r..avi”",
+          "url": "https://www.youtube.com/watch?v=QByajX6THpg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "pieprznick: „Myslovitz- Długość dźwięku samotności LIVE 04.05.2012 Wrocław”",
+          "url": "https://www.youtube.com/watch?v=RX5dK4NE0AU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Wirtualna Polska: „Myslovitz po odejściu Artura Rojka”",
+          "url": "https://www.youtube.com/watch?v=T8iuZSVgJOI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MyslovitzOfficial: „Myslovitz: Alexander  | live [official video]”",
+          "url": "https://www.youtube.com/watch?v=TSMPr9kJ4zY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "empik: „Myslovitz i Leszek Gnoiński w empiku Junior”",
+          "url": "https://www.youtube.com/watch?v=Ucud6lmPcOE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rudym Okiem: „Myslovitz: Chciałbym umrzeć z miłości (live @ 3-majówka Wrocław, 04.05.2012)”",
+          "url": "https://www.youtube.com/watch?v=UdF_58krIbg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Brasil: „Myslovitz | Mieć czy być”",
+          "url": "https://www.youtube.com/watch?v=VCnPe5bBnAU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Paulo Pedrosa: „Myslovitz: Ściąć wysokie drzewa (live @ onet.pl)”",
+          "url": "https://www.youtube.com/watch?v=VGhwzuK7kfI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Klub Stodoła: „Rozmowy w Stodole: Leszek Gnoiński: WYWIAD”",
+          "url": "https://www.youtube.com/watch?v=W6WQtmcHsLU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Brasil: „Myslovitz | Dzień Dobry TVN, 04.03.2022”",
+          "url": "https://www.youtube.com/watch?v=Zu-upSxdrBk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KayaxTV: „Artur Rojek: Beksa (Official Live Video)”",
+          "url": "https://www.youtube.com/watch?v=aSARxcHF4Ec",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KROPKA.STUDIO: „19wiosen: Mutant live @ off festival 2007 mysłowice”",
+          "url": "https://www.youtube.com/watch?v=agzhraCqy5s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Brasil: „Myslovitz | Miłość w czasach popkultury [Live concert]”",
+          "url": "https://www.youtube.com/watch?v=ay0aNuUWUgg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "INTERIA: „ARTUR ROJEK: NIE PO TO ODSZEDŁEM Z MYSLOVTIZ, ŻEBY ŻYĆ MYSLOVITZ”",
+          "url": "https://www.youtube.com/watch?v=cj7vCdJk-AE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Dziennikarz Dwa: „Pytanie na śniadanie: Artur Rojek o OFF Festiwalu”",
+          "url": "https://www.youtube.com/watch?v=fZla1cmfMSg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TAD678: „Myslovitz (live) 22.03.2007 (live) Warsaw, Poland”",
+          "url": "https://www.youtube.com/watch?v=gPDqb8s2Q_k",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jan Ziemba: „OFF Festival 2006 Film dokumentalny.wmv”",
+          "url": "https://www.youtube.com/watch?v=gWYmgZCATEw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "dot-seventy: „VIVAMAT: Wywiad z Myslovitz (2004?)”",
+          "url": "https://www.youtube.com/watch?v=gbc66kbzeXA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Pomaton: „Myslovitz: Ukryte (HD)”",
+          "url": "https://www.youtube.com/watch?v=hKnHQMPta1U",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Fryderyk Festiwal: „Fryderyk Festiwal 2024: 30. Jubileuszowa Gala Muzyki Rozrywkowej i Jazzu”",
+          "url": "https://www.youtube.com/watch?v=iEf3CwpAhFw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kulisy Kultury: „www.KulisyKultury.pl: Myslovitz: Wielki come back (wywiad)”",
+          "url": "https://www.youtube.com/watch?v=iGcrx7rhqec",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz: „Myslovitz: Acidland”",
+          "url": "https://www.youtube.com/watch?v=llM5cAMV-NA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Brasil: „Myslovitz | Margaret”",
+          "url": "https://www.youtube.com/watch?v=m8QWorF8mqE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "pieprznick: „Myslovitz- Chłopcy LIVE 04.05.12 Nowy wokalista”",
+          "url": "https://www.youtube.com/watch?v=oCQ4ihcKHb0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jerzy Poznański: „20240322_Fryderyk Festiwal 2024 Myslovitz Samotność”",
+          "url": "https://www.youtube.com/watch?v=oDxUJlbJ_KM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Media Archive: „Myslovitz: Micky: Guret festival: 17/07/2004”",
+          "url": "https://www.youtube.com/watch?v=ofBzGMKG0-s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Murdoc: „Myslovitz: Trzy Procent, Pocztówka z 11.05.2013r.: Przemek o brzmieniu 1.577 [Myśliwiecka 3/5/7]”",
+          "url": "https://www.youtube.com/watch?v=pKbZssm3o2s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz Brasil: „Myslovitz | Długość dźwięku samotności”",
+          "url": "https://www.youtube.com/watch?v=qCIyK3ec4kE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Uwolnij Muzykę!: „Artur Rojek: wideowywiad”",
+          "url": "https://www.youtube.com/watch?v=qU6xDEw1Gjg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Myslovitz2010: „myslovitz_sesja_01.mpg”",
+          "url": "https://www.youtube.com/watch?v=r6aT-1B2e5g",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rudym Okiem: „Myslovitz: Scenariusz dla moich sąsiadów (live @ 3-majówka Wrocław, 04.05.2012)”",
+          "url": "https://www.youtube.com/watch?v=twl1NHlzaEg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "myslovitznews: „Michał Kowalonek: Myslovitz”",
+          "url": "https://www.youtube.com/watch?v=u3Bz0pkMIu0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "lilusia12: „Myslovitz 'Kraków' @ Kino Pokój, Białystok 27.02.2012”",
+          "url": "https://www.youtube.com/watch?v=u88cmpnPAsI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "myslovitznews: „Przemek Myszor: Myslovitz”",
+          "url": "https://www.youtube.com/watch?v=vQJkEj4NAEM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "xmaniatv: „MYSLOVITZ: promocja płyty 1.577 (www.xmania.tv)”",
+          "url": "https://www.youtube.com/watch?v=voENmDFnq88",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KayaxTV: „Artur Rojek: Długość dźwięku samotności (Official Live Video)”",
+          "url": "https://www.youtube.com/watch?v=vvOGvk92-9s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KręciołaTV: „Myslovitz: Peggy Brown / Przystanek Woodstock 1995”",
+          "url": "https://www.youtube.com/watch?v=wQULTn59k1Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Whiiis: „Myslovitz: Długość dźwięku samotności (Toruń 26.02.2012)”",
+          "url": "https://www.youtube.com/watch?v=xzapl8INynU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MeskieGranie: „Męskie Granie 2011: wywiad z zespołem Myslovitz: część I.”",
+          "url": "https://www.youtube.com/watch?v=zn1g4UXQYBM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Podróże Muzyczne: „Myslovitz, 25 lat Miłości w czasach popkultury, Klub Studio, Kraków, 08.03.2024!”",
+          "url": "https://www.youtube.com/watch?v=zrJKV3KTiSY",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

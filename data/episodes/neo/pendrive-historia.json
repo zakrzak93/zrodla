@@ -1,0 +1,302 @@
+{
+  "channel": "neo",
+  "slug": "pendrive-historia",
+  "title": "Jak mały brelok za 450 zł zabił stacje dyskietek",
+  "publishedAt": "2026-11-30",
+  "youtubeId": "yWQa1ViIvMU",
+  "summary": [
+    "W maju 2003 roku pamięć USB SanDisk Cruzer o pojemności 128 MB kosztowała w Polsce 450 zł, choć mieściła tyle danych co około dziewięćdziesiąt dyskietek 3,5 cala. O miano wynalazcy kieszonkowej pamięci USB przez lata spierały się cztery ośrodki: izraelska firma M Systems, singapurski Trek Technology, chiński Netac z Shenzhen oraz tajwański Phison Electronics, a losy procesu w Singapurze przesądziło jedno słowo o kablu w pierwszym amerykańskim patencie.",
+    "Poniżej znajduje się zestawienie dokumentów patentowych, orzeczeń sądowych, komunikatów organów ścigania, publikacji prasowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Patenty, orzecznictwo i komunikaty urzędowe",
+      "items": [
+        {
+          "title": "Google Patents: Patent USA nr US6148354B1 firmy M Systems („Architecture for a universal serial bus based PC flash disk”)",
+          "url": "https://patents.google.com/patent/US6148354B1/en",
+          "note": "Pierwszy amerykański wniosek patentowy złożony 5 kwietnia 1999 roku przez Amira Bana, Dova Morana i Orona Ogdana oraz przyznany 14 listopada 2000 roku, w którym interfejs urządzenia opisano z udziałem przewodu."
+        },
+        {
+          "title": "Sąd Apelacyjny Singapuru: Wyrok z 30 grudnia 2005 r. w sprawie FE Global Electronics Pte Ltd przeciwko Trek Technology (Singapore) Pte Ltd ([2005] SGCA 55)",
+          "url": "https://www.elitigation.sg/gd/s/2005_SGCA_55",
+          "note": "Prawomocne podtrzymanie wyroku Wysokiego Sądu Singapuru z 12 maja 2005 roku (sędzia Lai Kew Chai) uznającego singapurski patent nr 87504 firmy Trek na bezkablową pamięć ThumbDrive oraz naruszenie go przez M Systems i Ritronics."
+        },
+        {
+          "title": "Urząd Własności Intelektualnej Wielkiej Brytanii (UKIPO): Decyzja nr O/015/07 w sprawie unieważnienia brytyjskiego patentu Trek Technology",
+          "url": "https://www.ipo.gov.uk/p-challenge-decision-results/o01507.pdf",
+          "note": "Postępowanie przed brytyjskim urzędem patentowym, w którym zakwestionowano ważność patentu Treka na pamięć USB na terenie Wielkiej Brytanii, co następnie podtrzymał Sąd Patentowy przy Wysokim Sądzie Anglii i Walii w styczniu 2008 roku."
+        },
+        {
+          "title": "Policja Singapuru (Singapore Police Force, 12 października 2022): Komunikat o skazaniu założyciela Trek 2000 International Limited",
+          "url": "https://www.police.gov.sg/media-hub/news/2022/10/20221012_founder_of_trek_2000_international_limited_convicted_of_falsification_of_accounts",
+          "note": "Oficjalny komunikat o wyroku Sądu Stanowego Singapuru z października 2022 roku skazującym Henna Tana na 16 miesięcy więzienia za fałszowanie ksiąg rachunkowych i fikcyjną sprzedaż wykrytą przez audytorów Ernst and Young."
+        },
+        {
+          "title": "Amerykański Urząd Patentów i Znaków Towarowych (USPTO / TTAB, 30 listopada 2010): Decyzja w sprawie znaku towarowego ThumbDrive",
+          "note": "Orzeczenie Komisji Odwoławczej ds. Znaków Towarowych uchylające wcześniejszą odmowę rejestracji marki ThumbDrive, dzięki czemu nazwa nie podzieliła losu określeń pospolitych w USA."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa historyczne, wywiady i publikacje branżowe",
+      "items": [
+        {
+          "title": "National Library Board Singapore (Infopedia): Historia wynalazku ThumbDrive i spółki Trek 2000",
+          "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6e32df59-972b-4ef0-8c5f-28ee2d1d24bf",
+          "note": "Szczegółowa biografia biznesowa Henna Tana (NEC, Sanyo, przejęcie firmy Trek w 1995 roku), zlecenie odtwarzacza MP3 dla Toshiby w 1998 roku, premiera na targach CeBIT 2000 oraz debiut na giełdzie Singapore Exchange."
+        },
+        {
+          "title": "Miranda Law / Mirandah Asia: Analiza prawna sporu patentowego Trek Technology w Singapurze",
+          "url": "https://www.mirandah.com/25-the-trek-case/",
+          "note": "Omówienie argumentacji technicznej biegłych sądowych: Shimona Shmueliego z IBM (autora wewnętrznego zgłoszenia z 13 września 1999 roku) oraz Johna Hyde’a, autora podręcznika „USB Design by Example”."
+        },
+        {
+          "title": "Globes (lipiec 2006): Przejęcie izraelskiej spółki M Systems przez SanDisk za 1,55 miliarda dolarów",
+          "url": "https://en.globes.co.il/en/article-1000117840",
+          "note": "Szczegóły transakcji ogłoszonej 30 lipca 2006 roku z premią 26% wobec kursu giełdowego, opis skoku przychodów M Systems z 45 mln USD w 2001 roku do 615 mln USD w 2005 roku oraz rola ponad 200 patentów firmy."
+        },
+        {
+          "title": "Forbes Israel: Wywiad z Dovem Moranem o rynku pamięci flash i kulisach powstania M Systems",
+          "url": "https://forbes.co.il/e/three-companies-on-earth-make-the-memory-ai-runs-on-dov-moran-on-the-shortage-nobody-is-counting/",
+          "note": "Wspomnienia założyciela M Systems dotyczące premiery DiskOnKey przed targami COMDEX w listopadzie 2000 roku, sceptycznej reakcji szefa SanDisku Eliego Harariego oraz rozmów z prezesem firmy TEAC w Tokio."
+        },
+        {
+          "title": "KrASIA: Wygaśnięcie kluczowego patentu Netac Technology i historia chińskiej batalii o pamięć USB",
+          "url": "https://kr-asia.com/usb-flash-drive-patent-expiration-brings-doubts-over-future-of-chinese-company-netac-technology",
+          "note": "Historia założenia Netaca w Shenzhen w maju 1999 roku przez Chenga Xiaohua i Denga Guoshuna, procesu przeciwko Aigo i Sony Wuxi, debiutu na ChiNext w 2010 roku oraz wpływów licencyjnych przed wygaśnięciem ochrony w 2019 roku."
+        },
+        {
+          "title": "The Business Times Singapore (październik 2022): „Trek 2000 founder sentenced to 16 months jail”",
+          "url": "https://www.businesstimes.com.sg/companies-markets/trek-2000-founder-sentenced-16-months-jail-offences-including-cooking-books",
+          "note": "Relacja z procesu karnego Henna Tana i dyrektora finansowego Gurcharana Singha w sprawie wieloletniego fałszowania sprawozdań finansowych spółki."
+        },
+        {
+          "title": "Polskie testy prasowe pamięci SanDisk Cruzer 128 MB (maj 2003) oraz Wielki Słownik Ortograficzny PWN (2010)",
+          "note": "Dokumentacja ceny 450 zł za pierwszy testowany w Polsce model z czytnikiem kart SD i złączem USB 1.1 oraz datowanie wejścia spolszczonej wymowy „pendrajw” do normatywnego słownika PWN."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Dokumenty patentowe, materiały prasowe i archiwa sprzętowe",
+      "items": [
+        {
+          "title": "Schematy z wniosku patentowego M Systems US6148354B1 oraz dokumentacji Trek Technology nr 87504",
+          "meta": "Dokumentacja patentowa"
+        },
+        {
+          "title": "Archiwalne fotografie pierwszych modeli DiskOnKey, ThumbDrive, Netac oraz SanDisk Cruzer 128 MB",
+          "meta": "Archiwum sprzętowe i prasowe"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "PaulPauljonhLogoEditor / PPLE: „Living the 90s 3.5 Floppy Disk Drive 1.44MB on a Old PC”",
+          "url": "https://www.youtube.com/watch?v=-rBdOO6Xgwk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ZOL中关村在线: „暴力測試從容應對 ！aigo C3 全能U盤 車載日常全場景拿捏！暴力测试从容应对 ！aigo C3 全能U盘 车载日常全场景拿捏！”",
+          "url": "https://www.youtube.com/watch?v=2elKHgr6uQo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Big 4 Accounting Firms: „Ernst and Young NYC”",
+          "url": "https://www.youtube.com/watch?v=3IsZX3Sa-wE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "kleryk2: „wyprzedaż 2003r w Media Markt w Lublinie”",
+          "url": "https://www.youtube.com/watch?v=3scpekmbA7Y",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "本田財団: „2018 年 本田賞 舛岡富士雄博士”",
+          "url": "https://www.youtube.com/watch?v=63j3HfQ-Mk4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CGTN: „China's national-level IP Court hears its first case”",
+          "url": "https://www.youtube.com/watch?v=6ASf5vuwhMA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "VWestlife: „Fake Sony 1000 GB USB flash drive BUSTED!”",
+          "url": "https://www.youtube.com/watch?v=6xJfC3jCPXM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Polski Kingston Technology: „Pamięć flash USB 3.1 o pojemności 2 terabajtów: Kingston DT Ultimate GT”",
+          "url": "https://www.youtube.com/watch?v=A2SdPBoAoms",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "3dGameMan: „#081: M-Systems DiscOnKey (16MB)”",
+          "url": "https://www.youtube.com/watch?v=CYsNh2hGNjs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jaime Mears: „How to insert and eject 3.5\" Floppy Disk”",
+          "url": "https://www.youtube.com/watch?v=DoGnRtOYemg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Media Chameleon: „EY: Cape Town: Building Opening”",
+          "url": "https://www.youtube.com/watch?v=F1WrSX5SyS4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kingston Technology: „Kingston® IronKey™ Locker+ 50 Encrypted USB Drive Features Walkthrough”",
+          "url": "https://www.youtube.com/watch?v=Fj4o9-f8n0s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Schneemann's Old-IT: „2000-03 3SAT NEUES SPEZIAL: CeBIT 2000 Hannover”",
+          "url": "https://www.youtube.com/watch?v=H7yfdA4rj14",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ISRAEL21c: „Israeli Inventor Dov Moran”",
+          "url": "https://www.youtube.com/watch?v=HRYMn3_D8j4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jojje: „Adventures in Counterfeit Flash Drives”",
+          "url": "https://www.youtube.com/watch?v=IaWuSeSSDPs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „China destroys 16 million counterfeit CDs and DVDs.”",
+          "url": "https://www.youtube.com/watch?v=KA3hX1xPbrE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "HitechAmbassadors: „Dov Moran, Israeli engineer, entrepreneur, inventor flash drive memory”",
+          "url": "https://www.youtube.com/watch?v=LuEeayAViNc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "3dGameMan: „#270: M-Systems DiskOnKey Flash Drives”",
+          "url": "https://www.youtube.com/watch?v=M95MQhycZzc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CNA: „MAS, SGX RegCo warn Singapore investors of risks in trading incited by online discussions”",
+          "url": "https://www.youtube.com/watch?v=N38cFEk_OGo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Analog Indulgence: „IBM  (1998) Television Commercial: ThinkPad: Whiners”",
+          "url": "https://www.youtube.com/watch?v=NU8ZnRAcohk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "子牙童趣商将锦囊: „\"中国u盘之父\"邓国顺，靠专利费年入上亿元，如今收租年入6000万”",
+          "url": "https://www.youtube.com/watch?v=Q14ONaI2rPI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Eugene Smirnov: „How's a USB Flash Drive Made: Trip to the Kingston Production Plant”",
+          "url": "https://www.youtube.com/watch?v=S3GhukWJN2I",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PleonImation: „Imation: Flashdrives”",
+          "url": "https://www.youtube.com/watch?v=TxfFRHtvtqk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TaiwanPlus Docs: „Inside Micron Taiwan’s Semiconductor Factory | Taiwan’s Mega Factories EP1”",
+          "url": "https://www.youtube.com/watch?v=WKHKy89QaV0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Intel: „Working In The Clean Room Inside The Fab | Intel”",
+          "url": "https://www.youtube.com/watch?v=WVLGKq9An28",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Alliance for American Manufacturing: „ITC Paper Hearing: Washington, DC”",
+          "url": "https://www.youtube.com/watch?v=WkYvx7EDE8s",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Bloomberg Originals: „What the USB Stick Inventor Did Next”",
+          "url": "https://www.youtube.com/watch?v=XB6P78-N87Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "copiousken: „Memorex U3 Commercial”",
+          "url": "https://www.youtube.com/watch?v=XOjuW-f4axg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Eduspec Holdings Berhad: „2015 : ‘Father of pen drive’: Datuk Pua Khein Seng (a sharing)”",
+          "url": "https://www.youtube.com/watch?v=ZCQSpzG-cHs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Schneemann's Old-IT: „2000 3SAT NEUES SPEZIAL: Comdex 2000 Las Vegas”",
+          "url": "https://www.youtube.com/watch?v=ZEoTJPqzjn4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Visual3D: „Disc On Chip Product Movie”",
+          "url": "https://www.youtube.com/watch?v=ZTHdZPyZW00",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KTBS 3 News: „Celebrating the ArkLaTex: Marshall, Texas historic courthouse”",
+          "url": "https://www.youtube.com/watch?v=oQZLh5uZSSE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "phobia305: „Lexar USB Commercial [HD]”",
+          "url": "https://www.youtube.com/watch?v=p9Q-CpaBKVc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Chimpso: „3.5\" 1.44mb Floppy Diskette”",
+          "url": "https://www.youtube.com/watch?v=pjGVgPiD2ME",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "squareinch: „Kingston Data Traveler Commercial”",
+          "url": "https://www.youtube.com/watch?v=rX8eEMiWKMw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "kepuexe_old: „M-Systems DiskOnKey: der erste USB-Stick von 2000”",
+          "url": "https://www.youtube.com/watch?v=rXkwCcJLvyM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „UNUSED 5 7 80 F-16 PLANES DELIVERED TO ISRAEL”",
+          "url": "https://www.youtube.com/watch?v=rvTEj1j_7N0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Филипп Воронков: „Aladdin USB Key Драйвер”",
+          "url": "https://www.youtube.com/watch?v=uQBVoKEUIF4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Google: „Go Google: Google Drive”",
+          "url": "https://www.youtube.com/watch?v=wKJ9KzGQq0w",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Silicon Valley Historical Association: „SanDisk Founder Eli Harari 2006 Interview”",
+          "url": "https://www.youtube.com/watch?v=xeIvNZtaft8",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

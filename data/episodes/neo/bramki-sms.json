@@ -1,0 +1,83 @@
+{
+  "channel": "neo",
+  "slug": "bramki-sms",
+  "title": "Darmowe SMS-y z internetu. Kto naprawdę za nie płacił?",
+  "publishedAt": "2026-10-16",
+  "youtubeId": "-JiuMHFp4oc",
+  "summary": [
+    "W pierwszej dekadzie po 2000 roku darmowe bramki SMS pozwalały wysyłać wiadomości z komputera na telefony w sieciach Era, Idea i Plus bez ponoszenia opłat przez nadawcę. Operatorzy oraz portale pokrywali koszty poprzez doklejanie reklam do treści wiadomości, płatne odpowiedzi odbiorców, dzienne limity oraz kody z obrazka, a z projektu internetowej bramki SMS Express autorstwa Łukasza Foltyna wyrosło kultowe Gadu Gadu. Bramki przetrwały aż do przełomu lat 2019 i 2020, kiedy zostały wyłączone po upowszechnieniu się taryf bez limitu oraz komunikatorów mobilnych.",
+    "Poniżej znajduje się zestawienie opracowań branżowych, artykułów technologicznych oraz danych statystycznych dotyczących historii internetowych bramek SMS w Polsce."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Historia polskiego internetu i powstanie SMS Express",
+      "items": [
+        {
+          "title": "Wikipedia: „Łukasz Foltyn”",
+          "url": "https://pl.wikipedia.org/wiki/%C5%81ukasz_Foltyn",
+          "note": "Biografia twórcy projektu SMS Express działającego od 1999 roku do obsługi bramek sieci Era, Idea oraz Plus, na bazie którego w sierpniu 2000 roku powstał komunikator Gadu Gadu."
+        },
+        {
+          "title": "Onet / Wydawnictwo SQN: „Zanim zawładnęły nami social media. Historia Gadu Gadu”",
+          "url": "https://www.onet.pl/styl-zycia/wydawnictwo-sqn/zanim-zawladnely-nami-social-media-historia-gadu-gadu/xb6lgv3,0666d3f1",
+          "note": "Opis początków internetowej bramki SMS Express, gromadzenia bazy numerów telefonów i użytkowników oraz przekształcenia projektu w spółkę Gadu Gadu S.A."
+        },
+        {
+          "title": "SMSAPI (2023): „Historia SMS ma już 31 lat”",
+          "url": "https://www.smsapi.pl/blog/press-release/historia-sms-ma-juz-31-lat/",
+          "note": "Przegląd rozwoju rynku wiadomości tekstowych w Polsce, kosztów SMS w ofertach z przełomu wieków oraz roli internetowych bramek i komunikatora GG."
+        },
+        {
+          "title": "SMSPlanet: „Historia SMS”",
+          "url": "https://smsplanet.pl/blog/historia-sms-a/",
+          "note": "Zestawienie cenników wiadomości SMS w dawnych taryfach na kartę i abonamentach oraz przyczyn popularności darmowych bramek webowych."
+        }
+      ]
+    },
+    {
+      "category": "Model biznesowy operatorów i wygaszenie bramek",
+      "items": [
+        {
+          "title": "Wirtualnemedia.pl (2020): „Orange Polska i Plus: koniec internetowych bramek SMS to decyzja biznesowa”",
+          "url": "https://www.wirtualnemedia.pl/orange-polska-i-plus-koniec-internetowe-bramki-sms-to-decyzja-biznesowa,7170764450449537a",
+          "note": "Oficjalne stanowiska operatorów z przełomu stycznia i lutego 2020 roku tłumaczące zamknięcie wieloletnich bramek SMS po wyłączeniu podobnej usługi przez Play w 2019 roku."
+        },
+        {
+          "title": "WhatNext.pl (2020): „Orange zamyka bramkę SMS. Zobacz imponujące statystyki sprzed lat”",
+          "url": "https://whatnext.pl/orange-zamyka-bramke-sms-statystyki/",
+          "note": "Dane liczbowe z bramki Idei i Orange: blisko 2,5 miliona wysłanych wiadomości w rekordową Wigilię oraz dziesiątki milionów SMS miesięcznie w latach świetności wobec spadku do kilkuset tysięcy w 2019 roku."
+        },
+        {
+          "title": "Komputer Świat (2020): „Orange i Plus likwidują internetowe bramki SMS”",
+          "url": "https://www.komputerswiat.pl/nauka-i-technika/siec-i-internet/orange-i-plus-likwiduja-internetowe-bramki-sms/smrevnv",
+          "note": "Podsumowanie zasad działania bramek operatorów (w tym płatnych pakietów SMS Premium w sieci Plus, limitów dziennych i zabezpieczeń obrazkowych) oraz przyczyn ich wygaszenia w erze ofert bez limitu."
+        },
+        {
+          "title": "Niebezpiecznik.pl: „Błędy w naliczaniu opłat za usługi pre paid. Od kiedy istniały i skąd się brały?”",
+          "url": "https://niebezpiecznik.pl/post/bledy-w-naliczaniu-oplat-za-uslugi-pre-paid-od-kiedy-istnialy-skad-sie-braly/",
+          "note": "Techniczne tło funkcjonowania usług przedpłaconych, rozliczeń międzyoperatorskich oraz systemów naliczania opłat w sieciach Era, Idea i Plus."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Zrzuty archiwalnych stron, komunikatorów i reklam operatorów",
+      "items": [
+        {
+          "title": "Archiwalne interfejsy bramek WWW operatorów Era (Era Omnix), Idea / Orange oraz Miasto Plusa (2000 do 2015)",
+          "meta": "Zrzuty ekranu · Wayback Machine"
+        },
+        {
+          "title": "Archiwalne wersje komunikatora Gadu Gadu oraz serwisu SMS Express",
+          "meta": "Zrzuty interfejsu · oprogramowanie z epoki"
+        },
+        {
+          "title": "Archiwalne reklamy telewizyjne i prasowe sieci Era, Idea i Plus",
+          "meta": "Archiwum TV · reklamy z lat 2000"
+        }
+      ]
+    }
+  ]
+}

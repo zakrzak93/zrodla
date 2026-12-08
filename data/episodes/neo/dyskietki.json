@@ -1,0 +1,108 @@
+{
+  "channel": "neo",
+  "slug": "dyskietki",
+  "title": "Nikt już nie produkuje dyskietek. Kto je jeszcze kupuje?",
+  "publishedAt": "2026-09-23",
+  "youtubeId": "Al5S3uBzW8U",
+  "summary": [
+    "Choć ostatni wielki producent zakończył produkcję dyskietek w 2011 roku, amerykańskie wojsko korzystało z 8 calowych nośników w systemie dowodzenia siłami jądrowymi SACCS aż do czerwca 2019 roku. Metro w San Francisco wciąż ładuje z 5,25 calowych dyskietek oprogramowanie sterujące ruchem pociągów, Boeingi 747 wersji 400 wymagały aktualizacji baz nawigacyjnych co 28 dni, a Japonia dopiero w 2024 roku wykreśliła z prawa 1034 przepisy wymagające dyskietek w kontaktach z urzędami.",
+    "Poniżej znajduje się zestawienie raportów urzędowych, dokumentacji technicznej, artykułów prasowych oraz materiałów reporterskich wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty urzędowe, raporty i dokumentacja techniczna",
+      "items": [
+        {
+          "title": "U.S. Government Accountability Office (GAO, maj 2016): Raport o starzejących się systemach IT administracji federalnej (sygn. 16 468)",
+          "note": "Dokument opisujący koszty utrzymania przestarzałej infrastruktury rządowej USA oraz wykorzystanie komputerów IBM Series/1 i 8 calowych dyskietek w systemie dowodzenia strategicznego SACCS."
+        },
+        {
+          "title": "Digital Agency Japan (28 czerwca 2024): Komunikat o zakończeniu przeglądu przepisów wymagających fizycznych nośników danych",
+          "url": "https://www.digital.go.jp/en/news/d0d894b1-9d2e-4e0a-a538-dab1acee296d",
+          "note": "Oficjalne ogłoszenie japońskiej Agencji Cyfrowej potwierdzające usunięcie 1034 regulacji nakazujących składanie danych do urzędów na dyskietkach i płytach."
+        },
+        {
+          "title": "San Francisco Municipal Transportation Agency (SFMTA): Dokumentacja systemu sterowania ruchem kolejki Muni Metro",
+          "url": "https://www.sfmta.com/project-updates/how-automatic-train-control-keeps-muni-metro-running",
+          "note": "Opis działania wdrożonego w 1998 roku systemu Automatic Train Control System (ATCS), codziennej procedury rozruchu z 5,25 calowych dyskietek oraz programu modernizacji."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalna prasa technologiczna i opracowania",
+      "items": [
+        {
+          "title": "The Guardian (26 maja 2016): Materiał o amerykańskim arsenale jądrowym i 8 calowych dyskietkach",
+          "url": "https://www.theguardian.com/technology/2016/may/26/us-nuclear-arsenal-controlled-by-1970s-computers-8in-floppy-disks",
+          "note": "Omówienie ustaleń raportu GAO dotyczących braku połączenia z siecią oraz logiki bezpieczeństwa systemów pracujących na sprzęcie z lat 70."
+        },
+        {
+          "title": "Task & Purpose (październik 2019): Relacja o wycofaniu 8 calowych dyskietek przez Siły Powietrzne USA",
+          "url": "https://taskandpurpose.com/tech-tactics/floppy-disks-nuclear-forces-upgrade/",
+          "note": "Szczegóły operacji w bazie Offutt i przejścia systemu SACCS z napędów dyskietek na zabezpieczone nośniki półprzewodnikowe w czerwcu 2019 roku."
+        },
+        {
+          "title": "Tom's Hardware (2024): Analiza wartego 212 mln dolarów kontraktu z Hitachi Rail na wymianę systemu Muni Metro",
+          "url": "https://www.tomshardware.com/pc-components/storage/san-francisco-will-spend-usd212-million-to-bid-5-25-inch-floppy-disks-goodbye-muni-metro-light-rail-upgrade-represents-a-usd700-million-investment",
+          "note": "Opis wieloletniego planu odejścia od trzech codziennych 5,25 calowych dyskietek ładujących oprogramowanie DOS dla tunelu pod Market Street."
+        },
+        {
+          "title": "Make Tech Easier: Artykuł o aktualizacjach baz nawigacyjnych w samolotach Boeing 747 wersji 400",
+          "url": "https://maketecheasier.com/boeing-747-navigation-floppy-disks/",
+          "note": "Wyjaśnienie 28 dniowego cyklu aktualizacji AIRAC oraz przyczyn, dla których koszt recertyfikacji awioniki powstrzymywał linie lotnicze przed wymianą napędów."
+        },
+        {
+          "title": "AIGA Eye on Design: Wywiad z Tomem Perskym, właścicielem firmy floppydisk.com",
+          "url": "https://eyeondesign.aiga.org/we-spoke-with-the-last-person-standing-in-the-floppy-disk-business/",
+          "note": "Historia rynku wtórnego dyskietek po wygaszeniu produkcji przez firmę Sony w marcu 2011 roku, w tym skupu, czyszczenia, testowania i sprzedaży nośników dla przemysłu."
+        },
+        {
+          "title": "Dobreprogramy.pl: „Dyskietki odeszły do lamusa. Ten człowiek wciąż robi na nich biznes”",
+          "url": "https://www.dobreprogramy.pl/dyskietki-odeszly-do-lamusa-ten-czlowiek-wciaz-robi-na-nich-biznes,6814419742165824a",
+          "note": "Polskie omówienie działalności Toma Persky'ego oraz zapotrzebowania ze strony branży medycznej, hafciarskiej, lotniczej i przemysłowej."
+        }
+      ]
+    },
+    {
+      "category": "Reportaże telewizyjne",
+      "items": [
+        {
+          "title": "CBS News / 60 Minutes (kwiecień 2014): Reportaż z podziemnych centrów dowodzenia amerykańskich sił rakietowych",
+          "url": "https://www.cbsnews.com/news/nuclear-missile-crews-burdened-by-old-phone-system/",
+          "note": "Materiał Lesley Stahl prezentujący przestarzałe stanowiska łączności oraz obsługę 8 calowych dyskietek w infrastrukturze sił strategicznych."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Reportaże telewizyjne i komunikaty instytucjonalne",
+      "items": [
+        {
+          "title": "CBS News 60 Minutes: reportaż z podziemnych centrów dowodzenia siłami jądrowymi USA (2014)",
+          "url": "https://www.cbsnews.com/news/nuclear-missile-crews-burdened-by-old-phone-system/",
+          "meta": "Reportaż TV · CBS News"
+        },
+        {
+          "title": "Digital Agency Japan: dokumentacja zakończenia przeglądu przepisów wymagających dyskietek (2024)",
+          "url": "https://www.digital.go.jp/en/news/d0d894b1-9d2e-4e0a-a538-dab1acee296d",
+          "meta": "Komunikat rządowy · Digital Agency"
+        }
+      ]
+    },
+    {
+      "category": "Archiwa sprzętowe, lotnicze i transportowe",
+      "items": [
+        {
+          "title": "Ujęcia archiwalne i specyfikacje dyskietek 8 calowych, 5,25 calowych oraz 3,5 calowych",
+          "meta": "Archiwum sprzętowe"
+        },
+        {
+          "title": "Dokumentacja kokpitu Boeinga 747 wersji 400 oraz systemu sterowania kolejki Muni Metro w San Francisco",
+          "meta": "Archiwum techniczne"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "channel": "neo",
+  "slug": "sony-trinitron",
+  "title": "Jak najlepszy kineskop stał się problemem Sony",
+  "publishedAt": "2026-11-10",
+  "youtubeId": "C5k28DLOPI8",
+  "summary": [
+    "W kwietniu 1968 roku prezes Sony Masaru Ibuka obiecał dziennikarzom dziesięć tysięcy nowych telewizorów Trinitron do końca roku, choć inżynierowie mieli zaledwie dziesięć próbnych kineskopów. Technologia z jednym działem elektronowym i pionową kratą zamiast maski z otworami uratowała firmę po klapie Chromatronu, ale dekady wielkich zysków i prawie 280 milionów wyprodukowanych sztuk sprawiły, że Sony zbyt późno przestawiło się na płaskie panele LCD.",
+    "Poniżej znajduje się zestawienie dokumentacji patentowej, publikacji inżynieryjnych, komunikatów korporacyjnych oraz archiwalnych artykułów prasowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumentacja patentowa i publikacje inżynieryjne",
+      "items": [
+        {
+          "title": "Patent USA nr US3448316A: „Cathode ray tube” (Sony Corp., pierwszeństwo w Japonii: 14 stycznia 1967)",
+          "url": "https://patents.google.com/patent/US3448316A/en",
+          "note": "Podstawowy amerykański patent Sony dotyczący konstrukcji kineskopu Trinitron z jednym działem elektronowym oraz trzema katodami w jednej linii, zgłoszony przez zespół Susumu Yoshidy, Senriego Miyaoki, Akio Ohgoshiego i Yoshiharu Katagiriego."
+        },
+        {
+          "title": "Patent USA nr US3638063A: „Grid structure for color picture tubes” (Sony Corp., pierwszeństwo: 11 stycznia 1968)",
+          "url": "https://patents.google.com/patent/US3638063A/en",
+          "note": "Patent na konstrukcję pionowej kraty aperturowej z poprzecznym drutem wolframowym tłumiącym drgania, który był widoczny na ekranach monitorów i telewizorów Trinitron jako cienka pozioma linia."
+        },
+        {
+          "title": "S. Yoshida, A. Ohkoshi, S. Miyaoka: „The 'Trinitron': A New Color Tube” (IEEE Transactions on Broadcast and Television Receivers)",
+          "url": "https://www.semanticscholar.org/paper/The-%22Trinitron%22--A-New-Color-Tube-Yoshida-Ohkoshi/121d5bf1d3e9a49089caf2524ee71c653e581df3",
+          "note": "Techniczny opis działania układu jednego działa z trzema wiązkami w jednej linii, płytkami skupiającymi oraz pionowej kraty przepuszczającej więcej elektronów niż klasyczna maska perforowana."
+        },
+        {
+          "title": "IEEE History Center: Wywiad historii mówionej z Susumu Yoshidą (1994)",
+          "note": "Wspomnienia głównego konstruktora kineskopu Trinitron na temat kryzysu wokół telewizora Chromatron, wizyty w General Electric (Porta Color), sprzeciwu wobec zakupu licencji oraz prac zespołu nad pierwszym prototypem z października 1967 roku."
+        }
+      ]
+    },
+    {
+      "category": "Materiały korporacyjne Sony i komunikaty prasowe",
+      "items": [
+        {
+          "title": "Sony Corporate History: Rozdział poświęcony narodzinom Trinitrona i telewizorom kolorowym",
+          "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-02.html",
+          "note": "Oficjalna historia firmy Sony: przejście od nieudanego Chromatronu do premiery modelu KV 1310 w październiku 1968 roku, rola Masaru Ibuki oraz wejście na rynek amerykański z modelem KV 1210U w 1969 roku."
+        },
+        {
+          "title": "Sony Press Release (17 października 2001): Nagroda Technical Emmy dla technologii FD Trinitron WEGA",
+          "url": "https://www.sony.com/en/SonyInfo/News/Press/200110/01-1017E/",
+          "note": "Informacja o wyróżnieniu płaskiego kineskopu FD Trinitron WEGA przez Narodową Akademię Sztuk i Nauk Telewizyjnych oraz nawiązanie do pierwszej nagrody Emmy przyznanej Sony za Trinitron w 1973 roku."
+        },
+        {
+          "title": "Sony i Samsung (28 października 2003): Komunikat o utworzeniu spółki S LCD",
+          "url": "https://www.sony.com/en/SonyInfo/News/Press/200310/03-1028E/",
+          "note": "Porozumienie z Samsung Electronics z października 2003 roku dotyczące wspólnej produkcji paneli ciekłokrystalicznych TFT LCD do dużych telewizorów w Korei Południowej."
+        }
+      ]
+    },
+    {
+      "category": "Prasa branżowa i opracowania historyczne",
+      "items": [
+        {
+          "title": "Forest H. Belt (Popular Electronics, luty 1972): „The Trinitron: Still a Mystery?”",
+          "url": "https://www.rfcafe.com/references/popular-electronics/trinitron-mystery-february-1972.htm",
+          "note": "Archiwalny artykuł porównujący regulację zbieżności w tradycyjnych telewizorach (17 pokręteł) i Trinitronie (6 regulacji) oraz wskazujący płaski ekran wiszący na ścianie jako najbardziej poszukiwany wynalazek przyszłości."
+        },
+        {
+          "title": "WalesOnline (czerwiec 2005): Zamknięcie fabryki telewizorów Sony w Bridgend w Walii",
+          "url": "https://www.walesonline.co.uk/news/wales-news/massive-job-losses-end-30-2394661",
+          "note": "Relacja z ogłoszenia likwidacji zakładu działającego ponad 30 lat i zwolnienia kilkuset pracowników w obliczu gwałtownego spadku popytu na telewizory kineskopowe."
+        },
+        {
+          "title": "Engadget (3 marca 2008): „Sony bids adieu to Trinitron CRT sets”",
+          "url": "https://www.engadget.com/2008-03-03-sony-bids-adieu-to-trinitron-crt-sets.html",
+          "note": "Informacja o zakończeniu produkcji ostatnich telewizorów Trinitron w Singapurze z końcem marca 2008 roku po wyprodukowaniu łącznie około 280 milionów sztuk na świecie."
+        },
+        {
+          "title": "Obsolete Sony (Substack): „How Trinitron Nearly Broke Sony”",
+          "url": "https://obsoletesony.substack.com/p/how-trinitron-nearly-broke-sony",
+          "note": "Opracowanie historyczne opisujące porażkę Chromatronu na licencji Chromatic Television Laboratories, prace inżynierów Sony oraz przejście do linii Trinitron."
+        },
+        {
+          "title": "Polski magazyn CHIP (styczeń 1999 i przełom 2000 oraz 2001): Testy monitorów Sony GDM F500 i GDM FW900",
+          "note": "Drukowane testy profesjonalnych monitorów komputerowych z płaskim kineskopem FD Trinitron, wycenianych w Polsce na 8810 zł (21 cali) oraz 10 500 zł za panoramiczny model 24 calowy."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Dokumentacja patentowa, schematy i prasa archiwalna",
+      "items": [
+        {
+          "title": "Patenty USA US3448316A i US3638063A (schematy działa elektronowego i kraty aperturowej)",
+          "url": "https://patents.google.com/patent/US3448316A/en",
+          "meta": "Dokumentacja patentowa"
+        },
+        {
+          "title": "Archiwalne numery magazynów Popular Electronics (1972), RCA Engineer (1979) oraz CHIP (1999 do 2001)",
+          "meta": "Skany prasowe i archiwa"
+        }
+      ]
+    },
+    {
+      "category": "Katalogi sprzętowe i materiały archiwalne Sony",
+      "items": [
+        {
+          "title": "Materiały historyczne Sony Corporation (modele Chromatron 19C 70, KV 1310, FD Trinitron WEGA i FDL 1500MX1)",
+          "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-02.html",
+          "meta": "Archiwum firmowe i katalogi"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "kodama500: „シャープ　さあ、液晶世紀へ。　CM　吉永小百合　2000年”",
+          "url": "https://www.youtube.com/watch?v=-lpheAs9Y4A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "British Pathé: „New York: QE2 Arrival (1969)”",
+          "url": "https://www.youtube.com/watch?v=0Z_TOew7sbs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Vision4 Magazine: „Sony Chromatron KV 7010U Color Television”",
+          "url": "https://www.youtube.com/watch?v=1ekw5haZScA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ClarityRayTube: „Blur on  on Mitsubishi Diamond Pro 2040U CRT Monitor Diamondtron”",
+          "url": "https://www.youtube.com/watch?v=1qE5qJtIaA8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "SpaceFanatic64: „Sony Trinitron XBR (1985)”",
+          "url": "https://www.youtube.com/watch?v=2bAjym35W8Y",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcel van Grinsven: Marcels TV museum: „Naturally... in colour, a look inside a color picture tube factory.”",
+          "url": "https://www.youtube.com/watch?v=2jJm65mQWR0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Lello Salvatore: „Sony ICR-100_Video An”",
+          "url": "https://www.youtube.com/watch?v=3KJ1rweGcjo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Bionic Disco: „RCA TV XL-100 Commercial (1972)”",
+          "url": "https://www.youtube.com/watch?v=3Syp9tBwKnI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ビバ世相 昨日今日明日: „【懐かしいCM】WEGA（ベガ） ソニー　SONY　テレビ　2000年　Retro Japanese Commercials”",
+          "url": "https://www.youtube.com/watch?v=3uBI1qA1sb8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "BBC Archive: „1983: A TV With a Flat Screen? | Tomorrow's World | BBC Archive”",
+          "url": "https://www.youtube.com/watch?v=4u5rKr6GUaw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "RetroTy: The Pulse of Nostalgia: „1986: Sony Trinitron: Lasts Longer Than You Do”",
+          "url": "https://www.youtube.com/watch?v=5vamtG3eqpI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "山根一眞 YAMANE'S NEWS ROOM: „20220316 SONY トリニトロン開発者の証言 SONY Trinitron TV testimony of development engineer”",
+          "url": "https://www.youtube.com/watch?v=860giROln2Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ビバ世相 昨日今日明日: „【懐かしいCM】パナソニック「タウ」 テレビ　Panasonic　1999年　Retro Japanese Commercials”",
+          "url": "https://www.youtube.com/watch?v=9Q7AlYORElc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Dirtyzss: „first Sony commercial (1959)”",
+          "url": "https://www.youtube.com/watch?v=9c-WeUdLOgU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TBSスパークル映像ライブラリー: „【TBSスパークル】1968年 東京 銀座4丁目 銀座四丁目 晴海通り 三愛ビルガラス 交差点”",
+          "url": "https://www.youtube.com/watch?v=A19e4iLwp_I",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "All Star Archive Videos: „Sony Wega UK TV Advert: 1999”",
+          "url": "https://www.youtube.com/watch?v=A1IZyF1R1oo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "by niizan. レトロ家電バイク車ch: „画質 CRT 三菱 RDF225WG MITSUBISHI ブラウン管モニター CRT Adobe RGB 三菱  Diamondtron UWG diamond pro ?  air op 鳥の詩”",
+          "url": "https://www.youtube.com/watch?v=BUSvFsXYQoI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Peter Saulnier: „Sony Grand Wega Japanese Commercial”",
+          "url": "https://www.youtube.com/watch?v=CQQjaVUIQe4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Raptor's Videos: „Sony Wega Commercial (1998)”",
+          "url": "https://www.youtube.com/watch?v=CUntc2cQXOc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kinolibrary: „1960s Japan, Inside Electronics Factory”",
+          "url": "https://www.youtube.com/watch?v=Dw_fyM4KL1M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Analog Archeologist: „Sony Wega TV Commercial 2004”",
+          "url": "https://www.youtube.com/watch?v=EvgsmigbHWw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "qwer6124: „ソニー_液晶ベガ_毛のつや篇”",
+          "url": "https://www.youtube.com/watch?v=EyjE-vqW-MY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Green X_: „Sony FD Trinitron WEGA redefining image quality 15-second commercial (Japan, 1998)”",
+          "url": "https://www.youtube.com/watch?v=F1FQaQXJBMM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Dave WM: „vintage GE porta color on with some 70's movies and several portacolors on at once.”",
+          "url": "https://www.youtube.com/watch?v=FmrStJq2pnA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Media Hoarder: „RCA ColorTrak TV Commercial 1979”",
+          "url": "https://www.youtube.com/watch?v=FqwG6AyXyY0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Hall of Advertising: „Sony Bravia: Paint (2006, UK)”",
+          "url": "https://www.youtube.com/watch?v=G5tLqb8T5xU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "しん・かセ: „【昭和CM・1973～74年】トリニトロンカラーテレビ「自然シリーズ」（6種・修正版）”",
+          "url": "https://www.youtube.com/watch?v=GOXLma9stpM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "British Pathé: „London  (1967)”",
+          "url": "https://www.youtube.com/watch?v=HmWw8FWWMXg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Olympic Games: „Tokyo 1964 Olympic Games: Olympic Flame & Opening Ceremony”",
+          "url": "https://www.youtube.com/watch?v=JOIYgXzMSC4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Computer Chronicles: „The Computer Chronicles: The New Macs (1987)”",
+          "url": "https://www.youtube.com/watch?v=JjHzPuGi5Js",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Green X_: „Toshiba FACE easy on the eyes not just flat 15-second commercial (Japan, 1998)”",
+          "url": "https://www.youtube.com/watch?v=KOe1Esr868o",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "greatestads: „Sony BRAVIA Bouncy Balls Advert HD”",
+          "url": "https://www.youtube.com/watch?v=L41J4kKeCWo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „First foreign-born Chief Executive takes over”",
+          "url": "https://www.youtube.com/watch?v=L490WAm08vo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "田部勇気: „SONY WEGA 2002 CM”",
+          "url": "https://www.youtube.com/watch?v=Lba4G_KfL7Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "たこいか: „【懐かしCM】見えました　中村勘九郎　大竹しのぶ　ベガ　液晶テレビ　ソニー”",
+          "url": "https://www.youtube.com/watch?v=Mfcj29K3-0I",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "minimaxxl8: „A mint first generation Sony Trinitron color television KV-1310”",
+          "url": "https://www.youtube.com/watch?v=MuDiUCtr4jc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "andrew342003: „Sony Trinitron Monitor Advert”",
+          "url": "https://www.youtube.com/watch?v=NT-pMR-KnEM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "owl red: „1996  CM  ハイビジョンこそ「トリニトロン」で。　【SONY】　テレビ”",
+          "url": "https://www.youtube.com/watch?v=OXx8GwsX8EY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Nakedaza: „RCA Color Television Commercial (1961)”",
+          "url": "https://www.youtube.com/watch?v=PKqntuJvWEE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Computer History Archives Project  (\"CHAP\"): „1997 SONY TRINITRON, Videoscope TV, DSS, Web TV Maximum Television commercial, Vintage SONY”",
+          "url": "https://www.youtube.com/watch?v=PYpTd10U2Mg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Rewind Me: „Mitsubishi 40 inch Big Tube TV 90s Commercial (1994)”",
+          "url": "https://www.youtube.com/watch?v=R82uXC218eQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Mr^Burns: Obscure Games & Software Tester: „Sony CRT Monitor Japanese Factory 1996”",
+          "url": "https://www.youtube.com/watch?v=RLsktmKfBt4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TBSスパークル映像ライブラリー: „【TBSスパークル】1968年 東京 銀座 中央通り 日本堂 人々 雑観”",
+          "url": "https://www.youtube.com/watch?v=S_r3NKGZeMk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „Stocks plunge on reports of Sony operating loss”",
+          "url": "https://www.youtube.com/watch?v=UH5ZlCthiQY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TBSスパークル映像ライブラリー: „【TBSスパークル】エレクトロニクス時代 ー電機産業の未来ー（その２）The Electronics Age: The Future of the Electrical Industry -”",
+          "url": "https://www.youtube.com/watch?v=ULj4KXijyYk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Arcade-One: „Mitsubishi Diamond Pro 2070SB: Doom (2016) at 1440x1080 120hz”",
+          "url": "https://www.youtube.com/watch?v=VIZ6yjZrG5g",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "British Pathé: „Tokyo (1969)”",
+          "url": "https://www.youtube.com/watch?v=W8WPj-kBiy0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Computer History Archives Project  (\"CHAP\"): „For review and discussion, SONY Factory Tour: Television Radio Electronics 1960's Trinitron TV Japan”",
+          "url": "https://www.youtube.com/watch?v=XgfvagX5Fwc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Computer History Archives Project  (\"CHAP\"): „SONY TRINITRON TV How was it Made ?: Japan VIDEO Electronics Television CRT Factory 1998”",
+          "url": "https://www.youtube.com/watch?v=XmAPdJDjfOA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "SuperMarioBros3NES: „Sony FD Trinitron/WEGA TV Commercial 2001”",
+          "url": "https://www.youtube.com/watch?v=ZKW2NJjXrSo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kinolibrary: „1960s Japan, Tokyo Industry, Electronics”",
+          "url": "https://www.youtube.com/watch?v=ZqFXhSCrrBw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TBSスパークル映像ライブラリー: „【TBSスパークル】1968年 東京 銀座 数寄屋橋 交差点 夜景”",
+          "url": "https://www.youtube.com/watch?v=_mqYSRVaEGk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Vintage AD HQ: „Groucho Marx Sony Trinitron commercial 1970”",
+          "url": "https://www.youtube.com/watch?v=_r_xO3S0xGU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Archif Ddarlledu Cymru | Wales Broadcast Archive: „Elfyn Thomas reports from the Sony factory, Bridgend”",
+          "url": "https://www.youtube.com/watch?v=aefdqkQvvWA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "owl red: „1999 CM VEGA 【SONY】”",
+          "url": "https://www.youtube.com/watch?v=b6wrxU_iElk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "British Pathé: „Hollywood (1960-1969)”",
+          "url": "https://www.youtube.com/watch?v=cORHK9P2BkU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Bionic Disco: „Sony TV 'Emmy Award' Commercial (1973)”",
+          "url": "https://www.youtube.com/watch?v=caDvLJXMIXo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Berkeley Lab: „Berkeley Lab Founder Ernest O. Lawrence Demonstrates the Cyclotron Concept”",
+          "url": "https://www.youtube.com/watch?v=cutKuFxeXmQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kinolibrary: „1960s Japan, Electronics, Tech Production”",
+          "url": "https://www.youtube.com/watch?v=dkyHnUK9PLU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CM and EP LP: „1997 三菱電機 ダイヤモンドトロン”",
+          "url": "https://www.youtube.com/watch?v=dtJz-w7vxvs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ビバ世相 昨日今日明日: „【懐かしいCM】ソニー「WEGA（ベガ）」テレビ　1999年　Retro Japanese Commercials”",
+          "url": "https://www.youtube.com/watch?v=fR25Ao-q7AU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "昭和20年代30年代40年代生まれのパラダイス: „SONY トリニトロンカラーテレビ第１号機（1968）”",
+          "url": "https://www.youtube.com/watch?v=fVC0ldUbRbc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Vintage Commercials: „Sony WEGA Flat Screen TV Tumbleweeds: 'Escape': Vintage 2000 TV Commercial”",
+          "url": "https://www.youtube.com/watch?v=gr0M78wRRQs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The VHS Archive: „It's a Sony: Wega TV [October 1999]”",
+          "url": "https://www.youtube.com/watch?v=hUaZU1LWDUA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Bionic Disco: „RCA 'America's Favorite' TV Set Commercial (1973)”",
+          "url": "https://www.youtube.com/watch?v=iWWgulcNnWA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "by niizan. レトロ家電バイク車ch: „UHD 4K 画質 テスト　SONY GDM-FW900 HDCRT 世界最強 ハイビジョンブラウン管 モニター　24型トリニトロンマルチスキャンディスプレイ air op 鳥の詩”",
+          "url": "https://www.youtube.com/watch?v=igb_9LY4C6w",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Analog Indulgence: „Pioneer (2003) Television Commercial: Surfer”",
+          "url": "https://www.youtube.com/watch?v=iobP3Nq7KxI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TPB HK CM 香港電視廣告庫 (香港電視廣告庫): „[香港經典廣告](1998)JVC 平面電視”",
+          "url": "https://www.youtube.com/watch?v=jQJK5zTa254",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "British Pathé: „London Stock Shots (1969)”",
+          "url": "https://www.youtube.com/watch?v=ktDPjqgcmPs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ガリレオ Ch: „【井深大】ソニーを作った男｜ワック 傑作ドキュメンタリー”",
+          "url": "https://www.youtube.com/watch?v=l5bWWbbn5tk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TBSスパークル映像ライブラリー: „【TBSスパークル】エレクトロニクス時代 ー電機産業の未来ー（その１）The Electronics Age: The Future of the Electrical Industry -”",
+          "url": "https://www.youtube.com/watch?v=lKQkyY5UnU4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „Ex-CEO Idei who led Sony global growth dies at 84”",
+          "url": "https://www.youtube.com/watch?v=lekbnzrxHr0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „CEO outlines restructuring plans”",
+          "url": "https://www.youtube.com/watch?v=mRp3uGTNbSI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "British Pathé: „1961 Hanover Fair  (1961)”",
+          "url": "https://www.youtube.com/watch?v=medPAzT6iIY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Laurent LaSalle: „Sony Super Flat Trinitron KV-28SF5 (ソニースーパーフラット・トリニトロン CM): Pub Japon [1997]”",
+          "url": "https://www.youtube.com/watch?v=nnVX4oj-8do",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jayne Anne Strutt: „It's the Tube; Television Trade Colour Film.”",
+          "url": "https://www.youtube.com/watch?v=p6QDUGVFNww",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Television Obscurities: „RCA Computer Crafted Color Commercial (1969) [HD]”",
+          "url": "https://www.youtube.com/watch?v=pr0-54adqFg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Splatterhouse: „Sony Trinitron PVM’s: 1354Q & (2) 14L2: Retro gaming via RGB.”",
+          "url": "https://www.youtube.com/watch?v=s-AWF7-vQKQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Bionic Disco: „Sony Betamax Commercial (1976)”",
+          "url": "https://www.youtube.com/watch?v=suclT9u51Fc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PlayStationGeneration.it: „Sony TV FD Trinitron Wide: Pubblicità Italiana (1997)”",
+          "url": "https://www.youtube.com/watch?v=tgyVD2ADL2k",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „Sony says its president is stepping down”",
+          "url": "https://www.youtube.com/watch?v=vH87eLuMpeM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "hk00adloversinc1990a: „香港廣告: Panasonic Plasma電視(恐龍骨)2003”",
+          "url": "https://www.youtube.com/watch?v=vNzLiNvgV4A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Electrotat: „NEC MULTISYNC M500 CRT SVGA MONITOR”",
+          "url": "https://www.youtube.com/watch?v=vWjHAXKaZeM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "nefesh22: „History Of Sony: Retro corporate film”",
+          "url": "https://www.youtube.com/watch?v=vaskou2gl44",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "concorde2003: „Big F-ing CRT: TV Sony KV-40XBR800”",
+          "url": "https://www.youtube.com/watch?v=wDLGxPT2Dw8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Bionic Disco: „General Electric 'TV For '73' Commercial (1972)”",
+          "url": "https://www.youtube.com/watch?v=xuq7AwSasmc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Spats Bear: „1968 Mint in the Box General Electric Portacolor Tube TV”",
+          "url": "https://www.youtube.com/watch?v=yQbrqMyRqt0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "しん・かセ: „【昭和CM・1968年】ナショナルカラーテレビパナカラー「マジックおじさん・クリスマス」”",
+          "url": "https://www.youtube.com/watch?v=yXYpuYmtjt4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AP Archive: „JAPAN:  SONY PLAYSTATION 2 LAUNCH”",
+          "url": "https://www.youtube.com/watch?v=zBDah-cNFXE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Green X_: „Sony FD Trinitron WEGA fullscreen has arrived space shuttle 15-second commercial (Japan, 1998)”",
+          "url": "https://www.youtube.com/watch?v=zcF_18uWC94",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

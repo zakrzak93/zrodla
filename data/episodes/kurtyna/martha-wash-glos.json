@@ -1,0 +1,100 @@
+{
+  "channel": "kurtyna",
+  "slug": "martha-wash-glos",
+  "title": "Jej głos znał cały świat. Jej twarzy prawie nikt",
+  "publishedAt": "2026-09-10",
+  "youtubeId": "TChmysILB14",
+  "summary": [
+    "W słynnym teledysku do przeboju „Pump Up the Jam” grupy Technotronic występowała modelka Felly Kilingi, podczas gdy prawdziwy tekst napisała i zaśpiewała Manuela Kamosi, znana jako Ya Kid K. Zjawisko chowania prawdziwych wokalistek za wizerunkiem modelek zdominowało przełom lat osiemdziesiątych i dziewięćdziesiątych w muzyce tanecznej.",
+    "Poniżej znajduje się zestawienie archiwów prasowych, baz dyskograficznych oraz opracowań historycznych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Archiwa prasowe i wywiady",
+      "items": [
+        {
+          "title": "Los Angeles Times (15.04.1990): „Who Is That Singing on Pump Up the Jam?”",
+          "url": "https://www.latimes.com/archives/la-xpm-1990-04-15-ca-1652-story.html",
+          "note": "Archiwalny artykuł z wypowiedziami producenta Jo Bogaerta przyznającego, że modelka Felly Kilingi została zaangażowana do promocji wizerunkowej, podczas gdy nagrania dokonała Manuela Kamosi (Ya Kid K)."
+        },
+        {
+          "title": "Los Angeles Times (08.12.1990): „Singer Settles Suit Over Uncredited Vocals”",
+          "url": "https://www.latimes.com/archives/la-xpm-1990-12-08-ca-5437-story.html",
+          "note": "Kontekst równoległej batalii sądowej Marthy Wash przeciwko wytwórni RCA i projektowi Black Box, która doprowadziła do zmian zasad oznaczania wokalistów sesyjnych."
+        },
+        {
+          "title": "The Twelve Inch (Belgia): „Technotronic's Pump Up the Jam: How Belgium Created a Global Hit”",
+          "url": "https://www.thetwelveinch.be/p/technotronics-pump-up-the-jam-how",
+          "note": "Reportaż o belgijskiej scenie New Beat, studiu Jo Bogaerta (Thomasa De Quinceya), powstaniu podkładu na automacie Roland TR 909 oraz wyjściu Ya Kid K z cienia."
+        },
+        {
+          "title": "Historical Women Project: „Ya Kid K en Pump Up the Jam”",
+          "url": "https://www.historicalwomenproject.nl/post/ya-kid-k-en-pump-up-the-jam",
+          "note": "Sylwetka Manueli Kamosi i relacja z okresu, gdy siedemnastoletnia wokalistka zobaczyła w telewizji inną kobietę poruszającą ustami do własnego nagrania."
+        }
+      ]
+    },
+    {
+      "category": "Bazy dyskograficzne i opracowania muzyczne",
+      "items": [
+        {
+          "title": "Discogs: Technotronic, wczesne wydania singla i albumu „Pump Up the Jam” (1989)",
+          "url": "https://www.discogs.com/release/435525-Technotronic-Pump-Up-The-Jam",
+          "note": "Dokumentacja pierwszych tłoczeń z wizerunkiem Felly na okładce oraz późniejszych edycji korygujących autorstwo i rolę Ya Kid K."
+        },
+        {
+          "title": "Wikipedia (EN): Hasło „Pump Up the Jam”",
+          "url": "https://en.wikipedia.org/wiki/Pump_Up_the_Jam",
+          "note": "Historia utworu, wyniki na listach Billboard Hot 100 i UK Singles Chart (drugie miejsce), okoliczności podmiany wizerunku oraz zmiany w kolejnych teledyskach."
+        },
+        {
+          "title": "Wikipedia (EN): Hasło „Technotronic” oraz „Martha Wash”",
+          "url": "https://en.wikipedia.org/wiki/Technotronic",
+          "note": "Rozwój projektu po sukcesie pierwszego singla, trasa przed Madonną z udziałem Ya Kid K oraz szerszy kontekst głośnych spraw o ukryte wokale w muzyce tanecznej przełomu lat osiemdziesiątych i dziewięćdziesiątych."
+        },
+        {
+          "title": "Jezebel: „In Sync We Trust: Pop Music's History of Lip Syncing”",
+          "url": "https://www.jezebel.com/in-sync-we-trust-pop-musics-history-of-lip-syncing-an-1791634821",
+          "note": "Analiza zjawiska rozdzielania głosu od wizerunku w popie i muzyce klubowej na przykładach Technotronic, Black Box, C+C Music Factory oraz Milli Vanilli."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Fragmenty utworów (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Technotronic feat. Felly / Ya Kid K: „Pump Up the Jam”",
+          "meta": "1989 · album „Pump Up the Jam: The Album”"
+        },
+        {
+          "title": "Technotronic feat. Ya Kid K: „Get Up! (Before the Night Is Over)”",
+          "meta": "1990 · album „Pump Up the Jam: The Album”"
+        },
+        {
+          "title": "Technotronic feat. Ya Kid K: „Move This”",
+          "meta": "1990 · album „Pump Up the Jam: The Album”"
+        },
+        {
+          "title": "Black Box: „Everybody Everybody” oraz C+C Music Factory: „Gonna Make You Sweat”",
+          "meta": "1990 · kontekst sporów o wokale sesyjne"
+        }
+      ]
+    },
+    {
+      "category": "Okładki albumów i materiały archiwalne",
+      "items": [
+        {
+          "title": "Okładki wydawnictw: oryginalne wydania „Pump Up the Jam” z wizerunkiem Felly (1989) oraz późniejsze reedycje z Ya Kid K",
+          "meta": "ARS Productions / SBK Records"
+        },
+        {
+          "title": "Archiwalne teledyski „Pump Up the Jam” i „Get Up! (Before the Night Is Over)” oraz występy telewizyjne z lat 1989 do 1991",
+          "meta": "Materiały wideo i prasowe"
+        }
+      ]
+    }
+  ]
+}

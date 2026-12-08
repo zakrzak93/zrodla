@@ -1,0 +1,96 @@
+{
+  "channel": "neo",
+  "slug": "telegazeta",
+  "title": "Telegazeta przeżyła internet. Dlaczego wciąż działa?",
+  "publishedAt": "2026-10-05",
+  "youtubeId": "EgU_2FrH0Ew",
+  "summary": [
+    "Telegazeta TVP ruszyła w Jedynce 29 grudnia 1988 roku z inicjatywy Czesława Berendy, gdy w Polsce działało zaledwie około tysiąca telewizorów z dekoderem teletekstu. Przetrwała internet i wyłączenie telewizji analogowej, a według danych przywoływanych przez TVP wciąż przyciągała półtora miliona czytelników miesięcznie, choć w zakładach karnych przez czaty SMS zniknęły z jej powodu piloty.",
+    "Poniżej znajduje się zestawienie opracowań historycznych, aktów prawnych, reportaży radiowych i prasowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Opracowania historyczne, dane rynkowe i prawo",
+      "items": [
+        {
+          "title": "OZKultura.pl: „Krótka historia Telewizyjnej Gazety (Telegazety)”",
+          "url": "https://ozkultura.pl/node/2458",
+          "note": "Początki Telegazety TVP na przełomie lat 1988 i 1989, postać twórcy Czesława Berendy oraz uruchomienie napisów dla niesłyszących na stronie 777 w dniu 1 stycznia 1994 roku."
+        },
+        {
+          "title": "Tygodnik Przegląd: Historia strony 777 Telegazety TVP",
+          "url": "https://www.tygodnikprzeglad.pl/telegazeta-777/",
+          "note": "Kulisy pracy zespołu redakcyjnego nad napisami dla niesłyszących, zaczynając od filmu „Rio Grande”, oraz znaczenie teletekstu jako prostego źródła przekazu."
+        },
+        {
+          "title": "SAT Kurier: „TVP nie wyłączy Telegazety, teletekst ma być rozwijany”",
+          "url": "https://satkurier.pl/news/253830/tvp-nie-wylaczy-telegazety-teletekst-ma-byc-rozwijany.html",
+          "note": "Stanowisko Telewizji Polskiej w sprawie utrzymania Telegazety oraz jej roli w erze telewizji cyfrowej i internetu."
+        },
+        {
+          "title": "Wirtualne Media: Dane o liczbie użytkowników Telegazety TVP i wygaszanie teletekstu w Europie",
+          "url": "https://www.wirtualnemedia.pl/tvp-telegazeta-liczba-uzytkownikow-dzialy-likwidacja-nadawcy,7345370173417952a",
+          "note": "Zestawienie oglądalności (półtora miliona użytkowników miesięcznie według badań TVP), najpopularniejszych działów oraz decyzji nadawców publicznych w Wielkiej Brytanii, Norwegii i na Słowacji."
+        },
+        {
+          "title": "Ustawa o radiofonii i telewizji (nowelizacja z 2011 roku): Udogodnienia dla osób z niepełnosprawnością słuchu i wzroku",
+          "note": "Ustawowy obowiązek nadawców dotyczący udziału programów z napisami dla niesłyszących, tłumaczem języka migowego lub audiodeskrypcją, rosnący od 5 procent do 50 procent czasu nadawania od 2024 roku."
+        }
+      ]
+    },
+    {
+      "category": "Reportaże radiowe i archiwalna prasa",
+      "items": [
+        {
+          "title": "Polskie Radio Trójka: „Telegazeta wciąż przyciąga miliony. Jaka przyszłość ją czeka?”",
+          "url": "https://trojka.polskieradio.pl/artykul/2888600,telegazeta-wciaz-przyciaga-miliony-jaka-przyszlosc-ja-czeka",
+          "note": "Wypowiedzi redaktorów Adama Roszplewicza i Ryszarda Kalisza o kulisach tworzenia stron programowych, grafik w prostym edytorze oraz redagowania wiadomości sportowych."
+        },
+        {
+          "title": "Dziennik Gazeta Prawna: „Telegazeta. Relikt przeszłości wciąż przyciąga milion czytelników”",
+          "url": "https://www.gazetaprawna.pl/wiadomosci/artykuly/749103,telegazeta-relikt-przeszlosci-wciaz-przyciaga-milion-czytelnikow.html",
+          "note": "Struktura demograficzna i geograficzna odbiorców Telegazety (mieszkańcy wsi i mniejszych miast) oraz komentarz rzecznika TVP Jacka Rakowieckiego o zespole i kosztach utrzymania usługi."
+        },
+        {
+          "title": "Interia Kobieta: „Polski internet przed internetem. Wspomnienie o Telegazecie”",
+          "url": "https://kobieta.interia.pl/zycie-i-styl/news-polski-internet-przed-internetem-wspomnienie-o-telegazecie,nId,6575113",
+          "note": "Wspomnienia czytelników dotyczące ogłoszeń drobnych, notowań giełdowych, Łączki Telezajączka oraz znaczenia strony 777 dla osób słabosłyszących."
+        },
+        {
+          "title": "Newsweek Polska: „Jak więźniowie grypsowali przez telegazetę”",
+          "url": "https://www.newsweek.pl/polska/polityka/w-symetrii-tego-nie-zobaczycie-jak-wiezniowie-grypsowali-przez-telegazete/n069dmf",
+          "note": "Opis wykorzystywania czatów SMS w teletekście do przekazywania wiadomości osadzonym oraz wypowiedź rzeczniczki Służby Więziennej płk Luizy Sałapy o wycofaniu pilotów z sal telewizyjnych."
+        },
+        {
+          "title": "naTemat.pl: „Osadzeni w więzieniach komunikują się za pośrednictwem telegazety”",
+          "url": "https://natemat.pl/284821,osadzeni-w-wiezieniach-komunikuja-sie-za-posrednictwem-telegazety",
+          "note": "Relacje funkcjonariuszy Służby Więziennej o obchodzeniu zakazów i roli pasków oraz stron teletekstu w nieformalnej komunikacji."
+        },
+        {
+          "title": "Tygodnik „Przekrój” (1989, 1993 i 1999): Archiwalne artykuły o Telegazecie oraz wiersz Ludwika Jerzego Kerna",
+          "note": "Dane o tysiącu odbiorników z dekoderem na starcie w 1989 roku, wzroście czytelnictwa do 15 procent telewidzów w 1993 roku oraz zapowiedź wejścia Telegazety do internetu na dziesięciolecie w 1999 roku."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Kroniki filmowe, zrzuty teletekstu i archiwa wideo",
+      "items": [
+        {
+          "title": "Polska Kronika Filmowa (18 stycznia 1989): Reportaż z pierwszej redakcji Telegazety przy ul. Woronicza w Warszawie",
+          "meta": "Kronika filmowa"
+        },
+        {
+          "title": "Archiwalne zrzuty ekranu Telegazety PRiTV (testy z 1985 roku odzyskane z kaset VHS), Telegazety TVP, Gazety TV Polsat oraz Telestron TVN",
+          "meta": "Archiwum ekranów teletekstu"
+        },
+        {
+          "title": "Archiwum BBC Ceefax: ostatnia transmisja z października 2012 roku z udziałem mistrzyni olimpijskiej Mary Peters",
+          "meta": "Archiwum telewizyjne BBC"
+        }
+      ]
+    }
+  ]
+}

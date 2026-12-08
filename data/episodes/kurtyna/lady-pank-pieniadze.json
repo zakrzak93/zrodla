@@ -1,0 +1,353 @@
+{
+  "channel": "kurtyna",
+  "slug": "lady-pank-pieniadze",
+  "title": "Pieniądze, dolary i chałtury. Jak bogate było Lady Pank?",
+  "publishedAt": "2026-11-05",
+  "youtubeId": "R_9tAW36qgI",
+  "summary": [
+    "W pierwszej połowie lat osiemdziesiątych zespół Lady Pank zapełniał największe hale w Polsce i potrafił grać po kilka koncertów dziennie, ale oficjalne stawki estradowe wyznaczało Ministerstwo Kultury i Sztuki. Odcinek analizuje realne zarobki Jana Borysewicza i Janusza Panasewicza, rolę państwowych Estrad, zyski z plakatów oraz rozliczenia tantiem.",
+    "Poniżej znajduje się zestawienie książek, wywiadów oraz archiwów źródłowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Książki, biografie i wywiady",
+      "items": [
+        {
+          "title": "Jan Borysewicz, Marcin Prokop, „Jan Borysewicz. Mniej obcy”, Wydawnictwo Agora, 2022",
+          "url": "https://www.empik.com/jan-borysewicz-mniej-obcy-jan-borysewicz-prokop-marcin,p1319082909,ksiazka-p",
+          "note": "Autoryzowany wywiad rzeka z liderem Lady Pank poświęcony kulisom kariery, realiom finansowym PRL, wyjazdom zagranicznym i codzienności koncertowej w latach osiemdziesiątych."
+        },
+        {
+          "title": "Michał Grzesiek, „Lady Pank. Biografia nieautoryzowana”, Wydawnictwo Bukowy Las, 2013",
+          "url": "https://www.polskieradio.pl/10/501/artykul/991028,lady-pank-biografia-nieautoryzowana-wyjatkowa-historia-wyjatkowej-grupy",
+          "note": "Monografia zespołu opisująca początki grupy w stanie wojennym, system państwowych impresariatów, kontrakty zagraniczne oraz spory o finanse."
+        },
+        {
+          "title": "Onet Kultura: Andrzej Mogielnicki o stawkach koncertowych Lady Pank w PRL",
+          "url": "https://kultura.onet.pl/muzyka/wiadomosci/andrzej-mogielnicki-lady-pank-dostawali-120-zlotych-za-koncert/rd4wlj4",
+          "note": "Wspomnienia współzałożyciela i autora tekstów zespołu o sztywnych stawkach ministerialnych, maratonach sięgających trzystu występów rocznie oraz koncertach w Stanach Zjednoczonych."
+        },
+        {
+          "title": "Teraz Muzyka: Rozmowa z Januszem Panasewiczem o współpracy z Janem Borysewiczem",
+          "url": "https://www.terazmuzyka.pl/janusz-panasewicz-mowi-za-co-podziwia-jana-borysewicza-to-niezaprzeczalne-dobro/",
+          "note": "Wypowiedzi wokalisty Lady Pank dotyczące historii grupy, relacji w zespole i realiów pracy na estradzie."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa i bazy źródłowe",
+      "items": [
+        {
+          "title": "Archiwum Listy Przebojów Programu Trzeciego (LP3): Lady Pank, „Mniej niż zero”",
+          "url": "https://www.lp3.pl/utwor/298",
+          "note": "Dokumentacja przeboju z 1983 roku, który dotarł na pierwsze miejsce listy i zapoczątkował masową popularność zespołu."
+        },
+        {
+          "title": "Archiwum Listy Przebojów Programu Trzeciego (LP3): Lady Pank, „Kryzysowa narzeczona”",
+          "url": "https://www.lp3.pl/utwor/260",
+          "note": "Notowania klasycznego singla z debiutanckiego albumu, jednego z sześciu numerów jeden z tej płyty na liście Trójki."
+        },
+        {
+          "title": "Archiwum Listy Przebojów Programu Trzeciego (LP3): Lady Pank, „Tacy sami”",
+          "url": "https://www.lp3.pl/utwor/1462",
+          "note": "Zapis notowań utworu promującego album z 1988 roku, dokumentujący okres przełomu ustrojowego w historii grupy."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły i relacje prasowe",
+      "items": [
+        {
+          "title": "Gazeta Wyborcza: Recenzja książki „Jan Borysewicz. Mniej obcy”",
+          "url": "https://wyborcza.pl/7,113768,28985007,wciaz-gram-spiewam-jem-i-spie-z-mniej-obcego-wynika-ze.html",
+          "note": "Omówienie realiów branży muzycznej w PRL i kulis życia w trasie opisanych przez lidera Lady Pank."
+        },
+        {
+          "title": "Wprost: Lady Pank. Legenda prześwietlona",
+          "url": "https://www.wprost.pl/427728/lady-pank-legenda-przeswietlona.html",
+          "note": "Artykuł podsumowujący mechanizmy sukcesu komercyjnego grupy i kulisy finansowe polskiej estrady lat osiemdziesiątych."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Fragmenty utworów (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Lady Pank: „Mniej niż zero”",
+          "meta": "1983 · album „Lady Pank”"
+        },
+        {
+          "title": "Lady Pank: „Kryzysowa narzeczona”",
+          "meta": "1983 · album „Lady Pank”"
+        },
+        {
+          "title": "Lady Pank: „Wciąż bardziej obcy”",
+          "meta": "1983 · album „Lady Pank”"
+        },
+        {
+          "title": "Lady Pank: „Ohyda”",
+          "meta": "1984 · album „Ohyda”"
+        },
+        {
+          "title": "Lady Pank: „Tacy sami”",
+          "meta": "1988 · album „Tacy sami”"
+        },
+        {
+          "title": "Lady Pank: „Zostawcie Titanica”",
+          "meta": "1988 · album „Tacy sami”"
+        }
+      ]
+    },
+    {
+      "category": "Okładki albumów i materiały archiwalne",
+      "items": [
+        {
+          "title": "Albumy: „Lady Pank” (1983), „Ohyda” (1984), „O dwóch takich, co ukradli księżyc” (1986), „Tacy sami” (1988)",
+          "meta": "Okładki wydań płytowych"
+        },
+        {
+          "title": "Materiały archiwalne i prasowe: zapisy koncertowe z hal widowiskowych PRL, archiwa TVP oraz publikacje o stawkach Estrady i rynku plakatów",
+          "meta": "Archiwa TVP i prasa muzyczna"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "CAFEMAUR: „Maanam: Opole 1985”",
+          "url": "https://www.youtube.com/watch?v=0HC_4G35LOs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Awards Show Network: „Dick Clark Interviews Lady Pank: American Bandstand 1985”",
+          "url": "https://www.youtube.com/watch?v=0qWCSlwQ7Os",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CaseStudioLabel: „Lady Pank \"Mniej Niż Zero\": dokument z 1987 roku.”",
+          "url": "https://www.youtube.com/watch?v=15pkPOv9-98",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Maanam: „Maanam: Wyjątkowo Zimny Maj [Official Music Video]”",
+          "url": "https://www.youtube.com/watch?v=3Skn4vxU9cA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Czarecki: „Perfect: Nie płacz Ewka (Opole '83)”",
+          "url": "https://www.youtube.com/watch?v=3aXM67pqQ-Q",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MUZYKA POLSKA Halina Frąckowiak: „HALINA FRĄCKOWIAK i grupa SBB  ALIBABKI: BRZEGI ŁAGODNE: Opole 1975”",
+          "url": "https://www.youtube.com/watch?v=4aeojxglm98",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Uwaga! TVN: „\"Żyje pełnią życia\". Kulisy Sławy Andrzeja Mogielnickiego (UWAGA! TVN)”",
+          "url": "https://www.youtube.com/watch?v=9E7hB2Jq-uE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Maanam: „Maanam: Paranoia (Film muzyczny Night Patrol)”",
+          "url": "https://www.youtube.com/watch?v=AoVC48q0TK4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ihm80: „FPŻ KOŁOBRZEG 84 ,,Jest wojsko''”",
+          "url": "https://www.youtube.com/watch?v=C-XdInQUNCg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "sancho77: „Jarocin 1983”",
+          "url": "https://www.youtube.com/watch?v=EUS5-Bew_oM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Polska Agencja Prasowa / Polish Press Agency: „Panasewicz o EURO 2012: \"To będą fajne mistrzostwa\"”",
+          "url": "https://www.youtube.com/watch?v=G5pDVmRPvLU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Maanam: „Maanam: Raz: dwa, raz: dwa (Film muzyczny Night Patrol)”",
+          "url": "https://www.youtube.com/watch?v=GhhaKVefQrQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Artur Michelis: „Lady Pank 1985: Łódź: Fragment wywiadu.”",
+          "url": "https://www.youtube.com/watch?v=GoFPZa6e5Nw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "tacysaminet: „Opole 1984: Lady Pank”",
+          "url": "https://www.youtube.com/watch?v=Hz4HDolklyY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP3 Opole: „Lady Pank zawładnął opolską publicznością. Cała widownia śpiewała największe przeboje zespołu”",
+          "url": "https://www.youtube.com/watch?v=K_IZV2-XNQM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "P u z o n: „PKF 83/28 Lombard: Szklana Pogoda KFPP Opole 1983”",
+          "url": "https://www.youtube.com/watch?v=KrZ7LNOSkLw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MisczNiebios: „Lady Pank: Tańcz głupia tańcz [01] Sopot 1985”",
+          "url": "https://www.youtube.com/watch?v=OB7tu4_k6YA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PerfectBandPL: „Perfect: Obracam w palcach złoty pieniądz (1981) [Rock Jamboree]”",
+          "url": "https://www.youtube.com/watch?v=SZ3S9BOS2mg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Madonna: „Madonna: Lucky Star (Official Video)”",
+          "url": "https://www.youtube.com/watch?v=ThHz9wlBeLU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Polska i światowa Muzyka: „Perfect: Koncert (całość) Opole Amfiteatr Tysiąclecia 30.06.1983”",
+          "url": "https://www.youtube.com/watch?v=X_XUWW_aRrw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "N En: „LOMBARD- Koncert, 1984 rok”",
+          "url": "https://www.youtube.com/watch?v=_YkuA5h9UP8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Polska i światowa Muzyka: „Lady Pank: Koncert (całość) Warszawa Hala Gwardii 1983”",
+          "url": "https://www.youtube.com/watch?v=a-uAoFAaT5o",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Artur Michelis: „Muzyczny Upominek: Lady Pank 1984/1985”",
+          "url": "https://www.youtube.com/watch?v=anXSAeN7HFU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Madonna: „Madonna: Like A Virgin (Live MTV VMAs 1984)”",
+          "url": "https://www.youtube.com/watch?v=gkSxhG4cbPo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "tvplodzarchiwum: „Ceny podstawowych produktów w 1989 roku”",
+          "url": "https://www.youtube.com/watch?v=gvoLcFTQ6vo",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "LadyPankGoTV: „Lady Pank: Minus Zero (1985) [Remastered]”",
+          "url": "https://www.youtube.com/watch?v=h3dFPmbiunU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Maanam: „Maanam: Lipstick On The Glass (film muzyczny Mental Cut)”",
+          "url": "https://www.youtube.com/watch?v=ix8_-zWZRGQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PerfectBandPL: „Perfect: Coś się dzieje w mej biednej głowie (1981) [Rock Jamboree]”",
+          "url": "https://www.youtube.com/watch?v=n9T9qDERXDU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Polska i światowa Muzyka: „Lady Pank \" Zamki na piasku\": Opole '84”",
+          "url": "https://www.youtube.com/watch?v=nFnKLs1n78o",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "langlii: „Pagart: czołówka 1983”",
+          "url": "https://www.youtube.com/watch?v=na0PLkuPFgA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Xerdax: „Marek Grechuta: Świat w obłokach (1997)”",
+          "url": "https://www.youtube.com/watch?v=nqtqUkFoGr8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MisczNiebios: „Lady Pank: Minus 10 w Rio (Symfonicznie Gdańsk 2007)”",
+          "url": "https://www.youtube.com/watch?v=nrkwrhYLzAA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Gazeta.pl: „Oficjalny zakaz picia wódki dla Lady Pank. Rozmowa z Janem Borysewiczem i Marcinem Prokopem”",
+          "url": "https://www.youtube.com/watch?v=oJ0YTv9Re9c",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "gumis186k: „Czesław Niemen-  Pamiętam ten dzień”",
+          "url": "https://www.youtube.com/watch?v=p4IGA3ZfUO0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "rafcio2007: „Budka Suflera: Cały mój zgiełk Opole '85”",
+          "url": "https://www.youtube.com/watch?v=pFeG4ZrLTrE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "British Pathé: „Traffic Scenes: Warsaw (1970-1979)”",
+          "url": "https://www.youtube.com/watch?v=psUqHwc5RA8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Xerdax: „Marek Grechuta: Korowód (Opole 1971)”",
+          "url": "https://www.youtube.com/watch?v=r3-FHKgddWQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "EndiMadeInPoland: „STREFA MUZYKI: Jacek Krzaklewski”",
+          "url": "https://www.youtube.com/watch?v=rxHpwClblgs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "John R.: „Lady Pank: Live: Moskwa 1985: XII Festiwal Młodzieży i Studentów”",
+          "url": "https://www.youtube.com/watch?v=tWud5Ne5J44",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Wirtualna Polska: „Janusz Panasweicz o Lady Pank [TSN]”",
+          "url": "https://www.youtube.com/watch?v=tk6lpDV45Rc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "THE MOMENTS  / CHWILE: „LADY PANK on american TV 1985”",
+          "url": "https://www.youtube.com/watch?v=v0VOGDNYax4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "LADY PANK: „LADY PANK: Kryzysowa Narzeczona [Official Video] 1983 r.”",
+          "url": "https://www.youtube.com/watch?v=vhR_emBtHcU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retransmisja: „BLady Pank to Ohyda ― piosenki zespołu Lady Pank. Program Pierwszy 04.1984”",
+          "url": "https://www.youtube.com/watch?v=xWbkkCw9Its",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kocyk & Kot: „MAANAM: ORYGINALNY ODNOWIONY KONCERT LIVE W TELEWIZJI  ROK 1982 *HD*”",
+          "url": "https://www.youtube.com/watch?v=xiIfdQQQ6Uw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Wilkas: „Dżem: Skazany na Bluesa: Rawa 86”",
+          "url": "https://www.youtube.com/watch?v=xtr_1vZ0QLA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MrSecretFace: „Lady Pank: Vademecum Skauta”",
+          "url": "https://www.youtube.com/watch?v=z_7nMhhHzs4",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

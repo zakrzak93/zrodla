@@ -1,0 +1,475 @@
+{
+  "channel": "neo",
+  "slug": "internet-przed-neostrada",
+  "title": "Chciałeś wejść do internetu? Najpierw musiałeś się dodzwonić",
+  "publishedAt": "2026-11-05",
+  "youtubeId": "AgChpezTeTc",
+  "summary": [
+    "Przed wprowadzeniem Neostrady domowy internet w Polsce oznaczał połączenie wdzwaniane przez numer 0 20 21 22 z uniwersalnym loginem i hasłem „ppp”, blokowanie linii telefonicznej oraz czekanie na tańszą taryfę wieczorną po 22:00. Dopiero usługa SDI o przepustowości 115,2 kb/s pozwoliła na stały dostęp bez zliczania impulsów, choć wiązała się z długimi kolejkami przyłączeniowymi i sporami Telekomunikacji Polskiej z konkurencyjnymi dostawcami.",
+    "Poniżej znajduje się zestawienie opracowań historycznych, orzeczeń sądowych, komunikatów operatora oraz artykułów prasowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Opracowania historyczne, prezentacje i orzecznictwo",
+      "items": [
+        {
+          "title": "Polskie Towarzystwo Informatyczne (Grzegorz Trzewik, Maciej Kępkowicz): „Internet w TP: 0 20 21 22”",
+          "url": "https://arch.pti.org.pl/content/download/4156/35323/file/Prezent-Trzewik-Kepkowicz-Internet_w_TP-0_20_21_22.pdf",
+          "note": "Prezentacja historyczna dokumentująca uruchomienie wdzwanianego dostępu do sieci przez TP S.A. w 1996 roku, konfigurację połączeń PPP, rozbudowę puli modemowej oraz przejście do usługi SDI."
+        },
+        {
+          "title": "Biuro Prasowe Orange Polska (20 maja 2026): „0 20 21 22 numer, który otworzył drzwi do internetu”",
+          "url": "https://biuroprasowe.orange.pl/blog/0-20-21-22-numer-ktory-otworzyl-drzwi-do-internetu/",
+          "note": "Oficjalne podsumowanie startu usługi pod koniec maja 1996 roku, skali rozbudowy puli modemowej w pierwszych latach oraz taryfikacji impulsowej za czas połączenia."
+        },
+        {
+          "title": "Biuro Prasowe Orange Polska: „Koniec pewnej epoki w polskim internecie”",
+          "url": "https://biuroprasowe.orange.pl/blog/koniec-pewnej-epoki-polskim-internecie/",
+          "note": "Wspomnienie realiów łączenia się z siecią przez analogowe modemy, wieczornego oblężenia linii dostępowych oraz zastąpienia połączeń wdzwanianych przez szerokopasmowy ADSL."
+        },
+        {
+          "title": "Prawo.pl: „Sąd Najwyższy potwierdził decyzję UOKiK” (spór o dostęp modemowy i konkurencję na rynku ISP)",
+          "url": "https://www.prawo.pl/prawnicy-sady/sad-najwyzszy-potwierdzil-decyzje-uokik,28580.html",
+          "note": "Omówienie rozstrzygnięcia dotyczącego decyzji UOKiK z 2004 roku w sprawie praktyk Telekomunikacji Polskiej ograniczających działalność alternatywnych dostawców internetu wdzwanianego."
+        }
+      ]
+    },
+    {
+      "category": "Archiwalne artykuły branżowe i prasowe",
+      "items": [
+        {
+          "title": "GSMonline: „Numer 0 20 21 22 ma 30 lat”",
+          "url": "https://gsmonline.pl/artykuly/numer-0-20-21-22-ma-30-lat",
+          "note": "Opis technicznego działania połączeń TPNET, problemów z zajętością numeru w godzinach wieczornych i kosztów impulsów telefonicznych."
+        },
+        {
+          "title": "Telepolis.pl: „Orange (Telekomunikacja Polska): 30 lat numeru 0202122”",
+          "url": "https://www.telepolis.pl/wiadomosci/orange-telekomunikacja-polska-30-lat-numeru-0202122",
+          "note": "Przegląd parametrów wdzwanianego dostępu do sieci oraz zmian cenowych i taryfowych w drugiej połowie lat dziewięćdziesiątych."
+        },
+        {
+          "title": "WP Tech: „TP wycofuje SDI”",
+          "url": "https://tech.wp.pl/tp-wycofuje-sdi,6034876363060353a",
+          "note": "Podsumowanie historii usługi Szybkiego Dostępu do Internetu (SDI), która od końca 1999 roku zapewniała stały dostęp z terminala bez blokowania linii głosowej aż do wygaszenia oferty."
+        },
+        {
+          "title": "Rzeczpospolita (Cyfrowa.rp.pl): „Koniec usługi SDI w TP”",
+          "url": "https://cyfrowa.rp.pl/telekomunikacja/art16944831-koniec-uslugi-sdi-w-tp",
+          "note": "Dane techniczne usługi SDI (przepustowość do 115,2 kb/s, ok. 70 kb/s podczas równoczesnej rozmowy telefonicznej) oraz jej wycofania z dniem 1 stycznia 2011 roku."
+        },
+        {
+          "title": "CHIP.pl (sierpień 2016): „Od telefonu do światłowodu: historia prędkości internetu”",
+          "url": "https://www.chip.pl/2016/08/od-telefonu-do-swiatlowodu-historia-predkosci-internetu",
+          "note": "Zestawienie kolejnych generacji domowego dostępu do sieci w Polsce od modemów 14,4 i 56 kb/s przez SDI aż po wczesne warianty Neostrady."
+        },
+        {
+          "title": "GeekWeek Interia: „W 1996 r. otworzył cyfrowe okno na świat. Jak numer 0202122 zmienił Polskę”",
+          "url": "https://geekweek.interia.pl/geekextra/news-w-1996-r-otworzyl-cyfrowe-okno-na-swiat-jak-numer-0202122-zm,nId,23534471",
+          "note": "Relacja o codzienności pierwszych polskich internautów, wybieraniu numeru po godzinie 22:00 oraz rachunkach za impulsy telefoniczne."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Prezentacje historyczne, cenniki i prasa archiwalna",
+      "items": [
+        {
+          "title": "Prezentacja Polskiego Towarzystwa Informatycznego o historii numeru 0 20 21 22 oraz materiały prasowe TP S.A.",
+          "url": "https://arch.pti.org.pl/content/download/4156/35323/file/Prezent-Trzewik-Kepkowicz-Internet_w_TP-0_20_21_22.pdf",
+          "meta": "Prezentacja i archiwa prasowe"
+        }
+      ]
+    },
+    {
+      "category": "Interfejsy Windows, modemy i terminale SDI",
+      "items": [
+        {
+          "title": "Zrzuty ekranu konfiguracji połączenia telefonicznego Dial Up Networking (login i hasło ppp) oraz dokumentacja terminala Ericsson HIS dla SDI",
+          "meta": "Zrzuty interfejsów i archiwa sprzętowe"
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne i materiały wideo użyte w montażu (YouTube)",
+      "items": [
+        {
+          "title": "Tomek88: „Połączenie modemowe  w 2017r. jest ciągle możliwe??”",
+          "url": "https://www.youtube.com/watch?v=-6hAFwzF494",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Grzesiek Opowiada: „Telekomunikacja Polska: Jak promowano Internet w 2001? (TPSA)”",
+          "url": "https://www.youtube.com/watch?v=-SbzEkrHsQE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Łowicz24: „Internet Cafe: Pierwsza Łowicka kawiarenka internetowa rok 1998”",
+          "url": "https://www.youtube.com/watch?v=0FWooYFoCbI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Media Marketing Polska Online: „neostrada_maskotki.mpg”",
+          "url": "https://www.youtube.com/watch?v=0gceOOnaGCw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "windowshistoria: „Internet Explorer 3: reklama telewizyjna (1996)”",
+          "url": "https://www.youtube.com/watch?v=2-CEx_ADcKg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Orange Polska: „BLOG ORANGE: Centrala Strowger”",
+          "url": "https://www.youtube.com/watch?v=28Ck0xtr6v8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PepperandMoxie: „DVD Video Data Center and Computer Room 1998”",
+          "url": "https://www.youtube.com/watch?v=3ByNitgckH0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "vector108: „Hayes Modem Commercial: Brave new World on Information Super Highway”",
+          "url": "https://www.youtube.com/watch?v=4XV_MnaRpR0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "JmanA9: „#5 Crossbar Switch in Newark, New York: 1990”",
+          "url": "https://www.youtube.com/watch?v=4ohM8bbDGAw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KarbitGirlsFan: „Reklamy Gazeta PL: Praca robi karierę (2003)”",
+          "url": "https://www.youtube.com/watch?v=6twR9pAXFBQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Ericsson: „Ericsson: Milion urządzeń 5G „Made in Poland” wyprodukowanych w Tczewie”",
+          "url": "https://www.youtube.com/watch?v=6v4ZKrKmjKU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Mateusz Bojanowski: „Telekomunikacja Polska: Stać Cię na szybki Internet | Poland Ad 2000”",
+          "url": "https://www.youtube.com/watch?v=7x9O8oQlsVw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Tchê Drive: „Como era conectar à internet nos anos 90... (US Robotics V90 dialing)”",
+          "url": "https://www.youtube.com/watch?v=8FaToexKXXQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "60 Minutes: „Jeff Bezos: \"Nerd of the Amazon\" | 60 Minutes Archive”",
+          "url": "https://www.youtube.com/watch?v=8OsY1V3iN6E",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "lechu992: „(VHS) wrzesień 2001 Gdańsk autobusy i tramwaje”",
+          "url": "https://www.youtube.com/watch?v=BMDlgybRVUA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Archiwum VHS: „Sekretariat menedżera: praca biurowa i dobre obyczaje | VHS, lata 90.”",
+          "url": "https://www.youtube.com/watch?v=DpUhOp3OmTE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "media2tv: „Tańsza neostrada TP (media2.pl)”",
+          "url": "https://www.youtube.com/watch?v=EHP7HhmnhWI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Lemon Film: „TP: Bezpieczny Internet”",
+          "url": "https://www.youtube.com/watch?v=ExoA1tKLEyU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Piotr Palutkiewicz: „Stara reklama TP SA”",
+          "url": "https://www.youtube.com/watch?v=G2muTw72kZE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "SkyCorp Home Video: „90s Phone Commercial”",
+          "url": "https://www.youtube.com/watch?v=GjgdyzxiOaE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "archiwum kasetowe: „TP SA: Psychologia obsługi klienta  // VHS”",
+          "url": "https://www.youtube.com/watch?v=Kj6Ju9LO99U",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "glennwparsons: „60 Minutes: Email -1996”",
+          "url": "https://www.youtube.com/watch?v=NMQcFUZgWNs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Ellie: „US Robotics modem test”",
+          "url": "https://www.youtube.com/watch?v=OR5n8R10iAM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Vinteria: „INTERIA.PL: Las Vegas wśród portali”",
+          "url": "https://www.youtube.com/watch?v=PtPWCZPK3OE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Piotr Gnyp: „Reklama TPSA”",
+          "url": "https://www.youtube.com/watch?v=PwhO5zFwDNg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Hans-Werner Braun: „NSFNET video”",
+          "url": "https://www.youtube.com/watch?v=R47QdGjP5-4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "CTV News: „Dec. 11, 1996: Dialing up the modem to get festive”",
+          "url": "https://www.youtube.com/watch?v=RCyFfvmo__8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retro TVP3 Wrocław: „Biblioteka XXI w. na wrocławskim „Kosmosie”: Retro TVP3 Wrocław”",
+          "url": "https://www.youtube.com/watch?v=RYbtgGZZH0w",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „64 tp neostrada wigilia 30”",
+          "url": "https://www.youtube.com/watch?v=SRWZgiM94SU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Le Publiblivore: „Publicité 2001 France Télécom / Orange (Plein d'enfants sur une plage)”",
+          "url": "https://www.youtube.com/watch?v=SdCQrxp5nMA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "costa9lo: „TPSA \"Rektor\": stara reklama tv”",
+          "url": "https://www.youtube.com/watch?v=TAcIMT15lnA",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Pies i kot polska i reklamowy s.a.: „Spot promocyjny Telekomunikacji Polskiej SA 1999”",
+          "url": "https://www.youtube.com/watch?v=TIVx8pm2nnQ",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KarbitGirlsFan: „Reklama Telekomunikacja Polska (TP) 2006”",
+          "url": "https://www.youtube.com/watch?v=W1gbsuQsKSU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "LukaszZadrzynski: „TP SA: Kawa”",
+          "url": "https://www.youtube.com/watch?v=WV7sBeSQsyc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "KarbitGirlsFan: „Reklama Telekomunikacja Polska (2005)”",
+          "url": "https://www.youtube.com/watch?v=XW2NB7JCvls",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jakub Przybyszewski._.69: „(REUPLOAD) Reklama Telekomunikacja Polska: Nowa Neostrada TP na Godziny z 2006r.”",
+          "url": "https://www.youtube.com/watch?v=XgBwgmzJY-A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "MediaMarketingPL: „Reklama: Neostrada”",
+          "url": "https://www.youtube.com/watch?v=Xo3cshPEEGk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Retro TVP3 Wrocław: „Numery telefonów nie do końca zastrzeżone: Retro TVP3 Wrocław”",
+          "url": "https://www.youtube.com/watch?v=YmMds8m-kyc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "PZPR Studio Filmowe: „GTS Energis 30 sek”",
+          "url": "https://www.youtube.com/watch?v=aNn1qyT6Cgs",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TelefoniaDIALOG: „DIALOG spot \"Lovelas\" 2004”",
+          "url": "https://www.youtube.com/watch?v=cG7_2dnbmlE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Toraidoron: „Championship Manager 01/02: Gameplay [PC]”",
+          "url": "https://www.youtube.com/watch?v=ceKG2-k6mxM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Chantant Ecorce: „Maanam: reklama Neostrady”",
+          "url": "https://www.youtube.com/watch?v=drjBw-TrZ1I",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Jobberwocky: „Online Services (1996)”",
+          "url": "https://www.youtube.com/watch?v=fbdlEtud4OE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "skreczyk: „Neostrada reklama 2003”",
+          "url": "https://www.youtube.com/watch?v=fsB0laJiQdw",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "TVP3 Opole: „Zbiórka elektrośmieci w Brzegu. Akcja ma wspomóc zwierzęta ze schroniska”",
+          "url": "https://www.youtube.com/watch?v=g2ucA6Wdy50",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "BBC Archive: „1994: FIBRE OPTICS: Delivering Your INTERACTIVE FUTURE? | Newsnight | Retro Tech | BBC Archive”",
+          "url": "https://www.youtube.com/watch?v=grlACdUNw_I",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "NBC News: „What The Internet Looked Like In The 1990s | Flashback | NBC News”",
+          "url": "https://www.youtube.com/watch?v=h8TQ75dRalE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Aleksander Żukowski: „TELEFONY: KARGOWA 1998”",
+          "url": "https://www.youtube.com/watch?v=hjS2Zh62RMM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Mateusz Bojanowski: „Telekomunikacja Polska: taniej z domowego | Poland Ad 1999”",
+          "url": "https://www.youtube.com/watch?v=i0RDjmKl224",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Filip Mateusz Maj.: „Reklama Telekomunikacji Polskiej z 2001 roku.”",
+          "url": "https://www.youtube.com/watch?v=iiAtaqaTUt0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Krzysztof Młynarski: „\"W sieci\": TVP2 1999”",
+          "url": "https://www.youtube.com/watch?v=j15geU-BbGM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "siteimpulse: „Energis Polska: reklama TV”",
+          "url": "https://www.youtube.com/watch?v=l0zm3Zx8VI4",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "yogunmm: „Canal+: Internautes (1996)”",
+          "url": "https://www.youtube.com/watch?v=l4fnXaSgSPM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Grzesiek Opowiada: „Neostrada: Historia masowej usługi stałego dostępu do Internetu w Polsce: Telekomunikacja Polska”",
+          "url": "https://www.youtube.com/watch?v=lDfkLDGkR88",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Grzesiek Opowiada: „Jak promowano INTERNET w Polsce w 1997 roku? | Prezentacja TPSA i numer 0202122”",
+          "url": "https://www.youtube.com/watch?v=mPNF--95R58",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Kiedyś To Było: „Jedna z pierwszych reklam Telekomunikacji Polskiej TP SA z lat 90”",
+          "url": "https://www.youtube.com/watch?v=mY1ou-4FxqY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Marcello34: „Neostrada Chippendale”",
+          "url": "https://www.youtube.com/watch?v=nBlyFWzylnc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "martek104: „Reklama Telekomunikacja Polska #4”",
+          "url": "https://www.youtube.com/watch?v=nSsXIYgUN3A",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "clabretro: „Dialing into Cisco Routers”",
+          "url": "https://www.youtube.com/watch?v=nx_KobA3JGU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "martek104: „Reklama Telekomunikacja Polska”",
+          "url": "https://www.youtube.com/watch?v=p9cMSyOWsu8",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "jakiś typ TV i Radio: „reklama telekomunikacji polskiej z 2001/2002”",
+          "url": "https://www.youtube.com/watch?v=pNpuDq1UQlY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Ben Jeffery: „Big Box of Modems: The US Robotics NETServer 16 from 1996”",
+          "url": "https://www.youtube.com/watch?v=qQIbIGZNMNU",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Damian Świerczyński: „Modem analogowy i połączenie ppp z numerem 0202122 cześć II. Dial Up Internet analog modem.”",
+          "url": "https://www.youtube.com/watch?v=rAxPwt4VFro",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Render Film: „Sąd Najwyższy: architektura”",
+          "url": "https://www.youtube.com/watch?v=snxLKj5red0",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "beniu: „Onet Konekt komplikacja reklam 2002”",
+          "url": "https://www.youtube.com/watch?v=tQDrj_7tmrg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "ABC Science: „The World Wide Web Explained (1996) | Retro 90s internet”",
+          "url": "https://www.youtube.com/watch?v=tnB_Niw91Vc",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Hank's Garage: „Suprafax Modem 288 Overview”",
+          "url": "https://www.youtube.com/watch?v=u6DXZqLOc3U",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "rea-chan's alt account: „Telekomunikacja Polska Reklama (2004) PL”",
+          "url": "https://www.youtube.com/watch?v=updg1Gp-rBM",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "donczyk: „reklama gazetapl”",
+          "url": "https://www.youtube.com/watch?v=vg9z22dPlgg",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "zielony jamnik 1: „reklama automatycznej sekretarki Telekomunikacji Polskiej”",
+          "url": "https://www.youtube.com/watch?v=viNwU2k9x-M",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Computer Chronicles: „The Computer Chronicles: Internet (1995)”",
+          "url": "https://www.youtube.com/watch?v=wf6kVEN1lbk",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "AT&T Tech Channel: „AT&T Archives: The Step-By-Step Switch”",
+          "url": "https://www.youtube.com/watch?v=xZePwin92cI",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "The Hall of Advertising: „Polish Telecom: Easter (1999, Poland)”",
+          "url": "https://www.youtube.com/watch?v=z1jiZzSd0kY",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Łowiczak123: „Komunikat TP S.A.-Marzec 1998. Wydłużenie nr. telefonicznych.”",
+          "url": "https://www.youtube.com/watch?v=z1q0fwXH3aE",
+          "meta": "Materiał wideo · YouTube"
+        },
+        {
+          "title": "Akademia Miedzi: „Gmach Sądu Najwyższego w Warszawie: Miedź w Architekturze”",
+          "url": "https://www.youtube.com/watch?v=zhyWduMiSt8",
+          "meta": "Materiał wideo · YouTube"
+        }
+      ]
+    }
+  ]
+}

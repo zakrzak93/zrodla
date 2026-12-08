@@ -1,0 +1,92 @@
+{
+  "channel": "neo",
+  "slug": "mks-vir",
+  "title": "Chronił polskie komputery. Potem zaczęła się wojna o mks_vir",
+  "publishedAt": "2026-10-02",
+  "youtubeId": "BhoZWhPnbCw",
+  "summary": [
+    "Stworzony w 1987 roku przez Marka Sella i pisany w asemblerze mks_vir przez lata chronił komputery w polskich domach, szkołach i urzędach. Po śmierci twórcy bez testamentu w czerwcu 2004 roku wybuchł wieloletni spór o spadek i kody źródłowe między spadkobiercami, zarządem spółki MKS oraz programistami z nowo założonego ArcaBitu, zakończony upadłością MKS w 2010 roku i sprzedażą marki konkurentowi.",
+    "Poniżej znajduje się zestawienie artykułów branżowych, wspomnień eksperckich, materiałów prasowych oraz dokumentów rynkowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Publikacje branżowe i ekonomiczne o sporze MKS i ArcaBit",
+      "items": [
+        {
+          "title": "Virus Bulletin (czerwiec 2004, Aleksander Czarnowski): „Obituary: Marek Sell”",
+          "url": "https://virusbulletin.com/blog/2004/06/obituary-marek-sell/",
+          "note": "Wspomnienie eksperta ds. cyberbezpieczeństwa o karierze Marka Sella od matematyki na UAM i pracy w Mera System oraz Apeximie, pisaniu w asemblerze oraz udziale we wszystkich konferencjach Virus Bulletin."
+        },
+        {
+          "title": "Interia Biznes: „Wojna o najsłynniejszy program antywirusowy”",
+          "url": "https://biznes.interia.pl/gospodarka/news-wojna-o-najslynniejszy-program-antywirusowy,nId,3525654",
+          "note": "Szczegółowy opis konfliktu po śmierci Marka Sella: odejście programistów z Grzegorzem Michałkiem na czele, powstanie ArcaBitu kierowanego przez Iwonę Banaszak oraz zarzuty o przekazanie kodów źródłowych."
+        },
+        {
+          "title": "CRN Polska (wrzesień 2010): „MKS ogłosi upadłość”",
+          "url": "https://crn.pl/aktualnosci/mks-oglosi-upadlosc/",
+          "note": "Okoliczności ogłoszenia upadłości spółki MKS 24 września 2010 roku oraz stanowisko prezesa Mateusza Sella na temat sporów prawnych z lat 2004 do 2007."
+        },
+        {
+          "title": "Komputer Świat: „W którą stronę ucieka MKS? Co ze znanym producentem programu mks_vir?”",
+          "url": "https://www.komputerswiat.pl/nauka-i-technika/bezpieczenstwo/w-ktora-strone-ucieka-mks-co-ze-znanym-producentem-programu-mks_vir-mks-w-stanie/2n864t1",
+          "note": "Analiza kondycji spółki MKS po złożeniu wniosku o upadłość oraz konsekwencji dla użytkowników komercyjnego pakietu antywirusowego."
+        },
+        {
+          "title": "CRN Polska (maj 2012): „Prezes MKS nie odpuszcza Arcabitowi”",
+          "url": "https://crn.pl/aktualnosci/prezes-mks-nie-odpuszcza-arcabitowi/",
+          "note": "Kulisy sprzedaży marki mks_vir i domeny przez syndyka w listopadzie 2011 roku, zastrzeżenia Mateusza Sella co do przetargu oraz odpowiedź Grzegorza Michałka."
+        },
+        {
+          "title": "CRN Polska (2012 oraz 2018): „Jest już nowy mks_vir” i „mks_vir powrócił”",
+          "url": "https://crn.pl/aktualnosci/jest-juz-nowy-mks_vir/",
+          "note": "Wznowienie programu przez ArcaBit w kwietniu 2012 roku, wycofanie wersji w marcu 2014 roku oraz powrót marki pod hasłem „mks_vir znów nadaje” w nowej technologii."
+        },
+        {
+          "title": "Dziennik Gazeta Prawna: „Nowy mks_vir już jest”",
+          "url": "https://www.gazetaprawna.pl/biznes/artykuly/10664477,nowy-mks-vir-juz-jest.html",
+          "note": "Informacje o nowej architekturze i rynkowym powrocie historycznej polskiej marki antywirusowej w 2018 roku."
+        }
+      ]
+    },
+    {
+      "category": "Historia wirusów z lat 90. i kontekst rynkowy",
+      "items": [
+        {
+          "title": "Niebezpiecznik.pl: Historia polskich wirusów komputerowych oraz przegląd rozwiązań ochronnych",
+          "url": "https://niebezpiecznik.pl/post/microsoft-security-essentials-mse-2-0/",
+          "note": "Kontekst polskich realiów infekcji komputerowych, od wirusów dyskietkowych z lat 90. i leksykonu mks_vir po upowszechnienie darmowych programów pokroju Microsoft Security Essentials."
+        },
+        {
+          "title": "Dobreprogramy.pl: Karta programu Microsoft Security Essentials (premiera wrzesień 2009)",
+          "url": "https://www.dobreprogramy.pl/microsoft-security-essentials,program,windows,6628393482119297",
+          "note": "Wejście darmowego antywirusa Microsoftu 29 września 2009 roku obok darmowych wersji Avast, AVG i Avira, które zmieniło rynek płatnych licencji domowych."
+        },
+        {
+          "title": "Archiwum prasy komputerowej i gospodarczej („Puls Biznesu”, „Chip”, „PC World Komputer”, „Gazeta Wyborcza” z 4 marca 1992)",
+          "note": "List Iwonny Banaszak do „Pulsu Biznesu” (2006) i śledztwo w sprawie testów firmy Avet INS, relacja o panice wokół wirusa Michelangelo (1992) oraz płyty demonstracyjne mks_vir 6.0 z interfejsem Andrzeja Pągowskiego (1998)."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Zrzuty oprogramowania, nośniki archiwalne i materiały prasowe",
+      "items": [
+        {
+          "title": "Zrzuty ekranu historycznych wersji mks_vir dla systemu DOS (w tym leksykon wirusów z pokazami działania) oraz mks_vir 6.0 i mks_vir 2000 dla Windows",
+          "meta": "Archiwum oprogramowania"
+        },
+        {
+          "title": "Skany dyskietek instalacyjnych, pudełek i płyt dołączanych do miesięczników „PC World Komputer”, „Chip” oraz „PC Format”",
+          "meta": "Materiały kolekcjonerskie i prasa"
+        },
+        {
+          "title": "Archiwalne dokumenty rejestrowe z Monitora Sądowego i Gospodarczego (2010) oraz ogłoszenia prasowe z 2011 roku",
+          "meta": "Dokumenty archiwalne"
+        }
+      ]
+    }
+  ]
+}
