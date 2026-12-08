@@ -363,9 +363,10 @@ a {
 
 .featured-thumb {
   position: relative;
-  min-height: 100%;
+  width: 100%;
+  min-width: 0;
+  min-height: 320px;
   height: 100%;
-  aspect-ratio: 16 / 9;
   background: #000;
   overflow: hidden;
   border-right: 1px solid var(--rule-strong);
@@ -373,6 +374,8 @@ a {
 }
 
 .featured-thumb img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -385,6 +388,7 @@ a {
 }
 
 .featured-body {
+  min-width: 0;
   padding: 28px 30px;
   display: flex;
   flex-direction: column;
@@ -1144,6 +1148,9 @@ a.source-title:hover {
   .featured-thumb {
     border-right: 0;
     border-bottom: 1px solid var(--rule-strong);
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 16 / 9;
   }
   .episode-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
