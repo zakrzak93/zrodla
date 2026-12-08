@@ -29,7 +29,7 @@ CHANNELS: dict[str, dict[str, str]] = {
         "color": "#b8292b",
         "rgb": "184, 41, 43",
         "youtube": "https://www.youtube.com/@kurtynamuzyka",
-        "desc": "Książki, akta, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.",
+        "desc": "Podróż po tajemnicach i zakamarkach branży muzycznej. Historie, ciekawostki i kulisy największych przebojów oraz gwiazd. Miejsce, gdzie opada zasłona tajemnicy.",
     },
     "neo": {
         "code": "02 / NEO",
@@ -38,7 +38,7 @@ CHANNELS: dict[str, dict[str, str]] = {
         "color": "#117a56",
         "rgb": "17, 122, 86",
         "youtube": "https://www.youtube.com/@neostradamus2000",
-        "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus2000.",
+        "desc": "Wehikuł czasu dla wszystkich, u których dźwięk modemu, GG i logo Winampa wywołują nostalgię. Materiały o starych programach, cyfrowych mediach i nieoczywistych historiach technologii.",
     },
     "katastrofa": {
         "code": "03 / KAT",
@@ -47,7 +47,7 @@ CHANNELS: dict[str, dict[str, str]] = {
         "color": "#b86f06",
         "rgb": "184, 111, 6",
         "youtube": "https://www.youtube.com/@Przepis_Na_Katastrofe",
-        "desc": "Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.",
+        "desc": "Dlaczego mosty pękają, wieżowce drżą, a potężne konstrukcje obracają się w gruz? Analizy przyczyn, przebiegu i skutków najgłośniejszych katastrof budowlanych oraz inżynieryjnych.",
     },
 }
 
