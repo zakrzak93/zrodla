@@ -17,19 +17,19 @@ SITE_URL = "https://zrodla.nos.com.pl"
 CHANNELS: dict[str, dict[str, str]] = {
     "kurtyna": {
         "name": "Kurtyna",
-        "full_name": "Kurtyna: historie zza sceny",
+        "full_name": "Kurtyna - Historie zza sceny",
         "color": "#dc2626",
         "rgb": "220, 38, 38",
         "youtube": "https://www.youtube.com/@kurtynamuzyka",
-        "desc": "Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna.",
+        "desc": "Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.",
     },
     "neo": {
-        "name": "Neostradamus 2000",
-        "full_name": "Neostradamus 2000",
+        "name": "Neostradamus2000",
+        "full_name": "Neostradamus2000",
         "color": "#10b981",
         "rgb": "16, 185, 129",
         "youtube": "https://www.youtube.com/@neostradamus2000",
-        "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus 2000.",
+        "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus2000.",
     },
     "katastrofa": {
         "name": "Przepis Na Katastrofę",
@@ -151,7 +151,7 @@ def render_shell(
   </main>
   <footer class="footer">
     <span>Archiwum źródeł i bibliografii (zrodla.nos.com.pl)</span>
-    <span>Kurtyna, Neostradamus 2000 oraz Przepis Na Katastrofę</span>
+    <span>Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę</span>
   </footer>
 </body>
 </html>
@@ -203,7 +203,7 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
         filtered = episodes
         eyebrow = "Archiwum bibliografii"
         heading = "Źródła i materiały do odcinków"
-        subtitle = "Książki, archiwa, kroniki filmowe, raporty techniczne oraz sprostowania do materiałów z kanałów Kurtyna, Neostradamus 2000 i Przepis Na Katastrofę."
+        subtitle = "Książki, archiwa, kroniki filmowe, raporty techniczne oraz sprostowania do materiałów z kanałów Kurtyna - Historie zza sceny, Neostradamus2000 i Przepis Na Katastrofę."
         accent = "#dc2626"
         accent_rgb = "220, 38, 38"
         canonical_path = "/"
