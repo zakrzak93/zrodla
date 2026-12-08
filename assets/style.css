@@ -349,7 +349,7 @@ a {
 /* Najnowszy odcinek: Featured Spotlight */
 .featured-episode {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: 1.35fr 1fr;
   gap: 0;
   border: 1px solid var(--rule-strong);
   background: var(--surface);
@@ -365,17 +365,13 @@ a {
   position: relative;
   width: 100%;
   min-width: 0;
-  min-height: 320px;
-  height: 100%;
+  aspect-ratio: 16 / 9;
   background: #000;
   overflow: hidden;
   border-right: 1px solid var(--rule-strong);
-  align-self: stretch;
 }
 
 .featured-thumb img {
-  position: absolute;
-  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -389,44 +385,45 @@ a {
 
 .featured-body {
   min-width: 0;
-  padding: 28px 30px;
+  padding: 22px 26px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
 }
 
 .featured-kicker {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 10.5px;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  padding-bottom: 12px;
+  letter-spacing: 0.06em;
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
 }
 
 .featured-title {
   font-family: var(--font-display);
   font-weight: 700;
   font-variation-settings: "opsz" 48, "SOFT" 25;
-  font-size: clamp(24px, 2.6vw, 33px);
-  line-height: 1.12;
+  font-size: clamp(22px, 2.2vw, 29px);
+  line-height: 1.14;
   letter-spacing: -0.025em;
-  margin: 12px 0 12px;
+  margin: 12px 0 10px;
   color: var(--ink);
 }
 
 .featured-excerpt {
   margin: 0;
-  font-size: 14.5px;
+  font-size: 14px;
   color: var(--muted);
-  line-height: 1.58;
+  line-height: 1.54;
   display: -webkit-box;
-  -webkit-line-clamp: 4;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -436,10 +433,10 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding-top: 14px;
+  padding-top: 12px;
   border-top: 1px solid var(--rule);
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 11px;
 }
 
 .featured-cta {
