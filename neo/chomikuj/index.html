@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/chomikuj/">
   <meta property="og:image" content="https://i.ytimg.com/vi/0741S5DqCds/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/0741S5DqCds" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Chomik miał miliard plików. Co z niego zostało?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.09.28</strong></span>
-      <span>Źródła: <strong>9</strong></span>
-      <span>Montaż: <strong>3</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (9)</a>
-      <a href="#montaz">Montaż (3)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.09.28</strong></li>
+      <li><span>Źródła</span><strong>9</strong></li>
+      <li><span>Montaż</span><strong>3</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Orzecznictwo sądowe i raporty międzynarodowe (5)</a></li><li><a href="#src-2">Archiwalna prasa, dochodzenia i dane rynkowe (4)</a></li><li><a href="#montaz">Materiały montażowe (3)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/0741S5DqCds" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/0741S5DqCds" title="Chomik miał miliard plików. Co z niego zostało?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Założony w 2006 roku za około 700 złotych przez braci Mariusza i Piotra Truszkowskich serwis Chomikuj.pl zaczynał jako studencki dysk do wymiany notatek, by dzień po zamknięciu Megaupload przekroczyć miliard plików. Podczas gdy użytkownik z Olsztyna musiał zapłacić 3500 złotych za udostępniony w folderze podręcznik do włoskiego, piętnaście wydawnictw procesowało się ze spółkami stojącymi za portalem od 2012 roku na Cyprze i w Belize, a sprawa w 2024 roku wróciła do ponownego rozpoznania.</p><p>Poniżej znajduje się zestawienie orzeczeń sądowych, raportów międzynarodowych oraz publikacji prasowych i branżowych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Orzecznictwo sądowe i raporty międzynarodowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://zapa.org.pl/aktualnosci/korzystny-wyrok-sadu-najwyzszego-w-sprawie-chomikuj-pl" target="_blank" rel="noopener noreferrer">Wyrok Sądu Najwyższego z dnia 27 maja 2022 roku (sygn. akt II CSKP 3/22) w sprawie Stowarzyszenia Filmowców Polskich przeciwko Chomikuj.pl</a><span class="source-note">Prawomocne oddalenie skargi kasacyjnej w procesie o filmy „Katyń”, „Wenecja” i „Dzień świra”. SN uznał, że płatny model transferu i system punktów wyraźnie stymulują naruszenia praw autorskich.</span></div><a class="source-domain" href="https://zapa.org.pl/aktualnosci/korzystny-wyrok-sadu-najwyzszego-w-sprawie-chomikuj-pl" target="_blank" rel="noopener noreferrer">zapa.org.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://winski.pl/aktualnosci/wazny-wyrok-sadu-najwyzszego-w-sprawie-portali-oferujacych-hosting-plikow/" target="_blank" rel="noopener noreferrer">Kancelaria Wiński: Omówienie wyroku Sądu Najwyższego II CSKP 3/22</a><span class="source-note">Analiza argumentacji Sądu Najwyższego w sprawie braku statusu biernego pośrednika oraz obowiązku wyłapywania kolejnych kopii filmów objętych pozwem.</span></div><a class="source-domain" href="https://winski.pl/aktualnosci/wazny-wyrok-sadu-najwyzszego-w-sprawie-portali-oferujacych-hosting-plikow/" target="_blank" rel="noopener noreferrer">winski.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.pik.org.pl/upload/files/FS%20File%20Solutions%20v%20PIK%20wyrok%20SA%20z%20uzasadnieniem.pdf" target="_blank" rel="noopener noreferrer">Polska Izba Książki: Wyrok Sądu Apelacyjnego w Warszawie w sprawie FS File Solutions Limited przeciwko PIK</a><span class="source-note">Oryginalny dokument PDF potwierdzający oddalenie pozwu cypryjskiej spółki prowadzącej Chomikuj.pl przeciwko Polskiej Izbie Książki za nazwanie serwisu pirackim.</span></div><a class="source-domain" href="https://www.pik.org.pl/upload/files/FS%20File%20Solutions%20v%20PIK%20wyrok%20SA%20z%20uzasadnieniem.pdf" target="_blank" rel="noopener noreferrer">pik.org.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.prawo.pl/prawo/chomikujpl-vs-wydawcy-ksiazek-wolters-kluwer,529768.html" target="_blank" rel="noopener noreferrer">Prawo.pl (2023 i 2024): Proces piętnastu wydawnictw przeciwko operatorom Chomikuj.pl</a><span class="source-note">Historia pozwu złożonego 15 listopada 2012 roku, oddalenia go w kwietniu 2023 roku ze względu na przeniesienie serwisu z cypryjskiej spółki do Kelo Corporation w Belize oraz uchylenia wyroku przez sąd apelacyjny w 2024 roku.</span></div><a class="source-domain" href="https://www.prawo.pl/prawo/chomikujpl-vs-wydawcy-ksiazek-wolters-kluwer,529768.html" target="_blank" rel="noopener noreferrer">prawo.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://ustr.gov/sites/default/files/IssueAreas/IP/2021%20Notorious%20Markets%20List.pdf" target="_blank" rel="noopener noreferrer">Office of the United States Trade Representative (USTR): Review of Notorious Markets (2019 oraz 2021)</a><span class="source-note">Oficjalne raporty rządu USA umieszczające Chomikuj.pl wśród światowych rynków naruszających prawa autorskie, opisujące system punktów, nieustaloną lokalizację serwerów oraz późniejsze zdjęcie serwisu z listy po zapowiedzi kasowania niepobieranych plików.</span></div><a class="source-domain" href="https://ustr.gov/sites/default/files/IssueAreas/IP/2021%20Notorious%20Markets%20List.pdf" target="_blank" rel="noopener noreferrer">ustr.gov ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwalna prasa, dochodzenia i dane rynkowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.wirtualnemedia.pl/serwis-chomikuj-pl-scigany-przez-organizacje-riaa-zablokowalismy-dostep-do-plikow-dlaczego,7171053033006721a" target="_blank" rel="noopener noreferrer">Wirtualne Media (2019): „Serwis Chomikuj.pl ścigany przez organizację RIAA”</a><span class="source-note">Wystąpienie amerykańskiego stowarzyszenia RIAA o nakaz sądowy wobec firmy Cloudflare w celu ujawnienia nazwisk, adresów i danych płatniczych właścicieli Chomikuj.pl.</span></div><a class="source-domain" href="https://www.wirtualnemedia.pl/serwis-chomikuj-pl-scigany-przez-organizacje-riaa-zablokowalismy-dostep-do-plikow-dlaczego,7171053033006721a" target="_blank" rel="noopener noreferrer">wirtualnemedia.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://torrentfreak.com/riaa-targets-large-polish-file-hosting-site-chomikuj-190622/" target="_blank" rel="noopener noreferrer">TorrentFreak (22 czerwca 2019): „RIAA Targets Large Polish File Hosting Site Chomikuj”</a><span class="source-note">Szczegóły wniosku RIAA w Stanach Zjednoczonych oraz statystyki zgłoszeń naruszeń praw autorskich kierowanych do wyszukiwarek.</span></div><a class="source-domain" href="https://torrentfreak.com/riaa-targets-large-polish-file-hosting-site-chomikuj-190622/" target="_blank" rel="noopener noreferrer">torrentfreak.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://cdaction.pl/newsy/zapadl-wyrok-w-sprawie-serwisu-chomikuj-pl/" target="_blank" rel="noopener noreferrer">CD Action: Wyrok Sądu Najwyższego w sprawie filmów na Chomikuj.pl</a><span class="source-note">Podsumowanie przełomowego rozstrzygnięcia kończącego spór Stowarzyszenia Filmowców Polskich oraz zasad usuwania kont naruszających prawa.</span></div><a class="source-domain" href="https://cdaction.pl/newsy/zapadl-wyrok-w-sprawie-serwisu-chomikuj-pl/" target="_blank" rel="noopener noreferrer">cdaction.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><span class="source-title">Relacje prasowe i blogowe (2012 do 2022): Sprawy użytkowników z Olsztyna i Gorzowa Wielkopolskiego, dane Megapanel oraz publikacje Polityki, Dziennik.pl i Spider&#x27;s Web</span><span class="source-note">Wyrok Sądu Rejonowego w Olsztynie z listopada 2014 roku (3500 zł dla wydawnictwa Longpress za podręcznik „Italiano Metodo Diretto”), sprawa z Gorzowa, przekroczenie miliarda plików 20 stycznia 2012 roku dzień po zamknięciu Megaupload oraz odpływ użytkowników po wejściu Spotify i Netfliksa.</span></div></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Założony w 2006 roku za około 700 złotych przez braci Mariusza i Piotra Truszkowskich serwis Chomikuj.pl zaczynał jako studencki dysk do wymiany notatek, by dzień po zamknięciu Megaupload przekroczyć miliard plików. Podczas gdy użytkownik z Olsztyna musiał zapłacić 3500 złotych za udostępniony w folderze podręcznik do włoskiego, piętnaście wydawnictw procesowało się ze spółkami stojącymi za portalem od 2012 roku na Cyprze i w Belize, a sprawa w 2024 roku wróciła do ponownego rozpoznania.</p><p>Poniżej znajduje się zestawienie orzeczeń sądowych, raportów międzynarodowych oraz publikacji prasowych i branżowych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Orzecznictwo sądowe i raporty międzynarodowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://zapa.org.pl/aktualnosci/korzystny-wyrok-sadu-najwyzszego-w-sprawie-chomikuj-pl" target="_blank" rel="noopener noreferrer">Wyrok Sądu Najwyższego z dnia 27 maja 2022 roku (sygn. akt II CSKP 3/22) w sprawie Stowarzyszenia Filmowców Polskich przeciwko Chomikuj.pl</a><span class="source-note">Prawomocne oddalenie skargi kasacyjnej w procesie o filmy „Katyń”, „Wenecja” i „Dzień świra”. SN uznał, że płatny model transferu i system punktów wyraźnie stymulują naruszenia praw autorskich.</span></div><a class="source-domain" href="https://zapa.org.pl/aktualnosci/korzystny-wyrok-sadu-najwyzszego-w-sprawie-chomikuj-pl" target="_blank" rel="noopener noreferrer">zapa.org.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://winski.pl/aktualnosci/wazny-wyrok-sadu-najwyzszego-w-sprawie-portali-oferujacych-hosting-plikow/" target="_blank" rel="noopener noreferrer">Kancelaria Wiński: Omówienie wyroku Sądu Najwyższego II CSKP 3/22</a><span class="source-note">Analiza argumentacji Sądu Najwyższego w sprawie braku statusu biernego pośrednika oraz obowiązku wyłapywania kolejnych kopii filmów objętych pozwem.</span></div><a class="source-domain" href="https://winski.pl/aktualnosci/wazny-wyrok-sadu-najwyzszego-w-sprawie-portali-oferujacych-hosting-plikow/" target="_blank" rel="noopener noreferrer">winski.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.pik.org.pl/upload/files/FS%20File%20Solutions%20v%20PIK%20wyrok%20SA%20z%20uzasadnieniem.pdf" target="_blank" rel="noopener noreferrer">Polska Izba Książki: Wyrok Sądu Apelacyjnego w Warszawie w sprawie FS File Solutions Limited przeciwko PIK</a><span class="source-note">Oryginalny dokument PDF potwierdzający oddalenie pozwu cypryjskiej spółki prowadzącej Chomikuj.pl przeciwko Polskiej Izbie Książki za nazwanie serwisu pirackim.</span></div><a class="source-domain" href="https://www.pik.org.pl/upload/files/FS%20File%20Solutions%20v%20PIK%20wyrok%20SA%20z%20uzasadnieniem.pdf" target="_blank" rel="noopener noreferrer">pik.org.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.prawo.pl/prawo/chomikujpl-vs-wydawcy-ksiazek-wolters-kluwer,529768.html" target="_blank" rel="noopener noreferrer">Prawo.pl (2023 i 2024): Proces piętnastu wydawnictw przeciwko operatorom Chomikuj.pl</a><span class="source-note">Historia pozwu złożonego 15 listopada 2012 roku, oddalenia go w kwietniu 2023 roku ze względu na przeniesienie serwisu z cypryjskiej spółki do Kelo Corporation w Belize oraz uchylenia wyroku przez sąd apelacyjny w 2024 roku.</span></div><a class="source-domain" href="https://www.prawo.pl/prawo/chomikujpl-vs-wydawcy-ksiazek-wolters-kluwer,529768.html" target="_blank" rel="noopener noreferrer">prawo.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://ustr.gov/sites/default/files/IssueAreas/IP/2021%20Notorious%20Markets%20List.pdf" target="_blank" rel="noopener noreferrer">Office of the United States Trade Representative (USTR): Review of Notorious Markets (2019 oraz 2021)</a><span class="source-note">Oficjalne raporty rządu USA umieszczające Chomikuj.pl wśród światowych rynków naruszających prawa autorskie, opisujące system punktów, nieustaloną lokalizację serwerów oraz późniejsze zdjęcie serwisu z listy po zapowiedzi kasowania niepobieranych plików.</span></div><a class="source-domain" href="https://ustr.gov/sites/default/files/IssueAreas/IP/2021%20Notorious%20Markets%20List.pdf" target="_blank" rel="noopener noreferrer">ustr.gov ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwalna prasa, dochodzenia i dane rynkowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.wirtualnemedia.pl/serwis-chomikuj-pl-scigany-przez-organizacje-riaa-zablokowalismy-dostep-do-plikow-dlaczego,7171053033006721a" target="_blank" rel="noopener noreferrer">Wirtualne Media (2019): „Serwis Chomikuj.pl ścigany przez organizację RIAA”</a><span class="source-note">Wystąpienie amerykańskiego stowarzyszenia RIAA o nakaz sądowy wobec firmy Cloudflare w celu ujawnienia nazwisk, adresów i danych płatniczych właścicieli Chomikuj.pl.</span></div><a class="source-domain" href="https://www.wirtualnemedia.pl/serwis-chomikuj-pl-scigany-przez-organizacje-riaa-zablokowalismy-dostep-do-plikow-dlaczego,7171053033006721a" target="_blank" rel="noopener noreferrer">wirtualnemedia.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://torrentfreak.com/riaa-targets-large-polish-file-hosting-site-chomikuj-190622/" target="_blank" rel="noopener noreferrer">TorrentFreak (22 czerwca 2019): „RIAA Targets Large Polish File Hosting Site Chomikuj”</a><span class="source-note">Szczegóły wniosku RIAA w Stanach Zjednoczonych oraz statystyki zgłoszeń naruszeń praw autorskich kierowanych do wyszukiwarek.</span></div><a class="source-domain" href="https://torrentfreak.com/riaa-targets-large-polish-file-hosting-site-chomikuj-190622/" target="_blank" rel="noopener noreferrer">torrentfreak.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://cdaction.pl/newsy/zapadl-wyrok-w-sprawie-serwisu-chomikuj-pl/" target="_blank" rel="noopener noreferrer">CD Action: Wyrok Sądu Najwyższego w sprawie filmów na Chomikuj.pl</a><span class="source-note">Podsumowanie przełomowego rozstrzygnięcia kończącego spór Stowarzyszenia Filmowców Polskich oraz zasad usuwania kont naruszających prawa.</span></div><a class="source-domain" href="https://cdaction.pl/newsy/zapadl-wyrok-w-sprawie-serwisu-chomikuj-pl/" target="_blank" rel="noopener noreferrer">cdaction.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><span class="source-title">Relacje prasowe i blogowe (2012 do 2022): Sprawy użytkowników z Olsztyna i Gorzowa Wielkopolskiego, dane Megapanel oraz publikacje Polityki, Dziennik.pl i Spider&#x27;s Web</span><span class="source-note">Wyrok Sądu Rejonowego w Olsztynie z listopada 2014 roku (3500 zł dla wydawnictwa Longpress za podręcznik „Italiano Metodo Diretto”), sprawa z Gorzowa, przekroczenie miliarda plików 20 stycznia 2012 roku dzień po zamknięciu Megaupload oraz odpływ użytkowników po wejściu Spotify i Netfliksa.</span></div></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">3 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/kool-and-the-gang/">
   <meta property="og:image" content="https://i.ytimg.com/vi/dcBu7g7TUs0/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#d9383a">Kurtyna - Historie zza sceny</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/dcBu7g7TUs0" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b8292b">Kurtyna - Historie zza sceny</span>
   </div>
   <h1>Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.09.08</strong></span>
-      <span>Źródła: <strong>11</strong></span>
-      <span>Montaż: <strong>9</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (11)</a>
-      <a href="#montaz">Montaż (9)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.09.08</strong></li>
+      <li><span>Źródła</span><strong>11</strong></li>
+      <li><span>Montaż</span><strong>9</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Książki, biografie i wywiady (3)</a></li><li><a href="#src-2">Archiwa, instytucje i bazy źródłowe (5)</a></li><li><a href="#src-3">Artykuły i relacje prasowe (3)</a></li><li><a href="#montaz">Materiały montażowe (9)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/dcBu7g7TUs0" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/dcBu7g7TUs0" title="Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>W 1964 roku siedmiu kolegów z Jersey City założyło instrumentalny zespół funkowy, który przez pierwszą dekadę działalności nie miał stałego frontmana. Dopiero zaproszenie wokalisty Jamesa „J.T.” Taylora oraz brazylijskiego producenta Eumira Deodato zmieniło brzmienie Kool &amp; the Gang i przyniosło im światowe przeboje z „Celebration” na czele, zanim po dziewięciu latach wspólnego sukcesu doszło do głośnego rozstania.</p><p>Poniżej znajduje się zestawienie książek, wywiadów, archiwów oraz materiałów wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Książki, biografie i wywiady</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.goodreads.com/en/book/show/62997438-too-hot" target="_blank" rel="noopener noreferrer">George Brown, „Too Hot: Kool &amp; the Gang and Me” (2023)</a><span class="source-note">Wspomnienia współzałożyciela i perkusisty zespołu, opisujące sześć dekad historii grupy, relacje między muzykami oraz kulisy tras koncertowych.</span></div><a class="source-domain" href="https://www.goodreads.com/en/book/show/62997438-too-hot" target="_blank" rel="noopener noreferrer">goodreads.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://soultracks.com/story-george-brown-kool-gang-book/" target="_blank" rel="noopener noreferrer">SoulTracks: „Drummer George Brown reveals the &quot;Too Hot&quot; story of Kool &amp; the Gang in new book”</a><span class="source-note">Omówienie autobiografii George’a Browna, początków siedmiu muzyków z Jersey City oraz przełomu brzmieniowego pod koniec lat siedemdziesiątych.</span></div><a class="source-domain" href="https://soultracks.com/story-george-brown-kool-gang-book/" target="_blank" rel="noopener noreferrer">soultracks.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://digital.abcaudio.com/news/kool-gangs-robert-kool-bell-talks-rock-hall-induction-performance" target="_blank" rel="noopener noreferrer">ABC Audio: „Kool &amp; the Gang&#x27;s Robert &#x27;Kool&#x27; Bell talks Rock Hall induction and performance”</a><span class="source-note">Rozmowa z basistą i współzałożycielem zespołu Robertem „Koolem” Bellem o wprowadzeniu do Rock &amp; Roll Hall of Fame w 2024 roku oraz wspólnym występie z Jamesem „J.T.” Taylorem.</span></div><a class="source-domain" href="https://digital.abcaudio.com/news/kool-gangs-robert-kool-bell-talks-rock-hall-induction-performance" target="_blank" rel="noopener noreferrer">digital.abcaudio.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa, instytucje i bazy źródłowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://rockhall.com/inductees/kool-and-the-gang/" target="_blank" rel="noopener noreferrer">Rock &amp; Roll Hall of Fame: Profil zespołu Kool &amp; the Gang (Class of 2024)</a><span class="source-note">Oficjalna nota biograficzna z okazji włączenia grupy do Galerii Sław w 2024 roku, dokumentująca jej drogę od scen Wschodniego Wybrzeża do statusu jednego z najczęściej samplowanych zespołów w historii.</span></div><a class="source-domain" href="https://rockhall.com/inductees/kool-and-the-gang/" target="_blank" rel="noopener noreferrer">rockhall.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2020/" target="_blank" rel="noopener noreferrer">Library of Congress (National Recording Registry): Zestawienie nagrań wpisanych w 2020 roku</a><span class="source-note">Oficjalny rejestr Biblioteki Kongresu Stanów Zjednoczonych, do którego włączono singiel „Celebration” za jego szczególne znaczenie kulturowe i historyczne.</span></div><a class="source-domain" href="https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2020/" target="_blank" rel="noopener noreferrer">loc.gov ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.grammy.com/awards/hall-of-fame-award/" target="_blank" rel="noopener noreferrer">Recording Academy (GRAMMY.com): „GRAMMY Hall of Fame Award”</a><span class="source-note">Oficjalna baza nagrań wyróżnionych w Grammy Hall of Fame, do której utwór „Celebration” został wprowadzony w 2016 roku.</span></div><a class="source-domain" href="https://www.grammy.com/awards/hall-of-fame-award/" target="_blank" rel="noopener noreferrer">grammy.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.koolandthegang.com/music/celebrate/" target="_blank" rel="noopener noreferrer">Oficjalna strona Kool &amp; the Gang: „Celebrate!” (1980)</a><span class="source-note">Karta katalogowa albumu „Celebrate!”, zawierająca informacje o wynikach na listach przebojów oraz certyfikacie platynowej płyty.</span></div><a class="source-domain" href="https://www.koolandthegang.com/music/celebrate/" target="_blank" rel="noopener noreferrer">koolandthegang.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.koolandthegang.com/samples/" target="_blank" rel="noopener noreferrer">Oficjalna strona Kool &amp; the Gang: Archiwum „Samples”</a><span class="source-note">Przegląd najsłynniejszych wykorzystań sampli z nagrań grupy w twórczości takich artystów jak Beastie Boys, Madonna, Public Enemy, Nas czy DJ Jazzy Jeff &amp; The Fresh Prince.</span></div><a class="source-domain" href="https://www.koolandthegang.com/samples/" target="_blank" rel="noopener noreferrer">koolandthegang.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2020/sep/11/ronald-bell-obituary" target="_blank" rel="noopener noreferrer">The Guardian: „Ronald Bell obituary” (11 września 2020)</a><span class="source-note">Wspomnienie pośmiertne współzałożyciela i saksofonisty Ronalda Bella (Khalisa Bayyana), przypominające między innymi inspirację wersetami Koranu przy tworzeniu „Celebration”.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2020/sep/11/ronald-bell-obituary" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://www.goldminemag.com/columns/fabulous-flip-sides/rock-roll-hall-of-fame-inductees-kool-the-gang-george-brown-solo-album-more/" target="_blank" rel="noopener noreferrer">Goldmine Magazine: „Rock &amp; Roll Hall of Fame inductees Kool &amp; the Gang, George Brown solo album and more”</a><span class="source-note">Podsumowanie dorobku zespołu w kontekście włączenia do Rock &amp; Roll Hall of Fame oraz późniejszych wydawnictw muzyków.</span></div><a class="source-domain" href="https://www.goldminemag.com/columns/fabulous-flip-sides/rock-roll-hall-of-fame-inductees-kool-the-gang-george-brown-solo-album-more/" target="_blank" rel="noopener noreferrer">goldminemag.com ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><a class="source-title" href="https://www.space.com/12266-final-space-shuttle-wakeup-songs-astronaut-rock.html" target="_blank" rel="noopener noreferrer">Space.com: „Final Space Shuttle Astronauts Wake Up to Classic Rock”</a><span class="source-note">Relacja z finałowej misji wahadłowca Atlantis w lipcu 2011 roku, podczas której utwór „Celebration” posłużył jako muzyczna pobudka dla astronautki Sandy Magnus.</span></div><a class="source-domain" href="https://www.space.com/12266-final-space-shuttle-wakeup-songs-astronaut-rock.html" target="_blank" rel="noopener noreferrer">space.com ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>W 1964 roku siedmiu kolegów z Jersey City założyło instrumentalny zespół funkowy, który przez pierwszą dekadę działalności nie miał stałego frontmana. Dopiero zaproszenie wokalisty Jamesa „J.T.” Taylora oraz brazylijskiego producenta Eumira Deodato zmieniło brzmienie Kool &amp; the Gang i przyniosło im światowe przeboje z „Celebration” na czele, zanim po dziewięciu latach wspólnego sukcesu doszło do głośnego rozstania.</p><p>Poniżej znajduje się zestawienie książek, wywiadów, archiwów oraz materiałów wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Książki, biografie i wywiady</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.goodreads.com/en/book/show/62997438-too-hot" target="_blank" rel="noopener noreferrer">George Brown, „Too Hot: Kool &amp; the Gang and Me” (2023)</a><span class="source-note">Wspomnienia współzałożyciela i perkusisty zespołu, opisujące sześć dekad historii grupy, relacje między muzykami oraz kulisy tras koncertowych.</span></div><a class="source-domain" href="https://www.goodreads.com/en/book/show/62997438-too-hot" target="_blank" rel="noopener noreferrer">goodreads.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://soultracks.com/story-george-brown-kool-gang-book/" target="_blank" rel="noopener noreferrer">SoulTracks: „Drummer George Brown reveals the &quot;Too Hot&quot; story of Kool &amp; the Gang in new book”</a><span class="source-note">Omówienie autobiografii George’a Browna, początków siedmiu muzyków z Jersey City oraz przełomu brzmieniowego pod koniec lat siedemdziesiątych.</span></div><a class="source-domain" href="https://soultracks.com/story-george-brown-kool-gang-book/" target="_blank" rel="noopener noreferrer">soultracks.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://digital.abcaudio.com/news/kool-gangs-robert-kool-bell-talks-rock-hall-induction-performance" target="_blank" rel="noopener noreferrer">ABC Audio: „Kool &amp; the Gang&#x27;s Robert &#x27;Kool&#x27; Bell talks Rock Hall induction and performance”</a><span class="source-note">Rozmowa z basistą i współzałożycielem zespołu Robertem „Koolem” Bellem o wprowadzeniu do Rock &amp; Roll Hall of Fame w 2024 roku oraz wspólnym występie z Jamesem „J.T.” Taylorem.</span></div><a class="source-domain" href="https://digital.abcaudio.com/news/kool-gangs-robert-kool-bell-talks-rock-hall-induction-performance" target="_blank" rel="noopener noreferrer">digital.abcaudio.com ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwa, instytucje i bazy źródłowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://rockhall.com/inductees/kool-and-the-gang/" target="_blank" rel="noopener noreferrer">Rock &amp; Roll Hall of Fame: Profil zespołu Kool &amp; the Gang (Class of 2024)</a><span class="source-note">Oficjalna nota biograficzna z okazji włączenia grupy do Galerii Sław w 2024 roku, dokumentująca jej drogę od scen Wschodniego Wybrzeża do statusu jednego z najczęściej samplowanych zespołów w historii.</span></div><a class="source-domain" href="https://rockhall.com/inductees/kool-and-the-gang/" target="_blank" rel="noopener noreferrer">rockhall.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2020/" target="_blank" rel="noopener noreferrer">Library of Congress (National Recording Registry): Zestawienie nagrań wpisanych w 2020 roku</a><span class="source-note">Oficjalny rejestr Biblioteki Kongresu Stanów Zjednoczonych, do którego włączono singiel „Celebration” za jego szczególne znaczenie kulturowe i historyczne.</span></div><a class="source-domain" href="https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2020/" target="_blank" rel="noopener noreferrer">loc.gov ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.grammy.com/awards/hall-of-fame-award/" target="_blank" rel="noopener noreferrer">Recording Academy (GRAMMY.com): „GRAMMY Hall of Fame Award”</a><span class="source-note">Oficjalna baza nagrań wyróżnionych w Grammy Hall of Fame, do której utwór „Celebration” został wprowadzony w 2016 roku.</span></div><a class="source-domain" href="https://www.grammy.com/awards/hall-of-fame-award/" target="_blank" rel="noopener noreferrer">grammy.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.koolandthegang.com/music/celebrate/" target="_blank" rel="noopener noreferrer">Oficjalna strona Kool &amp; the Gang: „Celebrate!” (1980)</a><span class="source-note">Karta katalogowa albumu „Celebrate!”, zawierająca informacje o wynikach na listach przebojów oraz certyfikacie platynowej płyty.</span></div><a class="source-domain" href="https://www.koolandthegang.com/music/celebrate/" target="_blank" rel="noopener noreferrer">koolandthegang.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.koolandthegang.com/samples/" target="_blank" rel="noopener noreferrer">Oficjalna strona Kool &amp; the Gang: Archiwum „Samples”</a><span class="source-note">Przegląd najsłynniejszych wykorzystań sampli z nagrań grupy w twórczości takich artystów jak Beastie Boys, Madonna, Public Enemy, Nas czy DJ Jazzy Jeff &amp; The Fresh Prince.</span></div><a class="source-domain" href="https://www.koolandthegang.com/samples/" target="_blank" rel="noopener noreferrer">koolandthegang.com ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2020/sep/11/ronald-bell-obituary" target="_blank" rel="noopener noreferrer">The Guardian: „Ronald Bell obituary” (11 września 2020)</a><span class="source-note">Wspomnienie pośmiertne współzałożyciela i saksofonisty Ronalda Bella (Khalisa Bayyana), przypominające między innymi inspirację wersetami Koranu przy tworzeniu „Celebration”.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2020/sep/11/ronald-bell-obituary" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://www.goldminemag.com/columns/fabulous-flip-sides/rock-roll-hall-of-fame-inductees-kool-the-gang-george-brown-solo-album-more/" target="_blank" rel="noopener noreferrer">Goldmine Magazine: „Rock &amp; Roll Hall of Fame inductees Kool &amp; the Gang, George Brown solo album and more”</a><span class="source-note">Podsumowanie dorobku zespołu w kontekście włączenia do Rock &amp; Roll Hall of Fame oraz późniejszych wydawnictw muzyków.</span></div><a class="source-domain" href="https://www.goldminemag.com/columns/fabulous-flip-sides/rock-roll-hall-of-fame-inductees-kool-the-gang-george-brown-solo-album-more/" target="_blank" rel="noopener noreferrer">goldminemag.com ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><a class="source-title" href="https://www.space.com/12266-final-space-shuttle-wakeup-songs-astronaut-rock.html" target="_blank" rel="noopener noreferrer">Space.com: „Final Space Shuttle Astronauts Wake Up to Classic Rock”</a><span class="source-note">Relacja z finałowej misji wahadłowca Atlantis w lipcu 2011 roku, podczas której utwór „Celebration” posłużył jako muzyczna pobudka dla astronautki Sandy Magnus.</span></div><a class="source-domain" href="https://www.space.com/12266-final-space-shuttle-wakeup-songs-astronaut-rock.html" target="_blank" rel="noopener noreferrer">space.com ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">9 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

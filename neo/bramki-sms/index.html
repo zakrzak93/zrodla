@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/bramki-sms/">
   <meta property="og:image" content="https://i.ytimg.com/vi/-JiuMHFp4oc/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/-JiuMHFp4oc" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Darmowe SMS-y z internetu. Kto naprawdę za nie płacił?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.16</strong></span>
-      <span>Źródła: <strong>8</strong></span>
-      <span>Montaż: <strong>3</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (8)</a>
-      <a href="#montaz">Montaż (3)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.16</strong></li>
+      <li><span>Źródła</span><strong>8</strong></li>
+      <li><span>Montaż</span><strong>3</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Historia polskiego internetu i powstanie SMS Express (4)</a></li><li><a href="#src-2">Model biznesowy operatorów i wygaszenie bramek (4)</a></li><li><a href="#montaz">Materiały montażowe (3)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/-JiuMHFp4oc" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/-JiuMHFp4oc" title="Darmowe SMS-y z internetu. Kto naprawdę za nie płacił?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>W pierwszej dekadzie po 2000 roku darmowe bramki SMS pozwalały wysyłać wiadomości z komputera na telefony w sieciach Era, Idea i Plus bez ponoszenia opłat przez nadawcę. Operatorzy oraz portale pokrywali koszty poprzez doklejanie reklam do treści wiadomości, płatne odpowiedzi odbiorców, dzienne limity oraz kody z obrazka, a z projektu internetowej bramki SMS Express autorstwa Łukasza Foltyna wyrosło kultowe Gadu Gadu. Bramki przetrwały aż do przełomu lat 2019 i 2020, kiedy zostały wyłączone po upowszechnieniu się taryf bez limitu oraz komunikatorów mobilnych.</p><p>Poniżej znajduje się zestawienie opracowań branżowych, artykułów technologicznych oraz danych statystycznych dotyczących historii internetowych bramek SMS w Polsce.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">8 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Historia polskiego internetu i powstanie SMS Express</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://pl.wikipedia.org/wiki/%C5%81ukasz_Foltyn" target="_blank" rel="noopener noreferrer">Wikipedia: „Łukasz Foltyn”</a><span class="source-note">Biografia twórcy projektu SMS Express działającego od 1999 roku do obsługi bramek sieci Era, Idea oraz Plus, na bazie którego w sierpniu 2000 roku powstał komunikator Gadu Gadu.</span></div><a class="source-domain" href="https://pl.wikipedia.org/wiki/%C5%81ukasz_Foltyn" target="_blank" rel="noopener noreferrer">pl.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.onet.pl/styl-zycia/wydawnictwo-sqn/zanim-zawladnely-nami-social-media-historia-gadu-gadu/xb6lgv3,0666d3f1" target="_blank" rel="noopener noreferrer">Onet / Wydawnictwo SQN: „Zanim zawładnęły nami social media. Historia Gadu Gadu”</a><span class="source-note">Opis początków internetowej bramki SMS Express, gromadzenia bazy numerów telefonów i użytkowników oraz przekształcenia projektu w spółkę Gadu Gadu S.A.</span></div><a class="source-domain" href="https://www.onet.pl/styl-zycia/wydawnictwo-sqn/zanim-zawladnely-nami-social-media-historia-gadu-gadu/xb6lgv3,0666d3f1" target="_blank" rel="noopener noreferrer">onet.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.smsapi.pl/blog/press-release/historia-sms-ma-juz-31-lat/" target="_blank" rel="noopener noreferrer">SMSAPI (2023): „Historia SMS ma już 31 lat”</a><span class="source-note">Przegląd rozwoju rynku wiadomości tekstowych w Polsce, kosztów SMS w ofertach z przełomu wieków oraz roli internetowych bramek i komunikatora GG.</span></div><a class="source-domain" href="https://www.smsapi.pl/blog/press-release/historia-sms-ma-juz-31-lat/" target="_blank" rel="noopener noreferrer">smsapi.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://smsplanet.pl/blog/historia-sms-a/" target="_blank" rel="noopener noreferrer">SMSPlanet: „Historia SMS”</a><span class="source-note">Zestawienie cenników wiadomości SMS w dawnych taryfach na kartę i abonamentach oraz przyczyn popularności darmowych bramek webowych.</span></div><a class="source-domain" href="https://smsplanet.pl/blog/historia-sms-a/" target="_blank" rel="noopener noreferrer">smsplanet.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Model biznesowy operatorów i wygaszenie bramek</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.wirtualnemedia.pl/orange-polska-i-plus-koniec-internetowe-bramki-sms-to-decyzja-biznesowa,7170764450449537a" target="_blank" rel="noopener noreferrer">Wirtualnemedia.pl (2020): „Orange Polska i Plus: koniec internetowych bramek SMS to decyzja biznesowa”</a><span class="source-note">Oficjalne stanowiska operatorów z przełomu stycznia i lutego 2020 roku tłumaczące zamknięcie wieloletnich bramek SMS po wyłączeniu podobnej usługi przez Play w 2019 roku.</span></div><a class="source-domain" href="https://www.wirtualnemedia.pl/orange-polska-i-plus-koniec-internetowe-bramki-sms-to-decyzja-biznesowa,7170764450449537a" target="_blank" rel="noopener noreferrer">wirtualnemedia.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://whatnext.pl/orange-zamyka-bramke-sms-statystyki/" target="_blank" rel="noopener noreferrer">WhatNext.pl (2020): „Orange zamyka bramkę SMS. Zobacz imponujące statystyki sprzed lat”</a><span class="source-note">Dane liczbowe z bramki Idei i Orange: blisko 2,5 miliona wysłanych wiadomości w rekordową Wigilię oraz dziesiątki milionów SMS miesięcznie w latach świetności wobec spadku do kilkuset tysięcy w 2019 roku.</span></div><a class="source-domain" href="https://whatnext.pl/orange-zamyka-bramke-sms-statystyki/" target="_blank" rel="noopener noreferrer">whatnext.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.komputerswiat.pl/nauka-i-technika/siec-i-internet/orange-i-plus-likwiduja-internetowe-bramki-sms/smrevnv" target="_blank" rel="noopener noreferrer">Komputer Świat (2020): „Orange i Plus likwidują internetowe bramki SMS”</a><span class="source-note">Podsumowanie zasad działania bramek operatorów (w tym płatnych pakietów SMS Premium w sieci Plus, limitów dziennych i zabezpieczeń obrazkowych) oraz przyczyn ich wygaszenia w erze ofert bez limitu.</span></div><a class="source-domain" href="https://www.komputerswiat.pl/nauka-i-technika/siec-i-internet/orange-i-plus-likwiduja-internetowe-bramki-sms/smrevnv" target="_blank" rel="noopener noreferrer">komputerswiat.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://niebezpiecznik.pl/post/bledy-w-naliczaniu-oplat-za-uslugi-pre-paid-od-kiedy-istnialy-skad-sie-braly/" target="_blank" rel="noopener noreferrer">Niebezpiecznik.pl: „Błędy w naliczaniu opłat za usługi pre paid. Od kiedy istniały i skąd się brały?”</a><span class="source-note">Techniczne tło funkcjonowania usług przedpłaconych, rozliczeń międzyoperatorskich oraz systemów naliczania opłat w sieciach Era, Idea i Plus.</span></div><a class="source-domain" href="https://niebezpiecznik.pl/post/bledy-w-naliczaniu-oplat-za-uslugi-pre-paid-od-kiedy-istnialy-skad-sie-braly/" target="_blank" rel="noopener noreferrer">niebezpiecznik.pl ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>W pierwszej dekadzie po 2000 roku darmowe bramki SMS pozwalały wysyłać wiadomości z komputera na telefony w sieciach Era, Idea i Plus bez ponoszenia opłat przez nadawcę. Operatorzy oraz portale pokrywali koszty poprzez doklejanie reklam do treści wiadomości, płatne odpowiedzi odbiorców, dzienne limity oraz kody z obrazka, a z projektu internetowej bramki SMS Express autorstwa Łukasza Foltyna wyrosło kultowe Gadu Gadu. Bramki przetrwały aż do przełomu lat 2019 i 2020, kiedy zostały wyłączone po upowszechnieniu się taryf bez limitu oraz komunikatorów mobilnych.</p><p>Poniżej znajduje się zestawienie opracowań branżowych, artykułów technologicznych oraz danych statystycznych dotyczących historii internetowych bramek SMS w Polsce.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">8 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Historia polskiego internetu i powstanie SMS Express</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://pl.wikipedia.org/wiki/%C5%81ukasz_Foltyn" target="_blank" rel="noopener noreferrer">Wikipedia: „Łukasz Foltyn”</a><span class="source-note">Biografia twórcy projektu SMS Express działającego od 1999 roku do obsługi bramek sieci Era, Idea oraz Plus, na bazie którego w sierpniu 2000 roku powstał komunikator Gadu Gadu.</span></div><a class="source-domain" href="https://pl.wikipedia.org/wiki/%C5%81ukasz_Foltyn" target="_blank" rel="noopener noreferrer">pl.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.onet.pl/styl-zycia/wydawnictwo-sqn/zanim-zawladnely-nami-social-media-historia-gadu-gadu/xb6lgv3,0666d3f1" target="_blank" rel="noopener noreferrer">Onet / Wydawnictwo SQN: „Zanim zawładnęły nami social media. Historia Gadu Gadu”</a><span class="source-note">Opis początków internetowej bramki SMS Express, gromadzenia bazy numerów telefonów i użytkowników oraz przekształcenia projektu w spółkę Gadu Gadu S.A.</span></div><a class="source-domain" href="https://www.onet.pl/styl-zycia/wydawnictwo-sqn/zanim-zawladnely-nami-social-media-historia-gadu-gadu/xb6lgv3,0666d3f1" target="_blank" rel="noopener noreferrer">onet.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.smsapi.pl/blog/press-release/historia-sms-ma-juz-31-lat/" target="_blank" rel="noopener noreferrer">SMSAPI (2023): „Historia SMS ma już 31 lat”</a><span class="source-note">Przegląd rozwoju rynku wiadomości tekstowych w Polsce, kosztów SMS w ofertach z przełomu wieków oraz roli internetowych bramek i komunikatora GG.</span></div><a class="source-domain" href="https://www.smsapi.pl/blog/press-release/historia-sms-ma-juz-31-lat/" target="_blank" rel="noopener noreferrer">smsapi.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://smsplanet.pl/blog/historia-sms-a/" target="_blank" rel="noopener noreferrer">SMSPlanet: „Historia SMS”</a><span class="source-note">Zestawienie cenników wiadomości SMS w dawnych taryfach na kartę i abonamentach oraz przyczyn popularności darmowych bramek webowych.</span></div><a class="source-domain" href="https://smsplanet.pl/blog/historia-sms-a/" target="_blank" rel="noopener noreferrer">smsplanet.pl ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Model biznesowy operatorów i wygaszenie bramek</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.wirtualnemedia.pl/orange-polska-i-plus-koniec-internetowe-bramki-sms-to-decyzja-biznesowa,7170764450449537a" target="_blank" rel="noopener noreferrer">Wirtualnemedia.pl (2020): „Orange Polska i Plus: koniec internetowych bramek SMS to decyzja biznesowa”</a><span class="source-note">Oficjalne stanowiska operatorów z przełomu stycznia i lutego 2020 roku tłumaczące zamknięcie wieloletnich bramek SMS po wyłączeniu podobnej usługi przez Play w 2019 roku.</span></div><a class="source-domain" href="https://www.wirtualnemedia.pl/orange-polska-i-plus-koniec-internetowe-bramki-sms-to-decyzja-biznesowa,7170764450449537a" target="_blank" rel="noopener noreferrer">wirtualnemedia.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://whatnext.pl/orange-zamyka-bramke-sms-statystyki/" target="_blank" rel="noopener noreferrer">WhatNext.pl (2020): „Orange zamyka bramkę SMS. Zobacz imponujące statystyki sprzed lat”</a><span class="source-note">Dane liczbowe z bramki Idei i Orange: blisko 2,5 miliona wysłanych wiadomości w rekordową Wigilię oraz dziesiątki milionów SMS miesięcznie w latach świetności wobec spadku do kilkuset tysięcy w 2019 roku.</span></div><a class="source-domain" href="https://whatnext.pl/orange-zamyka-bramke-sms-statystyki/" target="_blank" rel="noopener noreferrer">whatnext.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.komputerswiat.pl/nauka-i-technika/siec-i-internet/orange-i-plus-likwiduja-internetowe-bramki-sms/smrevnv" target="_blank" rel="noopener noreferrer">Komputer Świat (2020): „Orange i Plus likwidują internetowe bramki SMS”</a><span class="source-note">Podsumowanie zasad działania bramek operatorów (w tym płatnych pakietów SMS Premium w sieci Plus, limitów dziennych i zabezpieczeń obrazkowych) oraz przyczyn ich wygaszenia w erze ofert bez limitu.</span></div><a class="source-domain" href="https://www.komputerswiat.pl/nauka-i-technika/siec-i-internet/orange-i-plus-likwiduja-internetowe-bramki-sms/smrevnv" target="_blank" rel="noopener noreferrer">komputerswiat.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://niebezpiecznik.pl/post/bledy-w-naliczaniu-oplat-za-uslugi-pre-paid-od-kiedy-istnialy-skad-sie-braly/" target="_blank" rel="noopener noreferrer">Niebezpiecznik.pl: „Błędy w naliczaniu opłat za usługi pre paid. Od kiedy istniały i skąd się brały?”</a><span class="source-note">Techniczne tło funkcjonowania usług przedpłaconych, rozliczeń międzyoperatorskich oraz systemów naliczania opłat w sieciach Era, Idea i Plus.</span></div><a class="source-domain" href="https://niebezpiecznik.pl/post/bledy-w-naliczaniu-oplat-za-uslugi-pre-paid-od-kiedy-istnialy-skad-sie-braly/" target="_blank" rel="noopener noreferrer">niebezpiecznik.pl ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">3 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

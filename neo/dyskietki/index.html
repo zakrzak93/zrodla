@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/dyskietki/">
   <meta property="og:image" content="https://i.ytimg.com/vi/Al5S3uBzW8U/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/Al5S3uBzW8U" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Nikt już nie produkuje dyskietek. Kto je jeszcze kupuje?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.09.23</strong></span>
-      <span>Źródła: <strong>10</strong></span>
-      <span>Montaż: <strong>4</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (10)</a>
-      <a href="#montaz">Montaż (4)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.09.23</strong></li>
+      <li><span>Źródła</span><strong>10</strong></li>
+      <li><span>Montaż</span><strong>4</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Dokumenty urzędowe, raporty i dokumentacja techniczna (3)</a></li><li><a href="#src-2">Archiwalna prasa technologiczna i opracowania (6)</a></li><li><a href="#src-3">Reportaże telewizyjne (1)</a></li><li><a href="#montaz">Materiały montażowe (4)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/Al5S3uBzW8U" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/Al5S3uBzW8U" title="Nikt już nie produkuje dyskietek. Kto je jeszcze kupuje?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Choć ostatni wielki producent zakończył produkcję dyskietek w 2011 roku, amerykańskie wojsko korzystało z 8 calowych nośników w systemie dowodzenia siłami jądrowymi SACCS aż do czerwca 2019 roku. Metro w San Francisco wciąż ładuje z 5,25 calowych dyskietek oprogramowanie sterujące ruchem pociągów, Boeingi 747 wersji 400 wymagały aktualizacji baz nawigacyjnych co 28 dni, a Japonia dopiero w 2024 roku wykreśliła z prawa 1034 przepisy wymagające dyskietek w kontaktach z urzędami.</p><p>Poniżej znajduje się zestawienie raportów urzędowych, dokumentacji technicznej, artykułów prasowych oraz materiałów reporterskich wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Dokumenty urzędowe, raporty i dokumentacja techniczna</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><span class="source-title">U.S. Government Accountability Office (GAO, maj 2016): Raport o starzejących się systemach IT administracji federalnej (sygn. 16 468)</span><span class="source-note">Dokument opisujący koszty utrzymania przestarzałej infrastruktury rządowej USA oraz wykorzystanie komputerów IBM Series/1 i 8 calowych dyskietek w systemie dowodzenia strategicznego SACCS.</span></div></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.digital.go.jp/en/news/d0d894b1-9d2e-4e0a-a538-dab1acee296d" target="_blank" rel="noopener noreferrer">Digital Agency Japan (28 czerwca 2024): Komunikat o zakończeniu przeglądu przepisów wymagających fizycznych nośników danych</a><span class="source-note">Oficjalne ogłoszenie japońskiej Agencji Cyfrowej potwierdzające usunięcie 1034 regulacji nakazujących składanie danych do urzędów na dyskietkach i płytach.</span></div><a class="source-domain" href="https://www.digital.go.jp/en/news/d0d894b1-9d2e-4e0a-a538-dab1acee296d" target="_blank" rel="noopener noreferrer">digital.go.jp ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.sfmta.com/project-updates/how-automatic-train-control-keeps-muni-metro-running" target="_blank" rel="noopener noreferrer">San Francisco Municipal Transportation Agency (SFMTA): Dokumentacja systemu sterowania ruchem kolejki Muni Metro</a><span class="source-note">Opis działania wdrożonego w 1998 roku systemu Automatic Train Control System (ATCS), codziennej procedury rozruchu z 5,25 calowych dyskietek oraz programu modernizacji.</span></div><a class="source-domain" href="https://www.sfmta.com/project-updates/how-automatic-train-control-keeps-muni-metro-running" target="_blank" rel="noopener noreferrer">sfmta.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwalna prasa technologiczna i opracowania</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/technology/2016/may/26/us-nuclear-arsenal-controlled-by-1970s-computers-8in-floppy-disks" target="_blank" rel="noopener noreferrer">The Guardian (26 maja 2016): Materiał o amerykańskim arsenale jądrowym i 8 calowych dyskietkach</a><span class="source-note">Omówienie ustaleń raportu GAO dotyczących braku połączenia z siecią oraz logiki bezpieczeństwa systemów pracujących na sprzęcie z lat 70.</span></div><a class="source-domain" href="https://www.theguardian.com/technology/2016/may/26/us-nuclear-arsenal-controlled-by-1970s-computers-8in-floppy-disks" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://taskandpurpose.com/tech-tactics/floppy-disks-nuclear-forces-upgrade/" target="_blank" rel="noopener noreferrer">Task &amp; Purpose (październik 2019): Relacja o wycofaniu 8 calowych dyskietek przez Siły Powietrzne USA</a><span class="source-note">Szczegóły operacji w bazie Offutt i przejścia systemu SACCS z napędów dyskietek na zabezpieczone nośniki półprzewodnikowe w czerwcu 2019 roku.</span></div><a class="source-domain" href="https://taskandpurpose.com/tech-tactics/floppy-disks-nuclear-forces-upgrade/" target="_blank" rel="noopener noreferrer">taskandpurpose.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.tomshardware.com/pc-components/storage/san-francisco-will-spend-usd212-million-to-bid-5-25-inch-floppy-disks-goodbye-muni-metro-light-rail-upgrade-represents-a-usd700-million-investment" target="_blank" rel="noopener noreferrer">Tom&#x27;s Hardware (2024): Analiza wartego 212 mln dolarów kontraktu z Hitachi Rail na wymianę systemu Muni Metro</a><span class="source-note">Opis wieloletniego planu odejścia od trzech codziennych 5,25 calowych dyskietek ładujących oprogramowanie DOS dla tunelu pod Market Street.</span></div><a class="source-domain" href="https://www.tomshardware.com/pc-components/storage/san-francisco-will-spend-usd212-million-to-bid-5-25-inch-floppy-disks-goodbye-muni-metro-light-rail-upgrade-represents-a-usd700-million-investment" target="_blank" rel="noopener noreferrer">tomshardware.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://maketecheasier.com/boeing-747-navigation-floppy-disks/" target="_blank" rel="noopener noreferrer">Make Tech Easier: Artykuł o aktualizacjach baz nawigacyjnych w samolotach Boeing 747 wersji 400</a><span class="source-note">Wyjaśnienie 28 dniowego cyklu aktualizacji AIRAC oraz przyczyn, dla których koszt recertyfikacji awioniki powstrzymywał linie lotnicze przed wymianą napędów.</span></div><a class="source-domain" href="https://maketecheasier.com/boeing-747-navigation-floppy-disks/" target="_blank" rel="noopener noreferrer">maketecheasier.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://eyeondesign.aiga.org/we-spoke-with-the-last-person-standing-in-the-floppy-disk-business/" target="_blank" rel="noopener noreferrer">AIGA Eye on Design: Wywiad z Tomem Perskym, właścicielem firmy floppydisk.com</a><span class="source-note">Historia rynku wtórnego dyskietek po wygaszeniu produkcji przez firmę Sony w marcu 2011 roku, w tym skupu, czyszczenia, testowania i sprzedaży nośników dla przemysłu.</span></div><a class="source-domain" href="https://eyeondesign.aiga.org/we-spoke-with-the-last-person-standing-in-the-floppy-disk-business/" target="_blank" rel="noopener noreferrer">eyeondesign.aiga.org ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.dobreprogramy.pl/dyskietki-odeszly-do-lamusa-ten-czlowiek-wciaz-robi-na-nich-biznes,6814419742165824a" target="_blank" rel="noopener noreferrer">Dobreprogramy.pl: „Dyskietki odeszły do lamusa. Ten człowiek wciąż robi na nich biznes”</a><span class="source-note">Polskie omówienie działalności Toma Persky&#x27;ego oraz zapotrzebowania ze strony branży medycznej, hafciarskiej, lotniczej i przemysłowej.</span></div><a class="source-domain" href="https://www.dobreprogramy.pl/dyskietki-odeszly-do-lamusa-ten-czlowiek-wciaz-robi-na-nich-biznes,6814419742165824a" target="_blank" rel="noopener noreferrer">dobreprogramy.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Reportaże telewizyjne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://www.cbsnews.com/news/nuclear-missile-crews-burdened-by-old-phone-system/" target="_blank" rel="noopener noreferrer">CBS News / 60 Minutes (kwiecień 2014): Reportaż z podziemnych centrów dowodzenia amerykańskich sił rakietowych</a><span class="source-note">Materiał Lesley Stahl prezentujący przestarzałe stanowiska łączności oraz obsługę 8 calowych dyskietek w infrastrukturze sił strategicznych.</span></div><a class="source-domain" href="https://www.cbsnews.com/news/nuclear-missile-crews-burdened-by-old-phone-system/" target="_blank" rel="noopener noreferrer">cbsnews.com ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Choć ostatni wielki producent zakończył produkcję dyskietek w 2011 roku, amerykańskie wojsko korzystało z 8 calowych nośników w systemie dowodzenia siłami jądrowymi SACCS aż do czerwca 2019 roku. Metro w San Francisco wciąż ładuje z 5,25 calowych dyskietek oprogramowanie sterujące ruchem pociągów, Boeingi 747 wersji 400 wymagały aktualizacji baz nawigacyjnych co 28 dni, a Japonia dopiero w 2024 roku wykreśliła z prawa 1034 przepisy wymagające dyskietek w kontaktach z urzędami.</p><p>Poniżej znajduje się zestawienie raportów urzędowych, dokumentacji technicznej, artykułów prasowych oraz materiałów reporterskich wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Dokumenty urzędowe, raporty i dokumentacja techniczna</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><span class="source-title">U.S. Government Accountability Office (GAO, maj 2016): Raport o starzejących się systemach IT administracji federalnej (sygn. 16 468)</span><span class="source-note">Dokument opisujący koszty utrzymania przestarzałej infrastruktury rządowej USA oraz wykorzystanie komputerów IBM Series/1 i 8 calowych dyskietek w systemie dowodzenia strategicznego SACCS.</span></div></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.digital.go.jp/en/news/d0d894b1-9d2e-4e0a-a538-dab1acee296d" target="_blank" rel="noopener noreferrer">Digital Agency Japan (28 czerwca 2024): Komunikat o zakończeniu przeglądu przepisów wymagających fizycznych nośników danych</a><span class="source-note">Oficjalne ogłoszenie japońskiej Agencji Cyfrowej potwierdzające usunięcie 1034 regulacji nakazujących składanie danych do urzędów na dyskietkach i płytach.</span></div><a class="source-domain" href="https://www.digital.go.jp/en/news/d0d894b1-9d2e-4e0a-a538-dab1acee296d" target="_blank" rel="noopener noreferrer">digital.go.jp ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.sfmta.com/project-updates/how-automatic-train-control-keeps-muni-metro-running" target="_blank" rel="noopener noreferrer">San Francisco Municipal Transportation Agency (SFMTA): Dokumentacja systemu sterowania ruchem kolejki Muni Metro</a><span class="source-note">Opis działania wdrożonego w 1998 roku systemu Automatic Train Control System (ATCS), codziennej procedury rozruchu z 5,25 calowych dyskietek oraz programu modernizacji.</span></div><a class="source-domain" href="https://www.sfmta.com/project-updates/how-automatic-train-control-keeps-muni-metro-running" target="_blank" rel="noopener noreferrer">sfmta.com ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwalna prasa technologiczna i opracowania</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/technology/2016/may/26/us-nuclear-arsenal-controlled-by-1970s-computers-8in-floppy-disks" target="_blank" rel="noopener noreferrer">The Guardian (26 maja 2016): Materiał o amerykańskim arsenale jądrowym i 8 calowych dyskietkach</a><span class="source-note">Omówienie ustaleń raportu GAO dotyczących braku połączenia z siecią oraz logiki bezpieczeństwa systemów pracujących na sprzęcie z lat 70.</span></div><a class="source-domain" href="https://www.theguardian.com/technology/2016/may/26/us-nuclear-arsenal-controlled-by-1970s-computers-8in-floppy-disks" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://taskandpurpose.com/tech-tactics/floppy-disks-nuclear-forces-upgrade/" target="_blank" rel="noopener noreferrer">Task &amp; Purpose (październik 2019): Relacja o wycofaniu 8 calowych dyskietek przez Siły Powietrzne USA</a><span class="source-note">Szczegóły operacji w bazie Offutt i przejścia systemu SACCS z napędów dyskietek na zabezpieczone nośniki półprzewodnikowe w czerwcu 2019 roku.</span></div><a class="source-domain" href="https://taskandpurpose.com/tech-tactics/floppy-disks-nuclear-forces-upgrade/" target="_blank" rel="noopener noreferrer">taskandpurpose.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.tomshardware.com/pc-components/storage/san-francisco-will-spend-usd212-million-to-bid-5-25-inch-floppy-disks-goodbye-muni-metro-light-rail-upgrade-represents-a-usd700-million-investment" target="_blank" rel="noopener noreferrer">Tom&#x27;s Hardware (2024): Analiza wartego 212 mln dolarów kontraktu z Hitachi Rail na wymianę systemu Muni Metro</a><span class="source-note">Opis wieloletniego planu odejścia od trzech codziennych 5,25 calowych dyskietek ładujących oprogramowanie DOS dla tunelu pod Market Street.</span></div><a class="source-domain" href="https://www.tomshardware.com/pc-components/storage/san-francisco-will-spend-usd212-million-to-bid-5-25-inch-floppy-disks-goodbye-muni-metro-light-rail-upgrade-represents-a-usd700-million-investment" target="_blank" rel="noopener noreferrer">tomshardware.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://maketecheasier.com/boeing-747-navigation-floppy-disks/" target="_blank" rel="noopener noreferrer">Make Tech Easier: Artykuł o aktualizacjach baz nawigacyjnych w samolotach Boeing 747 wersji 400</a><span class="source-note">Wyjaśnienie 28 dniowego cyklu aktualizacji AIRAC oraz przyczyn, dla których koszt recertyfikacji awioniki powstrzymywał linie lotnicze przed wymianą napędów.</span></div><a class="source-domain" href="https://maketecheasier.com/boeing-747-navigation-floppy-disks/" target="_blank" rel="noopener noreferrer">maketecheasier.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://eyeondesign.aiga.org/we-spoke-with-the-last-person-standing-in-the-floppy-disk-business/" target="_blank" rel="noopener noreferrer">AIGA Eye on Design: Wywiad z Tomem Perskym, właścicielem firmy floppydisk.com</a><span class="source-note">Historia rynku wtórnego dyskietek po wygaszeniu produkcji przez firmę Sony w marcu 2011 roku, w tym skupu, czyszczenia, testowania i sprzedaży nośników dla przemysłu.</span></div><a class="source-domain" href="https://eyeondesign.aiga.org/we-spoke-with-the-last-person-standing-in-the-floppy-disk-business/" target="_blank" rel="noopener noreferrer">eyeondesign.aiga.org ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.dobreprogramy.pl/dyskietki-odeszly-do-lamusa-ten-czlowiek-wciaz-robi-na-nich-biznes,6814419742165824a" target="_blank" rel="noopener noreferrer">Dobreprogramy.pl: „Dyskietki odeszły do lamusa. Ten człowiek wciąż robi na nich biznes”</a><span class="source-note">Polskie omówienie działalności Toma Persky&#x27;ego oraz zapotrzebowania ze strony branży medycznej, hafciarskiej, lotniczej i przemysłowej.</span></div><a class="source-domain" href="https://www.dobreprogramy.pl/dyskietki-odeszly-do-lamusa-ten-czlowiek-wciaz-robi-na-nich-biznes,6814419742165824a" target="_blank" rel="noopener noreferrer">dobreprogramy.pl ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Reportaże telewizyjne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://www.cbsnews.com/news/nuclear-missile-crews-burdened-by-old-phone-system/" target="_blank" rel="noopener noreferrer">CBS News / 60 Minutes (kwiecień 2014): Reportaż z podziemnych centrów dowodzenia amerykańskich sił rakietowych</a><span class="source-note">Materiał Lesley Stahl prezentujący przestarzałe stanowiska łączności oraz obsługę 8 calowych dyskietek w infrastrukturze sił strategicznych.</span></div><a class="source-domain" href="https://www.cbsnews.com/news/nuclear-missile-crews-burdened-by-old-phone-system/" target="_blank" rel="noopener noreferrer">cbsnews.com ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">4 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/bko-amber-gold/">
   <meta property="og:image" content="https://i.ytimg.com/vi/5Y4S38b8RAU/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/5Y4S38b8RAU" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Plastelinowy Kapturek z Heyah groźniejszy niż Amber Gold?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.07</strong></span>
-      <span>Źródła: <strong>11</strong></span>
-      <span>Montaż: <strong>4</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (11)</a>
-      <a href="#montaz">Montaż (4)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.07</strong></li>
+      <li><span>Źródła</span><strong>11</strong></li>
+      <li><span>Montaż</span><strong>4</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Dokumenty urzędowe, sprawozdania i orzecznictwo (5)</a></li><li><a href="#src-2">Archiwalna prasa i publikacje branżowe (6)</a></li><li><a href="#montaz">Materiały montażowe (4)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/5Y4S38b8RAU" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/5Y4S38b8RAU" title="Plastelinowy Kapturek z Heyah groźniejszy niż Amber Gold?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>W lipcu 2012 roku tygodnik „Wprost” wydrukował reklamę Amber Gold z zapewnieniem, że firma jest „pewna i bezpieczna dla wszystkich klientów”, choć już od 30 października 2009 roku widniała na liście ostrzeżeń publicznych Komisji Nadzoru Finansowego. Tymczasem w lipcu 2005 roku plastelinowy spot sieci Heyah z Czerwonym Kapturkiem wpadającym we wnyki został wstrzymany przez KRRiT po zaledwie ośmiu dniach emisji na skutek kilkunastu listów od rodziców.</p><p>Poniżej znajduje się zestawienie dokumentów urzędowych, orzeczeń sądowych, raportów komisji śledczej, archiwalnych publikacji prasowych oraz materiałów wideo wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Dokumenty urzędowe, sprawozdania i orzecznictwo</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.knf.gov.pl/knf/pl/komponenty/img/KNF_Amber_Gold_20_11_2012.pdf" target="_blank" rel="noopener noreferrer">Komisja Nadzoru Finansowego (20 listopada 2012): Chronologia działań KNF w sprawie Amber Gold Sp. z o.o.</a><span class="source-note">Oficjalny dokument KNF opisujący wpisanie spółki na listę ostrzeżeń publicznych 30 października 2009 roku po sygnale medialnym, zawiadomienia do prokuratury oraz ograniczenia kompetencyjne nadzoru wobec podmiotów nielicencjonowanych.</span></div><a class="source-domain" href="https://www.knf.gov.pl/knf/pl/komponenty/img/KNF_Amber_Gold_20_11_2012.pdf" target="_blank" rel="noopener noreferrer">knf.gov.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.pap.pl/aktualnosci/news,468692,komisja-ds-amber-gold-przyjela-raport-koncowy-zdania-odrebne-zloza-poslowie" target="_blank" rel="noopener noreferrer">Sejmowa Komisja Śledcza ds. Amber Gold: Raport końcowy z prac komisji (VIII kadencja Sejmu, czerwiec 2019)</a><span class="source-note">Ustalenia dotyczące wcześniejszych wyroków Marcina P. w 2009 roku, postępowań w Prokuraturze Rejonowej Gdańsk Wrzeszcz oraz zeznań przedstawicieli KNF i prezesa NBP Marka Belki.</span></div><a class="source-domain" href="https://www.pap.pl/aktualnosci/news,468692,komisja-ds-amber-gold-przyjela-raport-koncowy-zdania-odrebne-zloza-poslowie" target="_blank" rel="noopener noreferrer">pap.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.prawo.pl/prawnicy-sady/knf-wygrala-w-sadzie-z-amber-gold,47841.html" target="_blank" rel="noopener noreferrer">Prawo.pl (listopad 2012): Wygrane procesy KNF z Amber Gold o wpis na listę ostrzeżeń</a><span class="source-note">Orzeczenie Sądu Okręgowego w Warszawie oddalające powództwa Amber Gold przeciwko Komisji Nadzoru Finansowego.</span></div><a class="source-domain" href="https://www.prawo.pl/prawnicy-sady/knf-wygrala-w-sadzie-z-amber-gold,47841.html" target="_blank" rel="noopener noreferrer">prawo.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.money.pl/gospodarka/tworca-amber-gold-ostatecznie-skazany-sad-najwyzszy-oddalil-kasacje-obrony-7084440545090112a.html" target="_blank" rel="noopener noreferrer">Money.pl / PAP (maj 2022 i październik 2024): Prawomocny wyrok 15 lat więzienia dla Marcina P. oraz oddalenie kasacji przez Sąd Najwyższy</a><span class="source-note">Skazanie Marcina P. na 15 lat pozbawienia wolności oraz Katarzyny P. na 11,5 roku więzienia za oszukanie ponad 18 tysięcy klientów.</span></div><a class="source-domain" href="https://www.money.pl/gospodarka/tworca-amber-gold-ostatecznie-skazany-sad-najwyzszy-oddalil-kasacje-obrony-7084440545090112a.html" target="_blank" rel="noopener noreferrer">money.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.gov.pl/web/sprawiedliwosc/decyzja-w-sprawie-stefanski-plichta-przeciwko-polsce-skarga-nr-4768419" target="_blank" rel="noopener noreferrer">Ministerstwo Sprawiedliwości (2026): Decyzja ETPCz w sprawie Stefański Plichta przeciwko Polsce (skarga nr 47684/19)</a><span class="source-note">Deklaracja rządu polskiego przed Europejskim Trybunałem Praw Człowieka w Strasburgu i przyznanie 16 tysięcy euro zadośćuczynienia w sprawie stałego monitoringu celi.</span></div><a class="source-domain" href="https://www.gov.pl/web/sprawiedliwosc/decyzja-w-sprawie-stefanski-plichta-przeciwko-polsce-skarga-nr-4768419" target="_blank" rel="noopener noreferrer">gov.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwalna prasa i publikacje branżowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.press.pl/magazyn-press/artykul/1701,kadlubek-kapturka" target="_blank" rel="noopener noreferrer">Press (2005): „Kadłubek Kapturka”</a><span class="source-note">Kulisy wstrzymania emisji pierwszego spotu Heyah z plastelinowym Czerwonym Kapturkiem przez KRRiT po ośmiu dniach emisji, wypowiedzi przedstawicieli Rady, Polsatu oraz agencji reklamowej.</span></div><a class="source-domain" href="https://www.press.pl/magazyn-press/artykul/1701,kadlubek-kapturka" target="_blank" rel="noopener noreferrer">press.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.forbes.pl/wiadomosci/uokik-reklamy-amber-gold-nie-wprowadzaly-w-blad/0m3rzgk" target="_blank" rel="noopener noreferrer">Forbes Polska (sierpień 2012): Stanowisko UOKiK w sprawie reklam Amber Gold</a><span class="source-note">Ustalenia Urzędu Ochrony Konkurencji i Konsumentów, według których przekazy reklamowe Amber Gold były formalnie zgodne z treścią zawieranych umów o lokatę w złoto.</span></div><a class="source-domain" href="https://www.forbes.pl/wiadomosci/uokik-reklamy-amber-gold-nie-wprowadzaly-w-blad/0m3rzgk" target="_blank" rel="noopener noreferrer">forbes.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/1021538,marek-belka-komisja-amber-gold-przekret.html" target="_blank" rel="noopener noreferrer">Gazeta Prawna (luty 2017): Zeznania Marka Belki przed komisją śledczą ds. Amber Gold</a><span class="source-note">Wypowiedź byłego prezesa NBP o reklamach gwarantujących 13 procent zysku jako „grubym przekręcie” oraz kulisy kontaktów z redaktorami naczelnymi gazet w sprawie reklam OLT Express.</span></div><a class="source-domain" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/1021538,marek-belka-komisja-amber-gold-przekret.html" target="_blank" rel="noopener noreferrer">gazetaprawna.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://wyborcza.pl/7,76842,16280760,grobelny-pierwszy-aferzysta-iii-rp-cykl-wyborczej-cz-1.html" target="_blank" rel="noopener noreferrer">Gazeta Wyborcza (2014): „Grobelny: pierwszy aferzysta III RP”</a><span class="source-note">Historia Bezpiecznej Kasy Oszczędności (BKO) przy ulicy Marszałkowskiej w Warszawie, obietnicy 250 procent zysku rocznie, ucieczki Lecha Grobelnego w czerwcu 1990 roku oraz procesu karnego.</span></div><a class="source-domain" href="https://wyborcza.pl/7,76842,16280760,grobelny-pierwszy-aferzysta-iii-rp-cykl-wyborczej-cz-1.html" target="_blank" rel="noopener noreferrer">wyborcza.pl ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://businessinsider.com.pl/wiadomosci/pierwszy-przekret-finansowy-iii-rp/p3p1zj6" target="_blank" rel="noopener noreferrer">Business Insider Polska: Historia Bezpiecznej Kasy Oszczędności Lecha Grobelnego</a><span class="source-note">Zestawienie mechanizmu piramidy finansowej z lat 1989 i 1990, ostrzeżeń Narodowego Banku Polskiego, losów około 10 tysięcy poszkodowanych oraz śmierci Lecha Grobelnego w 2007 roku.</span></div><a class="source-domain" href="https://businessinsider.com.pl/wiadomosci/pierwszy-przekret-finansowy-iii-rp/p3p1zj6" target="_blank" rel="noopener noreferrer">businessinsider.com.pl ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><span class="source-title">Express Wieczorny (8 grudnia 1989) oraz Gazeta Wyborcza (lato 1990): Archiwalne ogłoszenia i relacje o BKO</span><span class="source-note">Ogłoszenie „pożyczki inwestycyjnej” z oprocentowaniem 250 i 300 procent podpisane przez Lecha Grobelnego oraz przypomnienie wielokrotnych ostrzeżeń NBP.</span></div></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>W lipcu 2012 roku tygodnik „Wprost” wydrukował reklamę Amber Gold z zapewnieniem, że firma jest „pewna i bezpieczna dla wszystkich klientów”, choć już od 30 października 2009 roku widniała na liście ostrzeżeń publicznych Komisji Nadzoru Finansowego. Tymczasem w lipcu 2005 roku plastelinowy spot sieci Heyah z Czerwonym Kapturkiem wpadającym we wnyki został wstrzymany przez KRRiT po zaledwie ośmiu dniach emisji na skutek kilkunastu listów od rodziców.</p><p>Poniżej znajduje się zestawienie dokumentów urzędowych, orzeczeń sądowych, raportów komisji śledczej, archiwalnych publikacji prasowych oraz materiałów wideo wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Dokumenty urzędowe, sprawozdania i orzecznictwo</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.knf.gov.pl/knf/pl/komponenty/img/KNF_Amber_Gold_20_11_2012.pdf" target="_blank" rel="noopener noreferrer">Komisja Nadzoru Finansowego (20 listopada 2012): Chronologia działań KNF w sprawie Amber Gold Sp. z o.o.</a><span class="source-note">Oficjalny dokument KNF opisujący wpisanie spółki na listę ostrzeżeń publicznych 30 października 2009 roku po sygnale medialnym, zawiadomienia do prokuratury oraz ograniczenia kompetencyjne nadzoru wobec podmiotów nielicencjonowanych.</span></div><a class="source-domain" href="https://www.knf.gov.pl/knf/pl/komponenty/img/KNF_Amber_Gold_20_11_2012.pdf" target="_blank" rel="noopener noreferrer">knf.gov.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.pap.pl/aktualnosci/news,468692,komisja-ds-amber-gold-przyjela-raport-koncowy-zdania-odrebne-zloza-poslowie" target="_blank" rel="noopener noreferrer">Sejmowa Komisja Śledcza ds. Amber Gold: Raport końcowy z prac komisji (VIII kadencja Sejmu, czerwiec 2019)</a><span class="source-note">Ustalenia dotyczące wcześniejszych wyroków Marcina P. w 2009 roku, postępowań w Prokuraturze Rejonowej Gdańsk Wrzeszcz oraz zeznań przedstawicieli KNF i prezesa NBP Marka Belki.</span></div><a class="source-domain" href="https://www.pap.pl/aktualnosci/news,468692,komisja-ds-amber-gold-przyjela-raport-koncowy-zdania-odrebne-zloza-poslowie" target="_blank" rel="noopener noreferrer">pap.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.prawo.pl/prawnicy-sady/knf-wygrala-w-sadzie-z-amber-gold,47841.html" target="_blank" rel="noopener noreferrer">Prawo.pl (listopad 2012): Wygrane procesy KNF z Amber Gold o wpis na listę ostrzeżeń</a><span class="source-note">Orzeczenie Sądu Okręgowego w Warszawie oddalające powództwa Amber Gold przeciwko Komisji Nadzoru Finansowego.</span></div><a class="source-domain" href="https://www.prawo.pl/prawnicy-sady/knf-wygrala-w-sadzie-z-amber-gold,47841.html" target="_blank" rel="noopener noreferrer">prawo.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.money.pl/gospodarka/tworca-amber-gold-ostatecznie-skazany-sad-najwyzszy-oddalil-kasacje-obrony-7084440545090112a.html" target="_blank" rel="noopener noreferrer">Money.pl / PAP (maj 2022 i październik 2024): Prawomocny wyrok 15 lat więzienia dla Marcina P. oraz oddalenie kasacji przez Sąd Najwyższy</a><span class="source-note">Skazanie Marcina P. na 15 lat pozbawienia wolności oraz Katarzyny P. na 11,5 roku więzienia za oszukanie ponad 18 tysięcy klientów.</span></div><a class="source-domain" href="https://www.money.pl/gospodarka/tworca-amber-gold-ostatecznie-skazany-sad-najwyzszy-oddalil-kasacje-obrony-7084440545090112a.html" target="_blank" rel="noopener noreferrer">money.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.gov.pl/web/sprawiedliwosc/decyzja-w-sprawie-stefanski-plichta-przeciwko-polsce-skarga-nr-4768419" target="_blank" rel="noopener noreferrer">Ministerstwo Sprawiedliwości (2026): Decyzja ETPCz w sprawie Stefański Plichta przeciwko Polsce (skarga nr 47684/19)</a><span class="source-note">Deklaracja rządu polskiego przed Europejskim Trybunałem Praw Człowieka w Strasburgu i przyznanie 16 tysięcy euro zadośćuczynienia w sprawie stałego monitoringu celi.</span></div><a class="source-domain" href="https://www.gov.pl/web/sprawiedliwosc/decyzja-w-sprawie-stefanski-plichta-przeciwko-polsce-skarga-nr-4768419" target="_blank" rel="noopener noreferrer">gov.pl ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwalna prasa i publikacje branżowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.press.pl/magazyn-press/artykul/1701,kadlubek-kapturka" target="_blank" rel="noopener noreferrer">Press (2005): „Kadłubek Kapturka”</a><span class="source-note">Kulisy wstrzymania emisji pierwszego spotu Heyah z plastelinowym Czerwonym Kapturkiem przez KRRiT po ośmiu dniach emisji, wypowiedzi przedstawicieli Rady, Polsatu oraz agencji reklamowej.</span></div><a class="source-domain" href="https://www.press.pl/magazyn-press/artykul/1701,kadlubek-kapturka" target="_blank" rel="noopener noreferrer">press.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.forbes.pl/wiadomosci/uokik-reklamy-amber-gold-nie-wprowadzaly-w-blad/0m3rzgk" target="_blank" rel="noopener noreferrer">Forbes Polska (sierpień 2012): Stanowisko UOKiK w sprawie reklam Amber Gold</a><span class="source-note">Ustalenia Urzędu Ochrony Konkurencji i Konsumentów, według których przekazy reklamowe Amber Gold były formalnie zgodne z treścią zawieranych umów o lokatę w złoto.</span></div><a class="source-domain" href="https://www.forbes.pl/wiadomosci/uokik-reklamy-amber-gold-nie-wprowadzaly-w-blad/0m3rzgk" target="_blank" rel="noopener noreferrer">forbes.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/1021538,marek-belka-komisja-amber-gold-przekret.html" target="_blank" rel="noopener noreferrer">Gazeta Prawna (luty 2017): Zeznania Marka Belki przed komisją śledczą ds. Amber Gold</a><span class="source-note">Wypowiedź byłego prezesa NBP o reklamach gwarantujących 13 procent zysku jako „grubym przekręcie” oraz kulisy kontaktów z redaktorami naczelnymi gazet w sprawie reklam OLT Express.</span></div><a class="source-domain" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/1021538,marek-belka-komisja-amber-gold-przekret.html" target="_blank" rel="noopener noreferrer">gazetaprawna.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://wyborcza.pl/7,76842,16280760,grobelny-pierwszy-aferzysta-iii-rp-cykl-wyborczej-cz-1.html" target="_blank" rel="noopener noreferrer">Gazeta Wyborcza (2014): „Grobelny: pierwszy aferzysta III RP”</a><span class="source-note">Historia Bezpiecznej Kasy Oszczędności (BKO) przy ulicy Marszałkowskiej w Warszawie, obietnicy 250 procent zysku rocznie, ucieczki Lecha Grobelnego w czerwcu 1990 roku oraz procesu karnego.</span></div><a class="source-domain" href="https://wyborcza.pl/7,76842,16280760,grobelny-pierwszy-aferzysta-iii-rp-cykl-wyborczej-cz-1.html" target="_blank" rel="noopener noreferrer">wyborcza.pl ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://businessinsider.com.pl/wiadomosci/pierwszy-przekret-finansowy-iii-rp/p3p1zj6" target="_blank" rel="noopener noreferrer">Business Insider Polska: Historia Bezpiecznej Kasy Oszczędności Lecha Grobelnego</a><span class="source-note">Zestawienie mechanizmu piramidy finansowej z lat 1989 i 1990, ostrzeżeń Narodowego Banku Polskiego, losów około 10 tysięcy poszkodowanych oraz śmierci Lecha Grobelnego w 2007 roku.</span></div><a class="source-domain" href="https://businessinsider.com.pl/wiadomosci/pierwszy-przekret-finansowy-iii-rp/p3p1zj6" target="_blank" rel="noopener noreferrer">businessinsider.com.pl ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><span class="source-title">Express Wieczorny (8 grudnia 1989) oraz Gazeta Wyborcza (lato 1990): Archiwalne ogłoszenia i relacje o BKO</span><span class="source-note">Ogłoszenie „pożyczki inwestycyjnej” z oprocentowaniem 250 i 300 procent podpisane przez Lecha Grobelnego oraz przypomnienie wielokrotnych ostrzeżeń NBP.</span></div></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">4 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

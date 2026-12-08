@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/doda-i-virgin/">
   <meta property="og:image" content="https://i.ytimg.com/vi/tPBRKq70Z_g/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#d9383a">Kurtyna - Historie zza sceny</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/tPBRKq70Z_g" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b8292b">Kurtyna - Historie zza sceny</span>
   </div>
   <h1>Dostał 5 procent od płyty, która zbudowała Virgin</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.10</strong></span>
-      <span>Źródła: <strong>8</strong></span>
-      <span>Montaż: <strong>6</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (8)</a>
-      <a href="#montaz">Montaż (6)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.10</strong></li>
+      <li><span>Źródła</span><strong>8</strong></li>
+      <li><span>Montaż</span><strong>6</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Autobiografie i wspomnienia (4)</a></li><li><a href="#src-2">Artykuły i opracowania muzyczne (2)</a></li><li><a href="#src-3">Archiwa dyskograficzne i encyklopedyczne (2)</a></li><li><a href="#montaz">Materiały montażowe (6)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/tPBRKq70Z_g" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/tPBRKq70Z_g" title="Dostał 5 procent od płyty, która zbudowała Virgin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>W 1973 roku dziewiętnastoletni Mike Oldfield wydał w raczkującej wytwórni Virgin Records instrumentalny album „Tubular Bells”, otrzymując na mocy pierwotnej umowy zaledwie 5 procent tantiem. Wielomilionowa sprzedaż płyty położyła fundament pod biznesowe imperium Richarda Bransona, jednak spory o wynagrodzenie i naciski na komercyjne przeboje doprowadziły do głębokiego konfliktu oraz ukrytej wiadomości alfabetem Morse’a na płycie „Amarok” z 1990 roku.</p><p>Poniżej znajduje się zestawienie autobiografii, wspomnień, artykułów prasowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">8 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Autobiografie i wspomnienia</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Changeling:_The_Autobiography_of_Mike_Oldfield" target="_blank" rel="noopener noreferrer">Mike Oldfield: „Changeling: The Autobiography of Mike Oldfield”, Virgin Books, 2007</a><span class="source-note">Autobiografia artysty opisująca sesje nagraniowe w studiu The Manor, warunki kontraktu z Virgin Records, ataki paniki przed występem w Queen Elizabeth Hall oraz tło powstania płyty „Amarok”.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Changeling:_The_Autobiography_of_Mike_Oldfield" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><span class="source-title">Richard Branson: „Losing My Virginity: How I Survived, Had Fun, and Made a Fortune Doing Business My Way”, Virgin Books, 1998</span><span class="source-note">Wspomnienia założyciela Virgin dotyczące odkrycia dema „Tubular Bells”, roli płyty w finansowaniu całej grupy kapitałowej oraz historii przekonania Oldfielda do koncertu za pomocą kluczyków do bentleya.</span></div></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.virgin.com/branson-family/richard-branson-blog/the-album-that-changed-my-life" target="_blank" rel="noopener noreferrer">Richard Branson Blog (Virgin.com): „The album that changed my life”</a><span class="source-note">Autorski wpis Richarda Bransona przypominający okoliczności wydania „Tubular Bells” w maju 1973 roku i znaczenie albumu dla Virgin Records.</span></div><a class="source-domain" href="https://www.virgin.com/branson-family/richard-branson-blog/the-album-that-changed-my-life" target="_blank" rel="noopener noreferrer">virgin.com ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.virgin.com/branson-family/richard-branson-blog/turning-back-the-clock-with-mike-oldfield" target="_blank" rel="noopener noreferrer">Richard Branson Blog (Virgin.com): „Turning back the clock with Mike Oldfield”</a><span class="source-note">Wpis dokumentujący pojednanie po latach i wspólne spojrzenie na historyczny początek współpracy.</span></div><a class="source-domain" href="https://www.virgin.com/branson-family/richard-branson-blog/turning-back-the-clock-with-mike-oldfield" target="_blank" rel="noopener noreferrer">virgin.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i opracowania muzyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.eskarock.pl/radar/tubular-bells-mikea-oldfielda-jak-mroczny-horror-zbudowal-imperium-richarda-bransona-aa-TBYX-k4gH-HEoV.html" target="_blank" rel="noopener noreferrer">EskaROCK: „»Tubular Bells« Mike’a Oldfielda: jak mroczny horror zbudował imperium Richarda Bransona”</a><span class="source-note">Omówienie odrzucenia dema przez wielkie wytwórnie, wykorzystania motywu muzycznego w filmie „Egzorcysta” oraz finansowych skutków sukcesu płyty.</span></div><a class="source-domain" href="https://www.eskarock.pl/radar/tubular-bells-mikea-oldfielda-jak-mroczny-horror-zbudowal-imperium-richarda-bransona-aa-TBYX-k4gH-HEoV.html" target="_blank" rel="noopener noreferrer">eskarock.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://artrock.pl/recenzje/52644/oldfield_mike_amarok.html" target="_blank" rel="noopener noreferrer">ArtRock.pl: Recenzja i historia albumu „Amarok” Mike’a Oldfielda</a><span class="source-note">Szczegółowa analiza godzinnego protest albumu z 1990 roku oraz ukrytego w nim przekazu alfabetem Morse’a.</span></div><a class="source-domain" href="https://artrock.pl/recenzje/52644/oldfield_mike_amarok.html" target="_blank" rel="noopener noreferrer">artrock.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa dyskograficzne i encyklopedyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.mikeoldfieldofficial.com/releases-archive/tubular-bells-deluxe-edition/" target="_blank" rel="noopener noreferrer">Mike Oldfield Official: Archiwum wydawnicze „Tubular Bells (Deluxe Edition)”</a><span class="source-note">Dane produkcyjne, daty sesji nagraniowych w The Manor oraz dokumentacja późniejszego odzyskania praw przez artystę.</span></div><a class="source-domain" href="https://www.mikeoldfieldofficial.com/releases-archive/tubular-bells-deluxe-edition/" target="_blank" rel="noopener noreferrer">mikeoldfieldofficial.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Tubular_Bells" target="_blank" rel="noopener noreferrer">Wikipedia (EN): Hasła „Tubular Bells”, „Amarok (Mike Oldfield album)” oraz „Mike Oldfield”</a><span class="source-note">Zestawienie sprzedaży światowej, historii kontraktu 5 procent tantiem, notowań oraz odniesień do sporu z Richardem Bransonem.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Tubular_Bells" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>W 1973 roku dziewiętnastoletni Mike Oldfield wydał w raczkującej wytwórni Virgin Records instrumentalny album „Tubular Bells”, otrzymując na mocy pierwotnej umowy zaledwie 5 procent tantiem. Wielomilionowa sprzedaż płyty położyła fundament pod biznesowe imperium Richarda Bransona, jednak spory o wynagrodzenie i naciski na komercyjne przeboje doprowadziły do głębokiego konfliktu oraz ukrytej wiadomości alfabetem Morse’a na płycie „Amarok” z 1990 roku.</p><p>Poniżej znajduje się zestawienie autobiografii, wspomnień, artykułów prasowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">8 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Autobiografie i wspomnienia</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Changeling:_The_Autobiography_of_Mike_Oldfield" target="_blank" rel="noopener noreferrer">Mike Oldfield: „Changeling: The Autobiography of Mike Oldfield”, Virgin Books, 2007</a><span class="source-note">Autobiografia artysty opisująca sesje nagraniowe w studiu The Manor, warunki kontraktu z Virgin Records, ataki paniki przed występem w Queen Elizabeth Hall oraz tło powstania płyty „Amarok”.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Changeling:_The_Autobiography_of_Mike_Oldfield" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><span class="source-title">Richard Branson: „Losing My Virginity: How I Survived, Had Fun, and Made a Fortune Doing Business My Way”, Virgin Books, 1998</span><span class="source-note">Wspomnienia założyciela Virgin dotyczące odkrycia dema „Tubular Bells”, roli płyty w finansowaniu całej grupy kapitałowej oraz historii przekonania Oldfielda do koncertu za pomocą kluczyków do bentleya.</span></div></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.virgin.com/branson-family/richard-branson-blog/the-album-that-changed-my-life" target="_blank" rel="noopener noreferrer">Richard Branson Blog (Virgin.com): „The album that changed my life”</a><span class="source-note">Autorski wpis Richarda Bransona przypominający okoliczności wydania „Tubular Bells” w maju 1973 roku i znaczenie albumu dla Virgin Records.</span></div><a class="source-domain" href="https://www.virgin.com/branson-family/richard-branson-blog/the-album-that-changed-my-life" target="_blank" rel="noopener noreferrer">virgin.com ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.virgin.com/branson-family/richard-branson-blog/turning-back-the-clock-with-mike-oldfield" target="_blank" rel="noopener noreferrer">Richard Branson Blog (Virgin.com): „Turning back the clock with Mike Oldfield”</a><span class="source-note">Wpis dokumentujący pojednanie po latach i wspólne spojrzenie na historyczny początek współpracy.</span></div><a class="source-domain" href="https://www.virgin.com/branson-family/richard-branson-blog/turning-back-the-clock-with-mike-oldfield" target="_blank" rel="noopener noreferrer">virgin.com ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Artykuły i opracowania muzyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.eskarock.pl/radar/tubular-bells-mikea-oldfielda-jak-mroczny-horror-zbudowal-imperium-richarda-bransona-aa-TBYX-k4gH-HEoV.html" target="_blank" rel="noopener noreferrer">EskaROCK: „»Tubular Bells« Mike’a Oldfielda: jak mroczny horror zbudował imperium Richarda Bransona”</a><span class="source-note">Omówienie odrzucenia dema przez wielkie wytwórnie, wykorzystania motywu muzycznego w filmie „Egzorcysta” oraz finansowych skutków sukcesu płyty.</span></div><a class="source-domain" href="https://www.eskarock.pl/radar/tubular-bells-mikea-oldfielda-jak-mroczny-horror-zbudowal-imperium-richarda-bransona-aa-TBYX-k4gH-HEoV.html" target="_blank" rel="noopener noreferrer">eskarock.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://artrock.pl/recenzje/52644/oldfield_mike_amarok.html" target="_blank" rel="noopener noreferrer">ArtRock.pl: Recenzja i historia albumu „Amarok” Mike’a Oldfielda</a><span class="source-note">Szczegółowa analiza godzinnego protest albumu z 1990 roku oraz ukrytego w nim przekazu alfabetem Morse’a.</span></div><a class="source-domain" href="https://artrock.pl/recenzje/52644/oldfield_mike_amarok.html" target="_blank" rel="noopener noreferrer">artrock.pl ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Archiwa dyskograficzne i encyklopedyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.mikeoldfieldofficial.com/releases-archive/tubular-bells-deluxe-edition/" target="_blank" rel="noopener noreferrer">Mike Oldfield Official: Archiwum wydawnicze „Tubular Bells (Deluxe Edition)”</a><span class="source-note">Dane produkcyjne, daty sesji nagraniowych w The Manor oraz dokumentacja późniejszego odzyskania praw przez artystę.</span></div><a class="source-domain" href="https://www.mikeoldfieldofficial.com/releases-archive/tubular-bells-deluxe-edition/" target="_blank" rel="noopener noreferrer">mikeoldfieldofficial.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Tubular_Bells" target="_blank" rel="noopener noreferrer">Wikipedia (EN): Hasła „Tubular Bells”, „Amarok (Mike Oldfield album)” oraz „Mike Oldfield”</a><span class="source-note">Zestawienie sprzedaży światowej, historii kontraktu 5 procent tantiem, notowań oraz odniesień do sporu z Richardem Bransonem.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Tubular_Bells" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">6 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/polonia-1/">
   <meta property="og:image" content="https://i.ytimg.com/vi/d5qv_7HZsL0/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/d5qv_7HZsL0" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Dlaczego Polonia 1 naprawdę przegrała z Polsatem?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.30</strong></span>
-      <span>Źródła: <strong>11</strong></span>
-      <span>Montaż: <strong>5</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (11)</a>
-      <a href="#montaz">Montaż (5)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.30</strong></li>
+      <li><span>Źródła</span><strong>11</strong></li>
+      <li><span>Montaż</span><strong>5</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Dokumenty urzędowe, rejestry KRRiT i akta ze Strasburga (4)</a></li><li><a href="#src-2">Archiwalna prasa, wywiady i biografie (4)</a></li><li><a href="#src-3">Publicystyka branżowa i historia stacji (3)</a></li><li><a href="#montaz">Materiały montażowe (5)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/d5qv_7HZsL0" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/d5qv_7HZsL0" title="Dlaczego Polonia 1 naprawdę przegrała z Polsatem?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Sieć Polonia 1 stworzona przez sardyńskiego przedsiębiorcę Nicolę Grauso z dwunastu lokalnych stacji nadających z kaset wideo wystartowała w marcu 1993 roku, mieszcząc się w ustawowym limicie 33 procent obcego kapitału. O jej przegranej w pierwszym procesie koncesyjnym zdecydowała jednak zmieniona kolejność rozpatrywania wniosków przez KRRiT, uznanie wcześniejszego nadawania bez koncesji za okoliczność dyskwalifikującą oraz uprzywilejowanie polskiego kapitału Polsatu, co w sierpniu 1994 roku zakończyło się zajęciem nadajników sześciu stacji przez prokuratorów i policję, a w 1997 roku odrzuceniem skargi w Strasburgu.</p><p>Poniżej znajduje się zestawienie dokumentów urzędowych, akt koncesyjnych, archiwalnych relacji prasowych oraz nagrań telewizyjnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Dokumenty urzędowe, rejestry KRRiT i akta ze Strasburga</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><span class="source-title">Ustawa z dnia 29 grudnia 1992 r. o radiofonii i telewizji (art. 35 oraz art. 52)</span><span class="source-note">Akt prawny kończący monopol publicznego nadawcy, wprowadzający limit 33% udziału kapitału zagranicznego dla spółek ubiegających się o koncesję oraz sankcje karne za nadawanie bez zezwolenia.</span></div></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="http://www.archiwum.krrit.gov.pl/Data/Files/_public/Portals/0/publikacje-krrit/miedzy-misja-rynkiem-i-polityka.pdf" target="_blank" rel="noopener noreferrer">Publikacja Krajowej Rady Radiofonii i Telewizji: „Między misją, rynkiem i polityką”</a><span class="source-note">Opracowanie dokumentujące pierwszy proces koncesyjny z lat 1993 i 1994, spory o podział częstotliwości między stacjami ogólnopolskimi i lokalnymi oraz ocenę działalności stacji nadających bez koncesji.</span></div><a class="source-domain" href="http://www.archiwum.krrit.gov.pl/Data/Files/_public/Portals/0/publikacje-krrit/miedzy-misja-rynkiem-i-polityka.pdf" target="_blank" rel="noopener noreferrer">archiwum.krrit.gov.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="http://www.archiwum.krrit.gov.pl/dla-nadawcow-i-operatorow/operatorzy-i-nadawcy-teleinformatyczni/rejestr/table,800610.html" target="_blank" rel="noopener noreferrer">Rejestr programów rozprowadzanych KRRiT: wpis dotyczący programu Polonia 1 (Polcast Italia S.r.l.)</a><span class="source-note">Oficjalny rejestr wskazujący włoską spółkę Polcast Italia jako obecnego nadawcę kanału satelitarnego Polonia 1.</span></div><a class="source-domain" href="http://www.archiwum.krrit.gov.pl/dla-nadawcow-i-operatorow/operatorzy-i-nadawcy-teleinformatyczni/rejestr/table,800610.html" target="_blank" rel="noopener noreferrer">archiwum.krrit.gov.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><span class="source-title">Decyzja Europejskiej Komisji Praw Człowieka w Strasburgu w sprawie skargi Nicoli Grauso przeciwko Polsce (wiosna 1997)</span><span class="source-note">Uznanie skargi złożonej wiosną 1995 roku za niedopuszczalną: Komisja stwierdziła, że przy niedoborze częstotliwości odmowa koncesji była przewidziana prawem i służyła zapobieganiu chaosowi w eterze, a zarzut zaboru nadajników nie został dostatecznie uzasadniony.</span></div></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwalna prasa, wywiady i biografie</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><span class="source-title">Dziennik Bałtycki (sierpień 1994): „Knebel na piratów”</span><span class="source-note">Drukowana relacja prasowa z dnia po jednoczesnym zajęciu przez prokuratorów i policję nadajników sześciu stacji Polonii 1 w Warszawie, Poznaniu, Lublinie, Szczecinie, Krakowie i Opolu oraz wypowiedzi rzecznika Andrzeja Cubały i Nicoli Grauso.</span></div></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.wprost.pl/kraj/113709/abw-zbada-polsat-i-solorza.html" target="_blank" rel="noopener noreferrer">Wprost (2007): „ABW zbada Polsat i Solorza”</a><span class="source-note">Opis powrotu archiwalnych notatek Urzędu Ochrony Państwa z 1994 roku odnalezionych przez przewodniczącą KRRiT Elżbietę Kruk oraz komentarzy Józefa Birki i ABW.</span></div><a class="source-domain" href="https://www.wprost.pl/kraj/113709/abw-zbada-polsat-i-solorza.html" target="_blank" rel="noopener noreferrer">wprost.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/media/art42309781-zmarl-nicola-grauso-byly-wlasciciel-zycia-warszawy-i-tworca-tv-polonia1" target="_blank" rel="noopener noreferrer">Rzeczpospolita (maj 2025): „Zmarł Nicola Grauso, były właściciel Życia Warszawy i twórca TV Polonia 1”</a><span class="source-note">Wspomnienie sardyńskiego pioniera mediów prywatnych, założyciela Radiolini, Videoliny i L&#x27;Unione Sarda oraz okoliczności jego wycofania się z polskiego rynku telewizyjnego.</span></div><a class="source-domain" href="https://www.rp.pl/media/art42309781-zmarl-nicola-grauso-byly-wlasciciel-zycia-warszawy-i-tworca-tv-polonia1" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.press.pl/tresc/87449,zmarl-nicola-grauso_-byly-wlasciciel-_Zycia-warszawy_-i-telewizji-polonia-1" target="_blank" rel="noopener noreferrer">Press.pl (maj 2025): „Zmarł Nicola Grauso, były właściciel Życia Warszawy i telewizji Polonia 1”</a><span class="source-note">Podsumowanie polskiej działalności Nicoli Grauso, modelu sieci 12 stacji lokalnych i rywalizacji koncesyjnej z Polsatem.</span></div><a class="source-domain" href="https://www.press.pl/tresc/87449,zmarl-nicola-grauso_-byly-wlasciciel-_Zycia-warszawy_-i-telewizji-polonia-1" target="_blank" rel="noopener noreferrer">press.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Publicystyka branżowa i historia stacji</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.vice.com/pl/article/polonia-1/" target="_blank" rel="noopener noreferrer">VICE Polska: „Polonia 1: japońskie dziwolągi z włoskim dubbingiem i grobowym głosem Tomasza Knapika”</a><span class="source-note">Wspomnienia kulturowe z emisji Tygrysiej Maski, Gigi, nocnych filmów oraz pasm telezakupowych Mango i CycloJet na antenie Polonii 1.</span></div><a class="source-domain" href="https://www.vice.com/pl/article/polonia-1/" target="_blank" rel="noopener noreferrer">vice.com ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://grupapolsatplus.pl/pl/archive/kanaly-tele5-polonia-1-w-ofercie-polsat-media" target="_blank" rel="noopener noreferrer">Grupa Polsat Plus / Polsat Media: „Kanały Tele5 i Polonia 1 w ofercie Polsat Media”</a><span class="source-note">Informacja potwierdzająca przejęcie obsługi brokerskiej czasu reklamowego Polonii 1 przez biuro reklamy grupy, która wygrała z nią w 1994 roku ogólnopolską koncesję.</span></div><a class="source-domain" href="https://grupapolsatplus.pl/pl/archive/kanaly-tele5-polonia-1-w-ofercie-polsat-media" target="_blank" rel="noopener noreferrer">grupapolsatplus.pl ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><a class="source-title" href="https://satkurier.pl/news/226440/30-lat-kanalu-polonia1-wideo.html" target="_blank" rel="noopener noreferrer">SATKurier.pl (2023): „30 lat kanału Polonia1”</a><span class="source-note">Przegląd zmian własnościowych, programowych i satelitarnych stacji na przestrzeni trzech dekad od startu sieci w marcu 1993 roku.</span></div><a class="source-domain" href="https://satkurier.pl/news/226440/30-lat-kanalu-polonia1-wideo.html" target="_blank" rel="noopener noreferrer">satkurier.pl ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Sieć Polonia 1 stworzona przez sardyńskiego przedsiębiorcę Nicolę Grauso z dwunastu lokalnych stacji nadających z kaset wideo wystartowała w marcu 1993 roku, mieszcząc się w ustawowym limicie 33 procent obcego kapitału. O jej przegranej w pierwszym procesie koncesyjnym zdecydowała jednak zmieniona kolejność rozpatrywania wniosków przez KRRiT, uznanie wcześniejszego nadawania bez koncesji za okoliczność dyskwalifikującą oraz uprzywilejowanie polskiego kapitału Polsatu, co w sierpniu 1994 roku zakończyło się zajęciem nadajników sześciu stacji przez prokuratorów i policję, a w 1997 roku odrzuceniem skargi w Strasburgu.</p><p>Poniżej znajduje się zestawienie dokumentów urzędowych, akt koncesyjnych, archiwalnych relacji prasowych oraz nagrań telewizyjnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Dokumenty urzędowe, rejestry KRRiT i akta ze Strasburga</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><span class="source-title">Ustawa z dnia 29 grudnia 1992 r. o radiofonii i telewizji (art. 35 oraz art. 52)</span><span class="source-note">Akt prawny kończący monopol publicznego nadawcy, wprowadzający limit 33% udziału kapitału zagranicznego dla spółek ubiegających się o koncesję oraz sankcje karne za nadawanie bez zezwolenia.</span></div></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="http://www.archiwum.krrit.gov.pl/Data/Files/_public/Portals/0/publikacje-krrit/miedzy-misja-rynkiem-i-polityka.pdf" target="_blank" rel="noopener noreferrer">Publikacja Krajowej Rady Radiofonii i Telewizji: „Między misją, rynkiem i polityką”</a><span class="source-note">Opracowanie dokumentujące pierwszy proces koncesyjny z lat 1993 i 1994, spory o podział częstotliwości między stacjami ogólnopolskimi i lokalnymi oraz ocenę działalności stacji nadających bez koncesji.</span></div><a class="source-domain" href="http://www.archiwum.krrit.gov.pl/Data/Files/_public/Portals/0/publikacje-krrit/miedzy-misja-rynkiem-i-polityka.pdf" target="_blank" rel="noopener noreferrer">archiwum.krrit.gov.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="http://www.archiwum.krrit.gov.pl/dla-nadawcow-i-operatorow/operatorzy-i-nadawcy-teleinformatyczni/rejestr/table,800610.html" target="_blank" rel="noopener noreferrer">Rejestr programów rozprowadzanych KRRiT: wpis dotyczący programu Polonia 1 (Polcast Italia S.r.l.)</a><span class="source-note">Oficjalny rejestr wskazujący włoską spółkę Polcast Italia jako obecnego nadawcę kanału satelitarnego Polonia 1.</span></div><a class="source-domain" href="http://www.archiwum.krrit.gov.pl/dla-nadawcow-i-operatorow/operatorzy-i-nadawcy-teleinformatyczni/rejestr/table,800610.html" target="_blank" rel="noopener noreferrer">archiwum.krrit.gov.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><span class="source-title">Decyzja Europejskiej Komisji Praw Człowieka w Strasburgu w sprawie skargi Nicoli Grauso przeciwko Polsce (wiosna 1997)</span><span class="source-note">Uznanie skargi złożonej wiosną 1995 roku za niedopuszczalną: Komisja stwierdziła, że przy niedoborze częstotliwości odmowa koncesji była przewidziana prawem i służyła zapobieganiu chaosowi w eterze, a zarzut zaboru nadajników nie został dostatecznie uzasadniony.</span></div></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwalna prasa, wywiady i biografie</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><span class="source-title">Dziennik Bałtycki (sierpień 1994): „Knebel na piratów”</span><span class="source-note">Drukowana relacja prasowa z dnia po jednoczesnym zajęciu przez prokuratorów i policję nadajników sześciu stacji Polonii 1 w Warszawie, Poznaniu, Lublinie, Szczecinie, Krakowie i Opolu oraz wypowiedzi rzecznika Andrzeja Cubały i Nicoli Grauso.</span></div></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.wprost.pl/kraj/113709/abw-zbada-polsat-i-solorza.html" target="_blank" rel="noopener noreferrer">Wprost (2007): „ABW zbada Polsat i Solorza”</a><span class="source-note">Opis powrotu archiwalnych notatek Urzędu Ochrony Państwa z 1994 roku odnalezionych przez przewodniczącą KRRiT Elżbietę Kruk oraz komentarzy Józefa Birki i ABW.</span></div><a class="source-domain" href="https://www.wprost.pl/kraj/113709/abw-zbada-polsat-i-solorza.html" target="_blank" rel="noopener noreferrer">wprost.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/media/art42309781-zmarl-nicola-grauso-byly-wlasciciel-zycia-warszawy-i-tworca-tv-polonia1" target="_blank" rel="noopener noreferrer">Rzeczpospolita (maj 2025): „Zmarł Nicola Grauso, były właściciel Życia Warszawy i twórca TV Polonia 1”</a><span class="source-note">Wspomnienie sardyńskiego pioniera mediów prywatnych, założyciela Radiolini, Videoliny i L&#x27;Unione Sarda oraz okoliczności jego wycofania się z polskiego rynku telewizyjnego.</span></div><a class="source-domain" href="https://www.rp.pl/media/art42309781-zmarl-nicola-grauso-byly-wlasciciel-zycia-warszawy-i-tworca-tv-polonia1" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.press.pl/tresc/87449,zmarl-nicola-grauso_-byly-wlasciciel-_Zycia-warszawy_-i-telewizji-polonia-1" target="_blank" rel="noopener noreferrer">Press.pl (maj 2025): „Zmarł Nicola Grauso, były właściciel Życia Warszawy i telewizji Polonia 1”</a><span class="source-note">Podsumowanie polskiej działalności Nicoli Grauso, modelu sieci 12 stacji lokalnych i rywalizacji koncesyjnej z Polsatem.</span></div><a class="source-domain" href="https://www.press.pl/tresc/87449,zmarl-nicola-grauso_-byly-wlasciciel-_Zycia-warszawy_-i-telewizji-polonia-1" target="_blank" rel="noopener noreferrer">press.pl ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Publicystyka branżowa i historia stacji</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.vice.com/pl/article/polonia-1/" target="_blank" rel="noopener noreferrer">VICE Polska: „Polonia 1: japońskie dziwolągi z włoskim dubbingiem i grobowym głosem Tomasza Knapika”</a><span class="source-note">Wspomnienia kulturowe z emisji Tygrysiej Maski, Gigi, nocnych filmów oraz pasm telezakupowych Mango i CycloJet na antenie Polonii 1.</span></div><a class="source-domain" href="https://www.vice.com/pl/article/polonia-1/" target="_blank" rel="noopener noreferrer">vice.com ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://grupapolsatplus.pl/pl/archive/kanaly-tele5-polonia-1-w-ofercie-polsat-media" target="_blank" rel="noopener noreferrer">Grupa Polsat Plus / Polsat Media: „Kanały Tele5 i Polonia 1 w ofercie Polsat Media”</a><span class="source-note">Informacja potwierdzająca przejęcie obsługi brokerskiej czasu reklamowego Polonii 1 przez biuro reklamy grupy, która wygrała z nią w 1994 roku ogólnopolską koncesję.</span></div><a class="source-domain" href="https://grupapolsatplus.pl/pl/archive/kanaly-tele5-polonia-1-w-ofercie-polsat-media" target="_blank" rel="noopener noreferrer">grupapolsatplus.pl ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><a class="source-title" href="https://satkurier.pl/news/226440/30-lat-kanalu-polonia1-wideo.html" target="_blank" rel="noopener noreferrer">SATKurier.pl (2023): „30 lat kanału Polonia1”</a><span class="source-note">Przegląd zmian własnościowych, programowych i satelitarnych stacji na przestrzeni trzech dekad od startu sieci w marcu 1993 roku.</span></div><a class="source-domain" href="https://satkurier.pl/news/226440/30-lat-kanalu-polonia1-wideo.html" target="_blank" rel="noopener noreferrer">satkurier.pl ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">5 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

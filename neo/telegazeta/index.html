@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/telegazeta/">
   <meta property="og:image" content="https://i.ytimg.com/vi/EgU_2FrH0Ew/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/EgU_2FrH0Ew" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Telegazeta przeżyła internet. Dlaczego wciąż działa?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.05</strong></span>
-      <span>Źródła: <strong>11</strong></span>
-      <span>Montaż: <strong>3</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (11)</a>
-      <a href="#montaz">Montaż (3)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.05</strong></li>
+      <li><span>Źródła</span><strong>11</strong></li>
+      <li><span>Montaż</span><strong>3</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Opracowania historyczne, dane rynkowe i prawo (5)</a></li><li><a href="#src-2">Reportaże radiowe i archiwalna prasa (6)</a></li><li><a href="#montaz">Materiały montażowe (3)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/EgU_2FrH0Ew" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/EgU_2FrH0Ew" title="Telegazeta przeżyła internet. Dlaczego wciąż działa?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Telegazeta TVP ruszyła w Jedynce 29 grudnia 1988 roku z inicjatywy Czesława Berendy, gdy w Polsce działało zaledwie około tysiąca telewizorów z dekoderem teletekstu. Przetrwała internet i wyłączenie telewizji analogowej, a według danych przywoływanych przez TVP wciąż przyciągała półtora miliona czytelników miesięcznie, choć w zakładach karnych przez czaty SMS zniknęły z jej powodu piloty.</p><p>Poniżej znajduje się zestawienie opracowań historycznych, aktów prawnych, reportaży radiowych i prasowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Opracowania historyczne, dane rynkowe i prawo</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://ozkultura.pl/node/2458" target="_blank" rel="noopener noreferrer">OZKultura.pl: „Krótka historia Telewizyjnej Gazety (Telegazety)”</a><span class="source-note">Początki Telegazety TVP na przełomie lat 1988 i 1989, postać twórcy Czesława Berendy oraz uruchomienie napisów dla niesłyszących na stronie 777 w dniu 1 stycznia 1994 roku.</span></div><a class="source-domain" href="https://ozkultura.pl/node/2458" target="_blank" rel="noopener noreferrer">ozkultura.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.tygodnikprzeglad.pl/telegazeta-777/" target="_blank" rel="noopener noreferrer">Tygodnik Przegląd: Historia strony 777 Telegazety TVP</a><span class="source-note">Kulisy pracy zespołu redakcyjnego nad napisami dla niesłyszących, zaczynając od filmu „Rio Grande”, oraz znaczenie teletekstu jako prostego źródła przekazu.</span></div><a class="source-domain" href="https://www.tygodnikprzeglad.pl/telegazeta-777/" target="_blank" rel="noopener noreferrer">tygodnikprzeglad.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://satkurier.pl/news/253830/tvp-nie-wylaczy-telegazety-teletekst-ma-byc-rozwijany.html" target="_blank" rel="noopener noreferrer">SAT Kurier: „TVP nie wyłączy Telegazety, teletekst ma być rozwijany”</a><span class="source-note">Stanowisko Telewizji Polskiej w sprawie utrzymania Telegazety oraz jej roli w erze telewizji cyfrowej i internetu.</span></div><a class="source-domain" href="https://satkurier.pl/news/253830/tvp-nie-wylaczy-telegazety-teletekst-ma-byc-rozwijany.html" target="_blank" rel="noopener noreferrer">satkurier.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.wirtualnemedia.pl/tvp-telegazeta-liczba-uzytkownikow-dzialy-likwidacja-nadawcy,7345370173417952a" target="_blank" rel="noopener noreferrer">Wirtualne Media: Dane o liczbie użytkowników Telegazety TVP i wygaszanie teletekstu w Europie</a><span class="source-note">Zestawienie oglądalności (półtora miliona użytkowników miesięcznie według badań TVP), najpopularniejszych działów oraz decyzji nadawców publicznych w Wielkiej Brytanii, Norwegii i na Słowacji.</span></div><a class="source-domain" href="https://www.wirtualnemedia.pl/tvp-telegazeta-liczba-uzytkownikow-dzialy-likwidacja-nadawcy,7345370173417952a" target="_blank" rel="noopener noreferrer">wirtualnemedia.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><span class="source-title">Ustawa o radiofonii i telewizji (nowelizacja z 2011 roku): Udogodnienia dla osób z niepełnosprawnością słuchu i wzroku</span><span class="source-note">Ustawowy obowiązek nadawców dotyczący udziału programów z napisami dla niesłyszących, tłumaczem języka migowego lub audiodeskrypcją, rosnący od 5 procent do 50 procent czasu nadawania od 2024 roku.</span></div></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Reportaże radiowe i archiwalna prasa</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://trojka.polskieradio.pl/artykul/2888600,telegazeta-wciaz-przyciaga-miliony-jaka-przyszlosc-ja-czeka" target="_blank" rel="noopener noreferrer">Polskie Radio Trójka: „Telegazeta wciąż przyciąga miliony. Jaka przyszłość ją czeka?”</a><span class="source-note">Wypowiedzi redaktorów Adama Roszplewicza i Ryszarda Kalisza o kulisach tworzenia stron programowych, grafik w prostym edytorze oraz redagowania wiadomości sportowych.</span></div><a class="source-domain" href="https://trojka.polskieradio.pl/artykul/2888600,telegazeta-wciaz-przyciaga-miliony-jaka-przyszlosc-ja-czeka" target="_blank" rel="noopener noreferrer">trojka.polskieradio.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/749103,telegazeta-relikt-przeszlosci-wciaz-przyciaga-milion-czytelnikow.html" target="_blank" rel="noopener noreferrer">Dziennik Gazeta Prawna: „Telegazeta. Relikt przeszłości wciąż przyciąga milion czytelników”</a><span class="source-note">Struktura demograficzna i geograficzna odbiorców Telegazety (mieszkańcy wsi i mniejszych miast) oraz komentarz rzecznika TVP Jacka Rakowieckiego o zespole i kosztach utrzymania usługi.</span></div><a class="source-domain" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/749103,telegazeta-relikt-przeszlosci-wciaz-przyciaga-milion-czytelnikow.html" target="_blank" rel="noopener noreferrer">gazetaprawna.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://kobieta.interia.pl/zycie-i-styl/news-polski-internet-przed-internetem-wspomnienie-o-telegazecie,nId,6575113" target="_blank" rel="noopener noreferrer">Interia Kobieta: „Polski internet przed internetem. Wspomnienie o Telegazecie”</a><span class="source-note">Wspomnienia czytelników dotyczące ogłoszeń drobnych, notowań giełdowych, Łączki Telezajączka oraz znaczenia strony 777 dla osób słabosłyszących.</span></div><a class="source-domain" href="https://kobieta.interia.pl/zycie-i-styl/news-polski-internet-przed-internetem-wspomnienie-o-telegazecie,nId,6575113" target="_blank" rel="noopener noreferrer">kobieta.interia.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.newsweek.pl/polska/polityka/w-symetrii-tego-nie-zobaczycie-jak-wiezniowie-grypsowali-przez-telegazete/n069dmf" target="_blank" rel="noopener noreferrer">Newsweek Polska: „Jak więźniowie grypsowali przez telegazetę”</a><span class="source-note">Opis wykorzystywania czatów SMS w teletekście do przekazywania wiadomości osadzonym oraz wypowiedź rzeczniczki Służby Więziennej płk Luizy Sałapy o wycofaniu pilotów z sal telewizyjnych.</span></div><a class="source-domain" href="https://www.newsweek.pl/polska/polityka/w-symetrii-tego-nie-zobaczycie-jak-wiezniowie-grypsowali-przez-telegazete/n069dmf" target="_blank" rel="noopener noreferrer">newsweek.pl ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://natemat.pl/284821,osadzeni-w-wiezieniach-komunikuja-sie-za-posrednictwem-telegazety" target="_blank" rel="noopener noreferrer">naTemat.pl: „Osadzeni w więzieniach komunikują się za pośrednictwem telegazety”</a><span class="source-note">Relacje funkcjonariuszy Służby Więziennej o obchodzeniu zakazów i roli pasków oraz stron teletekstu w nieformalnej komunikacji.</span></div><a class="source-domain" href="https://natemat.pl/284821,osadzeni-w-wiezieniach-komunikuja-sie-za-posrednictwem-telegazety" target="_blank" rel="noopener noreferrer">natemat.pl ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><span class="source-title">Tygodnik „Przekrój” (1989, 1993 i 1999): Archiwalne artykuły o Telegazecie oraz wiersz Ludwika Jerzego Kerna</span><span class="source-note">Dane o tysiącu odbiorników z dekoderem na starcie w 1989 roku, wzroście czytelnictwa do 15 procent telewidzów w 1993 roku oraz zapowiedź wejścia Telegazety do internetu na dziesięciolecie w 1999 roku.</span></div></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Telegazeta TVP ruszyła w Jedynce 29 grudnia 1988 roku z inicjatywy Czesława Berendy, gdy w Polsce działało zaledwie około tysiąca telewizorów z dekoderem teletekstu. Przetrwała internet i wyłączenie telewizji analogowej, a według danych przywoływanych przez TVP wciąż przyciągała półtora miliona czytelników miesięcznie, choć w zakładach karnych przez czaty SMS zniknęły z jej powodu piloty.</p><p>Poniżej znajduje się zestawienie opracowań historycznych, aktów prawnych, reportaży radiowych i prasowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">11 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Opracowania historyczne, dane rynkowe i prawo</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://ozkultura.pl/node/2458" target="_blank" rel="noopener noreferrer">OZKultura.pl: „Krótka historia Telewizyjnej Gazety (Telegazety)”</a><span class="source-note">Początki Telegazety TVP na przełomie lat 1988 i 1989, postać twórcy Czesława Berendy oraz uruchomienie napisów dla niesłyszących na stronie 777 w dniu 1 stycznia 1994 roku.</span></div><a class="source-domain" href="https://ozkultura.pl/node/2458" target="_blank" rel="noopener noreferrer">ozkultura.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.tygodnikprzeglad.pl/telegazeta-777/" target="_blank" rel="noopener noreferrer">Tygodnik Przegląd: Historia strony 777 Telegazety TVP</a><span class="source-note">Kulisy pracy zespołu redakcyjnego nad napisami dla niesłyszących, zaczynając od filmu „Rio Grande”, oraz znaczenie teletekstu jako prostego źródła przekazu.</span></div><a class="source-domain" href="https://www.tygodnikprzeglad.pl/telegazeta-777/" target="_blank" rel="noopener noreferrer">tygodnikprzeglad.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://satkurier.pl/news/253830/tvp-nie-wylaczy-telegazety-teletekst-ma-byc-rozwijany.html" target="_blank" rel="noopener noreferrer">SAT Kurier: „TVP nie wyłączy Telegazety, teletekst ma być rozwijany”</a><span class="source-note">Stanowisko Telewizji Polskiej w sprawie utrzymania Telegazety oraz jej roli w erze telewizji cyfrowej i internetu.</span></div><a class="source-domain" href="https://satkurier.pl/news/253830/tvp-nie-wylaczy-telegazety-teletekst-ma-byc-rozwijany.html" target="_blank" rel="noopener noreferrer">satkurier.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.wirtualnemedia.pl/tvp-telegazeta-liczba-uzytkownikow-dzialy-likwidacja-nadawcy,7345370173417952a" target="_blank" rel="noopener noreferrer">Wirtualne Media: Dane o liczbie użytkowników Telegazety TVP i wygaszanie teletekstu w Europie</a><span class="source-note">Zestawienie oglądalności (półtora miliona użytkowników miesięcznie według badań TVP), najpopularniejszych działów oraz decyzji nadawców publicznych w Wielkiej Brytanii, Norwegii i na Słowacji.</span></div><a class="source-domain" href="https://www.wirtualnemedia.pl/tvp-telegazeta-liczba-uzytkownikow-dzialy-likwidacja-nadawcy,7345370173417952a" target="_blank" rel="noopener noreferrer">wirtualnemedia.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><span class="source-title">Ustawa o radiofonii i telewizji (nowelizacja z 2011 roku): Udogodnienia dla osób z niepełnosprawnością słuchu i wzroku</span><span class="source-note">Ustawowy obowiązek nadawców dotyczący udziału programów z napisami dla niesłyszących, tłumaczem języka migowego lub audiodeskrypcją, rosnący od 5 procent do 50 procent czasu nadawania od 2024 roku.</span></div></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Reportaże radiowe i archiwalna prasa</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://trojka.polskieradio.pl/artykul/2888600,telegazeta-wciaz-przyciaga-miliony-jaka-przyszlosc-ja-czeka" target="_blank" rel="noopener noreferrer">Polskie Radio Trójka: „Telegazeta wciąż przyciąga miliony. Jaka przyszłość ją czeka?”</a><span class="source-note">Wypowiedzi redaktorów Adama Roszplewicza i Ryszarda Kalisza o kulisach tworzenia stron programowych, grafik w prostym edytorze oraz redagowania wiadomości sportowych.</span></div><a class="source-domain" href="https://trojka.polskieradio.pl/artykul/2888600,telegazeta-wciaz-przyciaga-miliony-jaka-przyszlosc-ja-czeka" target="_blank" rel="noopener noreferrer">trojka.polskieradio.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/749103,telegazeta-relikt-przeszlosci-wciaz-przyciaga-milion-czytelnikow.html" target="_blank" rel="noopener noreferrer">Dziennik Gazeta Prawna: „Telegazeta. Relikt przeszłości wciąż przyciąga milion czytelników”</a><span class="source-note">Struktura demograficzna i geograficzna odbiorców Telegazety (mieszkańcy wsi i mniejszych miast) oraz komentarz rzecznika TVP Jacka Rakowieckiego o zespole i kosztach utrzymania usługi.</span></div><a class="source-domain" href="https://www.gazetaprawna.pl/wiadomosci/artykuly/749103,telegazeta-relikt-przeszlosci-wciaz-przyciaga-milion-czytelnikow.html" target="_blank" rel="noopener noreferrer">gazetaprawna.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://kobieta.interia.pl/zycie-i-styl/news-polski-internet-przed-internetem-wspomnienie-o-telegazecie,nId,6575113" target="_blank" rel="noopener noreferrer">Interia Kobieta: „Polski internet przed internetem. Wspomnienie o Telegazecie”</a><span class="source-note">Wspomnienia czytelników dotyczące ogłoszeń drobnych, notowań giełdowych, Łączki Telezajączka oraz znaczenia strony 777 dla osób słabosłyszących.</span></div><a class="source-domain" href="https://kobieta.interia.pl/zycie-i-styl/news-polski-internet-przed-internetem-wspomnienie-o-telegazecie,nId,6575113" target="_blank" rel="noopener noreferrer">kobieta.interia.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.newsweek.pl/polska/polityka/w-symetrii-tego-nie-zobaczycie-jak-wiezniowie-grypsowali-przez-telegazete/n069dmf" target="_blank" rel="noopener noreferrer">Newsweek Polska: „Jak więźniowie grypsowali przez telegazetę”</a><span class="source-note">Opis wykorzystywania czatów SMS w teletekście do przekazywania wiadomości osadzonym oraz wypowiedź rzeczniczki Służby Więziennej płk Luizy Sałapy o wycofaniu pilotów z sal telewizyjnych.</span></div><a class="source-domain" href="https://www.newsweek.pl/polska/polityka/w-symetrii-tego-nie-zobaczycie-jak-wiezniowie-grypsowali-przez-telegazete/n069dmf" target="_blank" rel="noopener noreferrer">newsweek.pl ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://natemat.pl/284821,osadzeni-w-wiezieniach-komunikuja-sie-za-posrednictwem-telegazety" target="_blank" rel="noopener noreferrer">naTemat.pl: „Osadzeni w więzieniach komunikują się za pośrednictwem telegazety”</a><span class="source-note">Relacje funkcjonariuszy Służby Więziennej o obchodzeniu zakazów i roli pasków oraz stron teletekstu w nieformalnej komunikacji.</span></div><a class="source-domain" href="https://natemat.pl/284821,osadzeni-w-wiezieniach-komunikuja-sie-za-posrednictwem-telegazety" target="_blank" rel="noopener noreferrer">natemat.pl ↗</a></li><li class="source-item"><span class="source-num">11</span><div class="source-main"><span class="source-title">Tygodnik „Przekrój” (1989, 1993 i 1999): Archiwalne artykuły o Telegazecie oraz wiersz Ludwika Jerzego Kerna</span><span class="source-note">Dane o tysiącu odbiorników z dekoderem na starcie w 1989 roku, wzroście czytelnictwa do 15 procent telewidzów w 1993 roku oraz zapowiedź wejścia Telegazety do internetu na dziesięciolecie w 1999 roku.</span></div></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">3 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

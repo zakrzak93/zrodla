@@ -4,23 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kurtyna - Historie zza sceny: źródła i bibliografia</title>
-  <meta name="description" content="Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.">
+  <meta name="description" content="Książki, akta, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.">
   <link rel="canonical" href="https://zrodla.nos.com.pl/kurtyna/">
   <meta property="og:title" content="Kurtyna - Historie zza sceny: źródła i bibliografia">
-  <meta property="og:description" content="Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.">
+  <meta property="og:description" content="Książki, akta, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container">
     <section class="hero">
   <div>
-    <span class="hero-eyebrow">Archiwum kanału · KUR</span>
+    <span class="hero-eyebrow">Teczka kanału · 01 / KUR</span>
     <h1>Kurtyna - Historie zza sceny</h1>
-    <p>Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.</p>
+    <p>Książki, akta, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.</p>
   </div>
   <div class="hero-ledger" aria-label="Statystyki archiwum">
   <div class="ledger-stat">
@@ -38,23 +67,45 @@
 </div>
 </section>
 
-<div class="catalog-toolbar">
-  <div class="search-box">
-    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-    <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
+<a class="featured-episode" href="/kurtyna/ksu-idz-pod-prad/">
+  <div class="featured-thumb">
+    <img src="https://i.ytimg.com/vi/ih2Ky5kdP-c/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ih2Ky5kdP-c/hqdefault.jpg';" alt="Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?">
   </div>
-  <span class="section-label" id="visibleCount">36 poz.</span>
+  <div class="featured-body">
+    <div>
+      <div class="featured-kicker">
+        <span style="color:#b8292b;font-weight:700;">Najnowszy odcinek · Kurtyna</span>
+        <span style="color:var(--subtle);">2026.12.05</span>
+      </div>
+      <h2 class="featured-title">Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?</h2>
+      <p class="featured-excerpt">Jesienią 2024 roku do kin wszedł film „Idź pod prąd”, który kilka miesięcy później podbił Netfliksa. Sam Eugeniusz „Siczka” Olejarczyk przyznał wprost, że 70 procent to fakty, a reszta to filmowe „kity”.</p>
+    </div>
+    <div class="featured-foot">
+      <span style="color:var(--muted);">Źródła: <strong style="color:var(--ink);">15</strong> · Montaż: <strong style="color:var(--ink);">9</strong></span>
+      <span class="featured-cta">Otwórz teczkę →</span>
+    </div>
+  </div>
+</a>
+<div class="catalog-toolbar">
+  <h2 class="catalog-heading">Wszystkie teczki odcinków</h2>
+  <div class="catalog-controls">
+    <div class="search-box">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="searchInput" class="search-input" type="search" placeholder="Szukaj po tytule lub temacie..." aria-label="Szukaj odcinka">
+    </div>
+    <span class="section-label" id="visibleCount">36 poz.</span>
+  </div>
 </div>
 <div class="episode-grid" id="episodeGrid"><a class="episode-card" href="/kurtyna/ksu-idz-pod-prad/" data-search="czego „idź pod prąd” nie pokazał o ksu i siczce? kurtyna kurtyna - historie zza sceny ksu-idz-pod-prad">
   <div class="card-thumb">
   <img src="https://i.ytimg.com/vi/ih2Ky5kdP-c/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ih2Ky5kdP-c/hqdefault.jpg';" alt="Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.12.05</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?</h2>
+    <h3 class="card-title">Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?</h3>
     <p class="card-excerpt">Jesienią 2024 roku do kin wszedł film „Idź pod prąd”, który kilka miesięcy później podbił Netfliksa. Sam Eugeniusz „Siczka” Olejarczyk przyznał wprost, że 70 procent to fakty, a reszta to filmowe „kity”.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>15</strong></span>
@@ -67,11 +118,11 @@
   <img src="https://i.ytimg.com/vi/SiV97Sy14_U/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/SiV97Sy14_U/hqdefault.jpg';" alt="Łosowski kontra Skawiński. Kto naprawdę ma prawo do Kombi?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.12.03</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Łosowski kontra Skawiński. Kto naprawdę ma prawo do Kombi?</h2>
+    <h3 class="card-title">Łosowski kontra Skawiński. Kto naprawdę ma prawo do Kombi?</h3>
     <p class="card-excerpt">Przez ponad dekadę dwie grupy o niemal identycznej nazwie toczyły spór o prawo do marki Kombi przed urzędami patentowymi w Polsce, w Alicante oraz przed Sądem Unii Europejskiej w Luksemburgu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -84,11 +135,11 @@
   <img src="https://i.ytimg.com/vi/oo_GEdzqj7M/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/oo_GEdzqj7M/hqdefault.jpg';" alt="Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.12.01</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej</h2>
+    <h3 class="card-title">Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej</h3>
     <p class="card-excerpt">W 1982 roku Izabela Trojanowska wyjechała na koncerty do Holandii. W Warszawie czekały na nią mieszkanie, etat w Teatrze Syrena i kolejne role. Kiedy jednak w polskim konsulacie w Kolonii chciała uporządkować dokumenty, usłyszała odmowę.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>7</strong></span>
@@ -101,11 +152,11 @@
   <img src="https://i.ytimg.com/vi/pc5J3nUE93k/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/pc5J3nUE93k/hqdefault.jpg';" alt="Co się stało z Eweliną Flintą? 19 lat bez płyty" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.28</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Co się stało z Eweliną Flintą? 19 lat bez płyty</h2>
+    <h3 class="card-title">Co się stało z Eweliną Flintą? 19 lat bez płyty</h3>
     <p class="card-excerpt">W 2003 roku Ewelina Flinta jako jedyna z solowych debiutantów pierwszego „Idola” zdobyła Złotą Płytę, choć w finale zajęła 2. miejsce. Po sukcesie „Żałuję” i duetu z Łukaszem Zagrobelnym na jej trzeci solowy album słuchacze czekali jednak 19 lat.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>20</strong></span>
@@ -118,11 +169,11 @@
   <img src="https://i.ytimg.com/vi/F8Try1j1EfQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/F8Try1j1EfQ/hqdefault.jpg';" alt="Kto stał za „Smerfnymi Hitami” i jak ta kaseta trafiła do naszych domów?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.25</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Kto stał za „Smerfnymi Hitami” i jak ta kaseta trafiła do naszych domów?</h2>
+    <h3 class="card-title">Kto stał za „Smerfnymi Hitami” i jak ta kaseta trafiła do naszych domów?</h3>
     <p class="card-excerpt">W 1997 roku pierwsza część „Smerfnych Hitów” zdobyła w Polsce cztery platyny, czyli dwa razy więcej niż debiut Spice Girls z tej samej wytwórni, a w całej Europie Smerfy sprzedały w trzy lata 8 milionów płyt, mimo że stacje radiowe nie chciały puszczać tych piosenek.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -135,11 +186,11 @@
   <img src="https://i.ytimg.com/vi/-udmlS9Wxr8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/-udmlS9Wxr8/hqdefault.jpg';" alt="Film syna kontra teczka IPN. Prawdziwa historia Violetty Villas" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.22</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Film syna kontra teczka IPN. Prawdziwa historia Violetty Villas</h2>
+    <h3 class="card-title">Film syna kontra teczka IPN. Prawdziwa historia Violetty Villas</h3>
     <p class="card-excerpt">Jesienią 2026 roku na ekranach pojawił się film „Violetta Villas” w reżyserii Karoliny Bielawskiej, oparty na wspomnieniach syna artystki, Krzysztofa Gospodarka. W odcinku zestawiamy ekranową opowieść o naciskach i szantażu paszportowym bezpieki z aktami zgromadzonymi w Instytucie Pamięci Narodowej oraz ustaleniami biografów dotyczącymi kontaktów piosenkarki ze służbami PRL pod kryptonimem „Gabriella”.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -152,11 +203,11 @@
   <img src="https://i.ytimg.com/vi/fD-1bsIaY8M/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/fD-1bsIaY8M/hqdefault.jpg';" alt="Jeden podpis zniszczył zespół. Wojna o szyld TSA" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.19</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jeden podpis zniszczył zespół. Wojna o szyld TSA</h2>
+    <h3 class="card-title">Jeden podpis zniszczył zespół. Wojna o szyld TSA</h3>
     <p class="card-excerpt">W czerwcu 2019 roku między Andrzejem Nowakiem a Januszem Niekraszem i Markiem Kapłonem wybuchł otwarty spór o prawa do nazwy i logo TSA. Choć założyciel grupy zarejestrował znak w Urzędzie Patentowym, w lutym 2019 roku prawo ochronne zostało unieważnione na podstawie opolskiej ugody sądowej z 2000 roku, co doprowadziło do równoległego funkcjonowania dwóch składów pod tym samym szyldem.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -169,11 +220,11 @@
   <img src="https://i.ytimg.com/vi/_b34ttW1yHs/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_b34ttW1yHs/hqdefault.jpg';" alt="Złota płyta za dwie butelki, jak Jary stracił głos u szczytu sławy?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.16</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Złota płyta za dwie butelki, jak Jary stracił głos u szczytu sławy?</h2>
+    <h3 class="card-title">Złota płyta za dwie butelki, jak Jary stracił głos u szczytu sławy?</h3>
     <p class="card-excerpt">W 1984 roku tłum fanów Oddziału Zamkniętego blokował Nowy Świat w Warszawie, a zaledwie rok później wokalista Krzysztof „Jary” Jaryczewski stracił głos i odszedł z zespołu u szczytu popularności. W odcinku opisujemy początki grupy na Mokotowie, sukces płyt „Oddział Zamknięty” i „Reda by Night”, kilkanaście lat ciężkiego uzależnienia, przeszczep wątroby z 2017 roku oraz spór prawny z Wojciechem Łuczajem Pogorzelskim.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -186,11 +237,11 @@
   <img src="https://i.ytimg.com/vi/Ac-QurFUEE8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Ac-QurFUEE8/hqdefault.jpg';" alt="Wymazana z historii zespołu. Prawda o odejściu Okupnik z Blue Cafe" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.13</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wymazana z historii zespołu. Prawda o odejściu Okupnik z Blue Cafe</h2>
+    <h3 class="card-title">Wymazana z historii zespołu. Prawda o odejściu Okupnik z Blue Cafe</h3>
     <p class="card-excerpt">We wrześniu 2005 roku Tatiana Okupnik rozstała się z Blue Café po siedmiu latach współpracy, mimo platynowego debiutu „Fanaberia” i złotego albumu „Demi-sec”. W odcinku konfrontujemy sensacyjne doniesienia tabloidów z wypowiedziami wokalistki w programie Magdy Mołek oraz późniejszym komentarzem Pawła Ruraka-Sokala dla Plejady, śledząc także wejście Dominiki Gawędy i powrót przeboju „You May Be in Love” w 2025 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -203,11 +254,11 @@
   <img src="https://i.ytimg.com/vi/_C-UCpAHjyI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_C-UCpAHjyI/hqdefault.jpg';" alt="Wojna o Republikę. Dlaczego muzycy poszli na noże?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.11</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wojna o Republikę. Dlaczego muzycy poszli na noże?</h2>
+    <h3 class="card-title">Wojna o Republikę. Dlaczego muzycy poszli na noże?</h3>
     <p class="card-excerpt">Odcinek przedstawia losy grupy Republika od powstania w toruńskim klubie Od Nowa i kryzysu z 1986 roku, przez solową twórczość Grzegorza Ciechowskiego jako Obywatel G.C. oraz powrót zespołu w latach dziewięćdziesiątych, aż po proces sądowy między Zbigniewem Krzywańskim a Anną Skrobiszewską o prawo do nazwy i spuścizny formacji.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -220,11 +271,11 @@
   <img src="https://i.ytimg.com/vi/3OTMgn62mEY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/3OTMgn62mEY/hqdefault.jpg';" alt="Wojna o „Szklaną pogodę”. Dlaczego liderzy Lombardu poszli do sądu?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.09</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wojna o „Szklaną pogodę”. Dlaczego liderzy Lombardu poszli do sądu?</h2>
+    <h3 class="card-title">Wojna o „Szklaną pogodę”. Dlaczego liderzy Lombardu poszli do sądu?</h3>
     <p class="card-excerpt">Po latach wspólnych przebojów konflikt między Małgorzatą Ostrowską a Grzegorzem Stróżniakiem przeniósł się ze sceny na salę sądową. W odcinku wracamy do początków grupy Lombard w Poznaniu, odejścia Wandy Kwietniewskiej, rozstań liderów w 1988 i 1999 roku oraz sporu o wykonywanie utworów z repertuaru zespołu, zakończonego prawomocnym wyrokiem Sądu Apelacyjnego w Poznaniu w czerwcu 2021 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -237,11 +288,11 @@
   <img src="https://i.ytimg.com/vi/GIdlNtaRR9k/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/GIdlNtaRR9k/hqdefault.jpg';" alt="Wszedł do polityki i stracił fortunę. Cena decyzji Kukiza" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.07</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wszedł do polityki i stracił fortunę. Cena decyzji Kukiza</h2>
+    <h3 class="card-title">Wszedł do polityki i stracił fortunę. Cena decyzji Kukiza</h3>
     <p class="card-excerpt">Od sceny festiwalu w Jarocinie i przebojów Aya RL oraz zespołu Piersi aż po sejmowe ławy i głosowanie nad nowelizacją ustawy medialnej w 2021 roku. Odcinek podsumowuje, jaką cenę zawodową, towarzyską i finansową zapłacił Paweł Kukiz za wejście do polityki.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -254,11 +305,11 @@
   <img src="https://i.ytimg.com/vi/R_9tAW36qgI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/R_9tAW36qgI/hqdefault.jpg';" alt="Pieniądze, dolary i chałtury. Jak bogate było Lady Pank?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.05</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Pieniądze, dolary i chałtury. Jak bogate było Lady Pank?</h2>
+    <h3 class="card-title">Pieniądze, dolary i chałtury. Jak bogate było Lady Pank?</h3>
     <p class="card-excerpt">W pierwszej połowie lat osiemdziesiątych zespół Lady Pank zapełniał największe hale w Polsce i potrafił grać po kilka koncertów dziennie, ale oficjalne stawki estradowe wyznaczało Ministerstwo Kultury i Sztuki. Odcinek analizuje realne zarobki Jana Borysewicza i Janusza Panasewicza, rolę państwowych Estrad, zyski z plakatów oraz rozliczenia tantiem.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -271,11 +322,11 @@
   <img src="https://i.ytimg.com/vi/8KZOS-7xRgE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/8KZOS-7xRgE/hqdefault.jpg';" alt="Dlaczego Hołdys nigdy nie wybaczył Markowskiemu?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.02</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego Hołdys nigdy nie wybaczył Markowskiemu?</h2>
+    <h3 class="card-title">Dlaczego Hołdys nigdy nie wybaczył Markowskiemu?</h3>
     <p class="card-excerpt">Zbigniew Hołdys skomponował największe przeboje Perfectu, a Grzegorz Markowski nadał im rozpoznawalny głos. Odcinek opisuje kulisy pierwszego rozwiązania zespołu w styczniu 1983 roku, koncert na Stadionie Dziesięciolecia z biletami na rok 2000, spór o wydanie płyty z gdańskiej Hali Olivia oraz reaktywację formacji bez jej założyciela.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -288,11 +339,11 @@
   <img src="https://i.ytimg.com/vi/2pTk-qNb_WI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/2pTk-qNb_WI/hqdefault.jpg';" alt="Odszedł u szczytu sławy. Prawdziwy powód rozłamu w Myslovitz" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.29</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Odszedł u szczytu sławy. Prawdziwy powód rozłamu w Myslovitz</h2>
+    <h3 class="card-title">Odszedł u szczytu sławy. Prawdziwy powód rozłamu w Myslovitz</h3>
     <p class="card-excerpt">W kwietniu 2012 roku muzycy Myslovitz i Artur Rojek ogłosili w krótkim komunikacie, że zgodnie kończą współpracę po dwudziestu latach wspólnego grania. Odcinek śledzi narastające napięcia wokół podpisów pod piosenkami, wyjazdów zagranicznych, nieopublikowanego wywiadu w poznańskim Hotelu Rzymskim oraz echa tego sporu na gali Fryderyków w 2024 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -305,11 +356,11 @@
   <img src="https://i.ytimg.com/vi/5n_G-TbpQFw/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5n_G-TbpQFw/hqdefault.jpg';" alt="Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.26</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?</h2>
+    <h3 class="card-title">Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?</h3>
     <p class="card-excerpt">Przez dziesięciolecia piosenka „Biały miś” funkcjonowała jako utwór anonimowy lub przypisywany Mirosławowi Górskiemu, a w latach dziewięćdziesiątych ogromną popularność przyniosła jej wersja zespołu Top One. Odcinek przedstawia rozpoczętą w 2015 roku batalię przed Sądem Okręgowym w Gdańsku, w której Janusz Kreft i Jan Tarka dowodzili, że utwór powstał już w latach sześćdziesiątych.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -322,11 +373,11 @@
   <img src="https://i.ytimg.com/vi/T_oLfR38K1k/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/T_oLfR38K1k/hqdefault.jpg';" alt="Co Polska zmyśliła na temat Czesława Niemena?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.23</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Co Polska zmyśliła na temat Czesława Niemena?</h2>
+    <h3 class="card-title">Co Polska zmyśliła na temat Czesława Niemena?</h3>
     <p class="card-excerpt">Czesław Niemen był zdeklarowanym abstynentem, a mimo to przez lata krążyły o nim historie o alkoholowych skandalach i rzekomym poparciu dla władz PRL. Odcinek rozlicza się z trzema mitami narosłymi wokół artysty: złośliwym montażem dokumentu „Sukces” Marka Piwowskiego z 1968 roku, całkowicie zmyśloną plotką o koncercie w Radomsku z 1971 roku oraz zmanipulowanym w Dzienniku Telewizyjnym wywiadem z grudnia 1981 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -339,11 +390,11 @@
   <img src="https://i.ytimg.com/vi/ui5ZWtV1SDs/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ui5ZWtV1SDs/hqdefault.jpg';" alt="Byli na szczycie i nagle pękli. Dlaczego Mlynkova odeszła?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.21</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Byli na szczycie i nagle pękli. Dlaczego Mlynkova odeszła?</h2>
+    <h3 class="card-title">Byli na szczycie i nagle pękli. Dlaczego Mlynkova odeszła?</h3>
     <p class="card-excerpt">Melodia przeboju „Czerwone korale” grupy Brathanki pojawiła się już w 1979 roku na węgierskim nagraniu Ferenca Sebő, co po sukcesie płyty „Ano!” doprowadziło do sporu o autorstwo i ugody dotyczącej tantiem. Po paśmie sukcesów z początku lat 2000. relacje między muzykami a Haliną Mlynkovą załamały się, wokalistka rozstała się z zespołem w trakcie ciąży, jej głos zastąpiono na trzecim albumie „Galoop”, a po latach wybuchł spór o wykonanie przeboju w Opolu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -356,11 +407,11 @@
   <img src="https://i.ytimg.com/vi/k0ZRutQ-Pi8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/k0ZRutQ-Pi8/hqdefault.jpg';" alt="Przekłamania w „Mniej obcy”. Jak było naprawdę z Lady Pank?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.18</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Przekłamania w „Mniej obcy”. Jak było naprawdę z Lady Pank?</h2>
+    <h3 class="card-title">Przekłamania w „Mniej obcy”. Jak było naprawdę z Lady Pank?</h3>
     <p class="card-excerpt">Film fabularny „Mniej obcy” z 2026 roku w reżyserii Kristoffera Rusa pokazuje drogę Jana Borysewicza od odejścia z Budki Suflera po powstanie Lady Pank. Zestawienie scenariusza ze wspomnieniami muzyków i publicznym sprostowaniem córki gitarzysty Joanny Borysewicz ujawnia szereg zmian względem faktów, w tym okoliczności dołączenia Janusza Panasewicza, bójki z Andrzejem Mogielnickim oraz aresztowania we Wrocławiu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -373,11 +424,11 @@
   <img src="https://i.ytimg.com/vi/qhz-8TLbK10/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qhz-8TLbK10/hqdefault.jpg';" alt="Ludzie umierali w tunelu, a muzyka grała. Dlaczego nie przerwano Love Parade?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.15</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ludzie umierali w tunelu, a muzyka grała. Dlaczego nie przerwano Love Parade?</h2>
+    <h3 class="card-title">Ludzie umierali w tunelu, a muzyka grała. Dlaczego nie przerwano Love Parade?</h3>
     <p class="card-excerpt">24 lipca 2010 roku podczas parady Love Parade w Duisburgu w ścisku na rampie prowadzącej na teren dawnego dworca towarowego zginęło 21 osób, a ponad 650 zostało rannych. Mimo wcześniejszych ostrzeżeń komendanta policji w Bochum Thomasa Wennera, straży pożarnej oraz miejskich urzędników wydano zgodę na imprezę, a ciągnący się proces przed Sądem Krajowym w Duisburgu zakończył się w maju 2020 roku umorzeniem bez wyroku skazującego.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -390,11 +441,11 @@
   <img src="https://i.ytimg.com/vi/ylbcGwKctaQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ylbcGwKctaQ/hqdefault.jpg';" alt="Mieli być przeciwieństwem MTV. Skończyli pod jego logo!" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.12</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Mieli być przeciwieństwem MTV. Skończyli pod jego logo!</h2>
+    <h3 class="card-title">Mieli być przeciwieństwem MTV. Skończyli pod jego logo!</h3>
     <p class="card-excerpt">Atomic TV wystartowało w polskich kablówkach w drugiej połowie lat 90. jako rodzima alternatywa dla anglojęzycznego MTV, emitując kultowe programy „Dzika Szafa Grająca”, „Bunkier” oraz „Pieprz”. W 2000 roku stacja została przekształcona w MTV Polska w wyniku decyzji właścicielskich z udziałem koncernu PolyGram, spółki Planet 24 Boba Geldofa i operatora UPC, na tle rywalizacji z VIVA Polska.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -407,11 +458,11 @@
   <img src="https://i.ytimg.com/vi/tPBRKq70Z_g/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/tPBRKq70Z_g/hqdefault.jpg';" alt="Dostał 5 procent od płyty, która zbudowała Virgin" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.10</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dostał 5 procent od płyty, która zbudowała Virgin</h2>
+    <h3 class="card-title">Dostał 5 procent od płyty, która zbudowała Virgin</h3>
     <p class="card-excerpt">W 1973 roku dziewiętnastoletni Mike Oldfield wydał w raczkującej wytwórni Virgin Records instrumentalny album „Tubular Bells”, otrzymując na mocy pierwotnej umowy zaledwie 5 procent tantiem. Wielomilionowa sprzedaż płyty położyła fundament pod biznesowe imperium Richarda Bransona, jednak spory o wynagrodzenie i naciski na komercyjne przeboje doprowadziły do głębokiego konfliktu oraz ukrytej wiadomości alfabetem Morse’a na płycie „Amarok” z 1990 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -424,11 +475,11 @@
   <img src="https://i.ytimg.com/vi/V2B_CIS-xpY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/V2B_CIS-xpY/hqdefault.jpg';" alt="Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.07</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat</h2>
+    <h3 class="card-title">Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat</h3>
     <p class="card-excerpt">W 2004 roku szwedzki producent Eric Prydz wydał singiel „Call on Me” z ponownie nagranym wokalem Steve’a Winwooda z piosenki „Valerie” z 1982 roku. Kontrowersyjny teledysk z salą aerobiku w reżyserii Huse Monfaradiego powstał bez zgody artysty, który od 2005 roku przez dwadzieścia lat konsekwentnie odmawiał grania utworu na żywo, budując własną markę pod aliasami Pryda i Cirez D oraz w ramach widowisk EPIC i HOLOSPHERE, zanim w marcu 2025 roku zagrał go ponownie w Austin.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -441,11 +492,11 @@
   <img src="https://i.ytimg.com/vi/Kg1p3QX7QEE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Kg1p3QX7QEE/hqdefault.jpg';" alt="Wytwórnia chciała wyrzucić Shinodę. Chester się nie zgodził" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.04</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wytwórnia chciała wyrzucić Shinodę. Chester się nie zgodził</h2>
+    <h3 class="card-title">Wytwórnia chciała wyrzucić Shinodę. Chester się nie zgodził</h3>
     <p class="card-excerpt">W 2000 roku podczas nagrań debiutanckiego albumu Linkin Park ludzie z wytwórni namawiali Chestera Benningtona, by odsunąć Mike’a Shinodę i zrobić z wokalisty jedynego frontmana. Cztery lata później to właśnie Shinoda wyprodukował i zmiksował wspólny minialbum „Collision Course” z Jayem-Z, który dotarł na pierwsze miejsce listy Billboard 200 i przyniósł grupie nagrodę Grammy za „Numb/Encore”.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -458,11 +509,11 @@
   <img src="https://i.ytimg.com/vi/hyxp7mEcUMk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/hyxp7mEcUMk/hqdefault.jpg';" alt="Mirek Breguła kończył za niego zdania. Potem było odwrotnie" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.02</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Mirek Breguła kończył za niego zdania. Potem było odwrotnie</h2>
+    <h3 class="card-title">Mirek Breguła kończył za niego zdania. Potem było odwrotnie</h3>
     <p class="card-excerpt">W latach 80. w wywiadach zespołu Universe mówił wyłącznie Mirosław Breguła, a Henryk Czich stał obok i kiwał głową, ukrywając silne jąkanie. W 1983 roku zdobyli drugą nagrodę na festiwalu w Opolu za „Mr. Lennona”, jednak na pierwszą płytę długogrającą musieli czekać aż do początków lat 90., a w 2000 roku Czich przeszedł terapię mowy i kilka lat później zaczął zastępować chorego przyjaciela na scenie.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -475,11 +526,11 @@
   <img src="https://i.ytimg.com/vi/sRlmMyFotpI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/sRlmMyFotpI/hqdefault.jpg';" alt="Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.30</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?</h2>
+    <h3 class="card-title">Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?</h3>
     <p class="card-excerpt">Płyta „Secrets” z 1996 roku oraz ballada „Un-Break My Heart” przyniosły Toni Braxton światowy sukces i nagrody Grammy, a sprzedaż albumu przekroczyła piętnaście milionów egzemplarzy. Według relacji artystki jej umowa z LaFace Records zapewniała około trzydziestu pięciu centów od płyty przed potrąceniem kosztów produkcji i promocji, co zakończyło się sporem sądowym i dwoma bankructwami w 1998 oraz 2010 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -492,11 +543,11 @@
   <img src="https://i.ytimg.com/vi/WBDgvTqC18E/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/WBDgvTqC18E/hqdefault.jpg';" alt="Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.28</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku</h2>
+    <h3 class="card-title">Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku</h3>
     <p class="card-excerpt">Po debiucie „Goodies”, który przez siedem tygodni utrzymywał się na szczycie listy Billboard Hot 100, Ciara wpadła w wieloletni spór z wytwórnią Jive Records wokół premier albumów „Fantasy Ride” oraz „Basic Instinct”. Kiedy na teledysk do „Gimmie Dat” wyłożyła z własnej kieszeni ponad sto tysięcy dolarów bez wsparcia radiowego wytwórni, w lutym 2011 roku poprosiła na Facebooku o zwolnienie z kontraktu, a później odzyskała własne nagrania i założyła wytwórnię Beauty Marks Entertainment.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -509,11 +560,11 @@
   <img src="https://i.ytimg.com/vi/OEfIffqui-g/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/OEfIffqui-g/hqdefault.jpg';" alt="Najsłynniejsze smyczki lat 90. Kto naprawdę je napisał?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.26</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Najsłynniejsze smyczki lat 90. Kto naprawdę je napisał?</h2>
+    <h3 class="card-title">Najsłynniejsze smyczki lat 90. Kto naprawdę je napisał?</h3>
     <p class="card-excerpt">Zespół The Verve wykupił od Decca Records licencję na wykorzystanie czterotaktowego sampla z orkiestrowej wersji „The Last Time” Andrew Oldham Orchestra, nie zabezpieczając jednak praw do samej kompozycji należących do firmy ABKCO Allena Kleina. W 1997 roku Richard Ashcroft został zmuszony do oddania stu procent praw autorskich Mickowi Jaggerowi i Keithowi Richardsowi za tysiąc dolarów, a dopiero w maju 2019 roku obaj muzycy zrzekli się swojej części tantiem autorskich na rzecz twórcy przeboju.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -526,11 +577,11 @@
   <img src="https://i.ytimg.com/vi/6ntSO1agH48/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/6ntSO1agH48/hqdefault.jpg';" alt="Cała Europa znała „Boys”. O karierze Sabriny decydował menedżer" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.23</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Cała Europa znała „Boys”. O karierze Sabriny decydował menedżer</h2>
+    <h3 class="card-title">Cała Europa znała „Boys”. O karierze Sabriny decydował menedżer</h3>
     <p class="card-excerpt">W 1987 roku dziewiętnastoletnia Sabrina Salerno nagrała przebój „Boys (Summertime Love)”, który za sprawą teledysku nakręconego w basenie w Jesolo podbił europejskie listy sprzedaży i przyniósł jej ponad półtora miliona sprzedanych singli. W kolejnych latach o repertuarze i zagranicznych propozycjach, w tym albumach ze Stock Aitken Waterman, Seymourem Steinem oraz Nile’em Rodgersem, decydował jednak menedżer artystki, zanim wokalistka postawiła na samodzielne nagrania i występy sceniczne.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -543,11 +594,11 @@
   <img src="https://i.ytimg.com/vi/M6ebyHfkASk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/M6ebyHfkASk/hqdefault.jpg';" alt="Mąż zdradził ją z przyjaciółką. Shania Twain wyszła za jej męża" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.20</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Mąż zdradził ją z przyjaciółką. Shania Twain wyszła za jej męża</h2>
+    <h3 class="card-title">Mąż zdradził ją z przyjaciółką. Shania Twain wyszła za jej męża</h3>
     <p class="card-excerpt">Shania Twain sprzedała 40 milionów egzemplarzy albumu „Come On Over” i sprawiła, że konserwatywna scena z Nashville śpiewała popowe refreny. W szczycie sławy zachorowała jednak na boreliozę, straciła kontrolę nad strunami głosowymi w wyniku dysfonii, a jej małżeństwo z producentem Robertem Johnem „Muttem” Lange rozpadło się po jego romansie z jej bliską przyjaciółką.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -560,11 +611,11 @@
   <img src="https://i.ytimg.com/vi/4okcEXyhXfo/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/4okcEXyhXfo/hqdefault.jpg';" alt="Groove Coverage: ich stare hity wróciły. Nowe wersje wygrywają" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.18</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Groove Coverage: ich stare hity wróciły. Nowe wersje wygrywają</h2>
+    <h3 class="card-title">Groove Coverage: ich stare hity wróciły. Nowe wersje wygrywają</h3>
     <p class="card-excerpt">„Moonlight Shadow”, „God Is a Girl” i „Poison” na początku lat dwutysięcznych królowały na szkolnych dyskotekach i składankach eurodance. Po latach niemiecki projekt Groove Coverage wrócił za sprawą nowych wersji nagranych z duetem W&amp;W, które w streamingu osiągają wyniki wyższe niż klasyczne wydania sprzed dwóch dekad.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -577,11 +628,11 @@
   <img src="https://i.ytimg.com/vi/84uPS90ZlpA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/84uPS90ZlpA/hqdefault.jpg';" alt="Ten wywiad miał uciszyć oskarżenia wobec New Kids on the Block" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.16</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ten wywiad miał uciszyć oskarżenia wobec New Kids on the Block</h2>
+    <h3 class="card-title">Ten wywiad miał uciszyć oskarżenia wobec New Kids on the Block</h3>
     <p class="card-excerpt">Na początku lat dziewięćdziesiątych New Kids on the Block wyprzedzali Michaela Jacksona i Madonnę na liście najlepiej zarabiających gwiazd magazynu Forbes. Kiedy były dyrektor muzyczny Gregory McPherson publicznie zarzucił im playback oraz podstawione wokale na płytach, grupa przerwała trasę w Australii i przyleciała zaśpiewać na żywo w programie Arsenio Halla.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -594,11 +645,11 @@
   <img src="https://i.ytimg.com/vi/uQJN727owzo/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/uQJN727owzo/hqdefault.jpg';" alt="Pamiętasz ten klip z MTV? Za Jamiroquai stał cały zespół" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.14</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Pamiętasz ten klip z MTV? Za Jamiroquai stał cały zespół</h2>
+    <h3 class="card-title">Pamiętasz ten klip z MTV? Za Jamiroquai stał cały zespół</h3>
     <p class="card-excerpt">Wielki kapelusz i uciekająca podłoga z teledysku „Virtual Insanity” uczyniły z Jaya Kaya symbol Jamiroquai, ale wczesne brzmienie grupy tworzył cały zespół z klawiszowcem Tobym Smithem i basistą Stuartem Zenderem na czele. Gdy w 1998 roku Zender odszedł w trakcie prac nad płytą „Synkronized” przez spory o autorstwo i pieniądze, zespół usunął wszystkie jego ścieżki basu i zastąpił go Nickiem Fyffe&#x27;em.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -611,11 +662,11 @@
   <img src="https://i.ytimg.com/vi/_SkfcT9dBHk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_SkfcT9dBHk/hqdefault.jpg';" alt="Kobiety, wiertarki i bas. Czego nie wiesz o „Satisfaction”?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.12</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Kobiety, wiertarki i bas. Czego nie wiesz o „Satisfaction”?</h2>
+    <h3 class="card-title">Kobiety, wiertarki i bas. Czego nie wiesz o „Satisfaction”?</h3>
     <p class="card-excerpt">Przebój „Satisfaction” Benny’ego Benassiego z 2002 roku zdefiniował brzmienie electro house, choć jego znakiem rozpoznawczym stał się dopiero drugi teledysk z modelkami obsługującymi elektronarzędzia. W rzeczywistości motyw muzyczny powstał podczas podróży kuzyna Allego Benassiego po Tunezji, a słynny wokal nagrał komputerowy syntezator mowy.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -628,11 +679,11 @@
   <img src="https://i.ytimg.com/vi/TChmysILB14/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/TChmysILB14/hqdefault.jpg';" alt="Jej głos znał cały świat. Jej twarzy prawie nikt" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.10</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jej głos znał cały świat. Jej twarzy prawie nikt</h2>
+    <h3 class="card-title">Jej głos znał cały świat. Jej twarzy prawie nikt</h3>
     <p class="card-excerpt">W słynnym teledysku do przeboju „Pump Up the Jam” grupy Technotronic występowała modelka Felly Kilingi, podczas gdy prawdziwy tekst napisała i zaśpiewała Manuela Kamosi, znana jako Ya Kid K. Zjawisko chowania prawdziwych wokalistek za wizerunkiem modelek zdominowało przełom lat osiemdziesiątych i dziewięćdziesiątych w muzyce tanecznej.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -645,11 +696,11 @@
   <img src="https://i.ytimg.com/vi/dcBu7g7TUs0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/dcBu7g7TUs0/hqdefault.jpg';" alt="Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.08</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?</h2>
+    <h3 class="card-title">Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?</h3>
     <p class="card-excerpt">W 1964 roku siedmiu kolegów z Jersey City założyło instrumentalny zespół funkowy, który przez pierwszą dekadę działalności nie miał stałego frontmana. Dopiero zaproszenie wokalisty Jamesa „J.T.” Taylora oraz brazylijskiego producenta Eumira Deodato zmieniło brzmienie Kool &amp; the Gang i przyniosło im światowe przeboje z „Celebration” na czele, zanim po dziewięciu latach wspólnego sukcesu doszło do głośnego rozstania.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -660,9 +711,11 @@
 <script>
 const input = document.getElementById('searchInput');
 const counter = document.getElementById('visibleCount');
+const feat = document.querySelector('.featured-episode');
 if (input) {
   input.addEventListener('input', () => {
     const q = input.value.trim().toLowerCase();
+    if (feat) feat.style.display = q ? 'none' : '';
     let vis = 0;
     document.querySelectorAll('.episode-card').forEach(card => {
       const hay = card.getAttribute('data-search') || '';

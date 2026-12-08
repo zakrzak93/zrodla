@@ -4,23 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Źródła odcinków (zrodla.nos.com.pl)</title>
-  <meta name="description" content="Książki, akta, kroniki filmowe, raporty techniczne oraz pełne zestawienia materiałów wykorzystanych w odcinkach kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę.">
+  <meta name="description" content="Książki, akta, kroniki filmowe, raporty techniczne oraz zestawienia materiałów montażowych do odcinków kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę.">
   <link rel="canonical" href="https://zrodla.nos.com.pl/">
   <meta property="og:title" content="Źródła odcinków (zrodla.nos.com.pl)">
-  <meta property="og:description" content="Książki, akta, kroniki filmowe, raporty techniczne oraz pełne zestawienia materiałów wykorzystanych w odcinkach kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę.">
+  <meta property="og:description" content="Książki, akta, kroniki filmowe, raporty techniczne oraz zestawienia materiałów montażowych do odcinków kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill active" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill active" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container">
     <section class="hero">
   <div>
-    <span class="hero-eyebrow">Katalog bibliografii i materiałów</span>
+    <span class="hero-eyebrow">Indeks bibliografii i materiałów</span>
     <h1>Źródła do odcinków</h1>
-    <p>Książki, akta, kroniki filmowe, raporty techniczne oraz pełne zestawienia materiałów wykorzystanych w odcinkach kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę.</p>
+    <p>Książki, akta, kroniki filmowe, raporty techniczne oraz zestawienia materiałów montażowych do odcinków kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę.</p>
   </div>
   <div class="hero-ledger" aria-label="Statystyki archiwum">
   <div class="ledger-stat">
@@ -37,24 +66,46 @@
   </div>
 </div>
 </section>
-<section class="channel-showcase"><a class="channel-tile" href="/kurtyna/" style="--tile-color:#d9383a"><div class="channel-tile-top"><span class="channel-code">KUR</span><span class="channel-tile-count">36 odcinków</span></div><div class="channel-tile-name">Kurtyna - Historie zza sceny</div><p class="channel-tile-desc">Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.</p></a><a class="channel-tile" href="/neo/" style="--tile-color:#1eb980"><div class="channel-tile-top"><span class="channel-code">NEO</span><span class="channel-tile-count">36 odcinków</span></div><div class="channel-tile-name">Neostradamus2000</div><p class="channel-tile-desc">Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus2000.</p></a><a class="channel-tile" href="/katastrofa/" style="--tile-color:#e59a1a"><div class="channel-tile-top"><span class="channel-code">KAT</span><span class="channel-tile-count">1 odcinek</span></div><div class="channel-tile-name">Przepis Na Katastrofę</div><p class="channel-tile-desc">Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.</p></a></section>
-<div class="catalog-toolbar">
-  <div class="search-box">
-    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-    <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
+<section class="channel-showcase"><a class="channel-tile" href="/kurtyna/" style="--tile-color:#b8292b"><div class="channel-tile-top"><span class="channel-code">01 / KUR</span><span class="channel-tile-count">36 odcinków</span></div><div class="channel-tile-name">Kurtyna - Historie zza sceny</div><p class="channel-tile-desc">Książki, akta, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.</p></a><a class="channel-tile" href="/neo/" style="--tile-color:#117a56"><div class="channel-tile-top"><span class="channel-code">02 / NEO</span><span class="channel-tile-count">36 odcinków</span></div><div class="channel-tile-name">Neostradamus2000</div><p class="channel-tile-desc">Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus2000.</p></a><a class="channel-tile" href="/katastrofa/" style="--tile-color:#b86f06"><div class="channel-tile-top"><span class="channel-code">03 / KAT</span><span class="channel-tile-count">1 odcinek</span></div><div class="channel-tile-name">Przepis Na Katastrofę</div><p class="channel-tile-desc">Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.</p></a></section>
+<a class="featured-episode" href="/neo/oszukiwanie-budek-tp/">
+  <div class="featured-thumb">
+    <img src="https://i.ytimg.com/vi/B0M14mS0L5E/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/B0M14mS0L5E/hqdefault.jpg';" alt="Jak oszukiwano budki TP. Monopolista przegrał">
   </div>
-  <span class="section-label" id="visibleCount">73 poz.</span>
+  <div class="featured-body">
+    <div>
+      <div class="featured-kicker">
+        <span style="color:#117a56;font-weight:700;">Najnowszy odcinek · Neostradamus2000</span>
+        <span style="color:var(--subtle);">2026.12.07</span>
+      </div>
+      <h2 class="featured-title">Jak oszukiwano budki TP. Monopolista przegrał</h2>
+      <p class="featured-excerpt">We wrześniu 2001 roku Telekomunikacja Polska zapewniała przed kamerą, że straty na fałszywych kartach telefonicznych nie przekraczają jednego procenta. Niecałe trzy lata później nowy szwajcarski system nadzoru pokazał, że w jednej budce pod Stadionem Dziesięciolecia aż 27 tysięcy z 30 tysięcy impulsów miesięcznie pochodziło z podróbek.</p>
+    </div>
+    <div class="featured-foot">
+      <span style="color:var(--muted);">Źródła: <strong style="color:var(--ink);">17</strong> · Montaż: <strong style="color:var(--ink);">64</strong></span>
+      <span class="featured-cta">Otwórz teczkę →</span>
+    </div>
+  </div>
+</a>
+<div class="catalog-toolbar">
+  <h2 class="catalog-heading">Wszystkie teczki odcinków</h2>
+  <div class="catalog-controls">
+    <div class="search-box">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="searchInput" class="search-input" type="search" placeholder="Szukaj po tytule lub temacie..." aria-label="Szukaj odcinka">
+    </div>
+    <span class="section-label" id="visibleCount">73 poz.</span>
+  </div>
 </div>
 <div class="episode-grid" id="episodeGrid"><a class="episode-card" href="/neo/oszukiwanie-budek-tp/" data-search="jak oszukiwano budki tp. monopolista przegrał neostradamus2000 neostradamus2000 oszukiwanie-budek-tp">
   <div class="card-thumb">
   <img src="https://i.ytimg.com/vi/B0M14mS0L5E/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/B0M14mS0L5E/hqdefault.jpg';" alt="Jak oszukiwano budki TP. Monopolista przegrał" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.12.07</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak oszukiwano budki TP. Monopolista przegrał</h2>
+    <h3 class="card-title">Jak oszukiwano budki TP. Monopolista przegrał</h3>
     <p class="card-excerpt">We wrześniu 2001 roku Telekomunikacja Polska zapewniała przed kamerą, że straty na fałszywych kartach telefonicznych nie przekraczają jednego procenta. Niecałe trzy lata później nowy szwajcarski system nadzoru pokazał, że w jednej budce pod Stadionem Dziesięciolecia aż 27 tysięcy z 30 tysięcy impulsów miesięcznie pochodziło z podróbek.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>17</strong></span>
@@ -67,11 +118,11 @@
   <img src="https://i.ytimg.com/vi/VE29_VqPcu0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/VE29_VqPcu0/hqdefault.jpg';" alt="Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#e59a1a">Przepis Na Katastrofę</span>
+    <span class="card-channel-tag" style="color:#b86f06">Przepis Na Katastrofę</span>
     <span class="card-date">2026.12.06</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?</h2>
+    <h3 class="card-title">Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?</h3>
     <p class="card-excerpt">18 listopada 1987 roku o 19:43 pożar pod drewnianymi schodami na londyńskiej stacji King&#x27;s Cross wyglądał niegroźnie. Dwie minuty później hala biletowa rozgrzała się do 600 stopni Celsjusza, a w ogniu i dymie zginęło 31 osób.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -84,11 +135,11 @@
   <img src="https://i.ytimg.com/vi/ih2Ky5kdP-c/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ih2Ky5kdP-c/hqdefault.jpg';" alt="Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.12.05</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?</h2>
+    <h3 class="card-title">Czego „Idź pod prąd” NIE pokazał o KSU i Siczce?</h3>
     <p class="card-excerpt">Jesienią 2024 roku do kin wszedł film „Idź pod prąd”, który kilka miesięcy później podbił Netfliksa. Sam Eugeniusz „Siczka” Olejarczyk przyznał wprost, że 70 procent to fakty, a reszta to filmowe „kity”.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>15</strong></span>
@@ -101,11 +152,11 @@
   <img src="https://i.ytimg.com/vi/GGZ0iiAil1w/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/GGZ0iiAil1w/hqdefault.jpg';" alt="Dlaczego muzyka zamiast sygnału przetrwała aż do 2026 roku?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.12.04</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego muzyka zamiast sygnału przetrwała aż do 2026 roku?</h2>
+    <h3 class="card-title">Dlaczego muzyka zamiast sygnału przetrwała aż do 2026 roku?</h3>
     <p class="card-excerpt">W sieciach Era, Tak Tak i Heyah z Grania na czekanie skorzystało ponad 2,2 miliona osób. Przed wejściem iTunes i Spotify wąski kanał centrali telefonicznej 8 kHz stał się pierwszym polskim streamingiem, a zapis o stuletniej ważności ustawień zaprowadził wszystkich czterech polskich operatorów przed UOKiK.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>32</strong></span>
@@ -118,11 +169,11 @@
   <img src="https://i.ytimg.com/vi/SiV97Sy14_U/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/SiV97Sy14_U/hqdefault.jpg';" alt="Łosowski kontra Skawiński. Kto naprawdę ma prawo do Kombi?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.12.03</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Łosowski kontra Skawiński. Kto naprawdę ma prawo do Kombi?</h2>
+    <h3 class="card-title">Łosowski kontra Skawiński. Kto naprawdę ma prawo do Kombi?</h3>
     <p class="card-excerpt">Przez ponad dekadę dwie grupy o niemal identycznej nazwie toczyły spór o prawo do marki Kombi przed urzędami patentowymi w Polsce, w Alicante oraz przed Sądem Unii Europejskiej w Luksemburgu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -135,11 +186,11 @@
   <img src="https://i.ytimg.com/vi/0ATdnBPuYko/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/0ATdnBPuYko/hqdefault.jpg';" alt="Microsoft miał gotowy hit. Zniszczył go trzema aktualizacjami" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.12.02</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Microsoft miał gotowy hit. Zniszczył go trzema aktualizacjami</h2>
+    <h3 class="card-title">Microsoft miał gotowy hit. Zniszczył go trzema aktualizacjami</h3>
     <p class="card-excerpt">W styczniu 2003 roku sam Bill Gates przez ponad godzinę nie potrafił pobrać własnego Windows Movie Makera 2. Mimo to prosty edytor wbudowany w Windowsa XP ukształtował wygląd wczesnego YouTube&#x27;a, zanim Microsoft kolejnymi decyzjami rozmontował program i otworzył pole fałszywym instalatorom.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>27</strong></span>
@@ -152,11 +203,11 @@
   <img src="https://i.ytimg.com/vi/oo_GEdzqj7M/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/oo_GEdzqj7M/hqdefault.jpg';" alt="Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.12.01</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej</h2>
+    <h3 class="card-title">Teczka IPN obaliła plotki. Prawdziwy powód zniknięcia Izabeli Trojanowskiej</h3>
     <p class="card-excerpt">W 1982 roku Izabela Trojanowska wyjechała na koncerty do Holandii. W Warszawie czekały na nią mieszkanie, etat w Teatrze Syrena i kolejne role. Kiedy jednak w polskim konsulacie w Kolonii chciała uporządkować dokumenty, usłyszała odmowę.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>7</strong></span>
@@ -169,11 +220,11 @@
   <img src="https://i.ytimg.com/vi/yWQa1ViIvMU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/yWQa1ViIvMU/hqdefault.jpg';" alt="Jak mały brelok za 450 zł zabił stacje dyskietek" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.30</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak mały brelok za 450 zł zabił stacje dyskietek</h2>
+    <h3 class="card-title">Jak mały brelok za 450 zł zabił stacje dyskietek</h3>
     <p class="card-excerpt">W maju 2003 roku pamięć USB SanDisk Cruzer o pojemności 128 MB kosztowała w Polsce 450 zł, choć mieściła tyle danych co około dziewięćdziesiąt dyskietek 3,5 cala. O miano wynalazcy kieszonkowej pamięci USB przez lata spierały się cztery ośrodki: izraelska firma M Systems, singapurski Trek Technology, chiński Netac z Shenzhen oraz tajwański Phison Electronics, a losy procesu w Singapurze przesądziło jedno słowo o kablu w pierwszym amerykańskim patencie.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -186,11 +237,11 @@
   <img src="https://i.ytimg.com/vi/pc5J3nUE93k/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/pc5J3nUE93k/hqdefault.jpg';" alt="Co się stało z Eweliną Flintą? 19 lat bez płyty" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.28</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Co się stało z Eweliną Flintą? 19 lat bez płyty</h2>
+    <h3 class="card-title">Co się stało z Eweliną Flintą? 19 lat bez płyty</h3>
     <p class="card-excerpt">W 2003 roku Ewelina Flinta jako jedyna z solowych debiutantów pierwszego „Idola” zdobyła Złotą Płytę, choć w finale zajęła 2. miejsce. Po sukcesie „Żałuję” i duetu z Łukaszem Zagrobelnym na jej trzeci solowy album słuchacze czekali jednak 19 lat.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>20</strong></span>
@@ -203,11 +254,11 @@
   <img src="https://i.ytimg.com/vi/jz2pjyXvFrc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/jz2pjyXvFrc/hqdefault.jpg';" alt="Wszystkie nasze prezenty z lat 90. były podrobione. Oto powód" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.27</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wszystkie nasze prezenty z lat 90. były podrobione. Oto powód</h2>
+    <h3 class="card-title">Wszystkie nasze prezenty z lat 90. były podrobione. Oto powód</h3>
     <p class="card-excerpt">W 1996 roku oficjalne PlayStation kosztowało w Polsce 1399 zł, a średnia pensja wynosiła 873 zł. Luka w ustawie o prawie autorskim z 1952 roku oraz zderzenie zachodnich cen z polskimi zarobkami sprawiły, że pod polskimi choinkami królowały tajwańskie klony, Eurobusiness, konsolki Brick Game i bazarowe kopie.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>17</strong></span>
@@ -220,11 +271,11 @@
   <img src="https://i.ytimg.com/vi/5MsPOS1cdLU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5MsPOS1cdLU/hqdefault.jpg';" alt="Podłączyłeś Windowsa XP do sieci. Miałeś 10 minut" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.25</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Podłączyłeś Windowsa XP do sieci. Miałeś 10 minut</h2>
+    <h3 class="card-title">Podłączyłeś Windowsa XP do sieci. Miałeś 10 minut</h3>
     <p class="card-excerpt">W 2001 roku Windows XP miał być najbardziej niezawodnym domowym systemem Microsoftu, ale wyłączona domyślnie zapora sieciowa sprawiła, że niezałatany komputer podpięty wprost do internetu potrafił zostać przejęty bez jednego kliknięcia. Dopiero epidemie robaków Blaster i Sasser wymusiły operację ratunkową Service Pack 2.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -237,11 +288,11 @@
   <img src="https://i.ytimg.com/vi/F8Try1j1EfQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/F8Try1j1EfQ/hqdefault.jpg';" alt="Kto stał za „Smerfnymi Hitami” i jak ta kaseta trafiła do naszych domów?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.25</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Kto stał za „Smerfnymi Hitami” i jak ta kaseta trafiła do naszych domów?</h2>
+    <h3 class="card-title">Kto stał za „Smerfnymi Hitami” i jak ta kaseta trafiła do naszych domów?</h3>
     <p class="card-excerpt">W 1997 roku pierwsza część „Smerfnych Hitów” zdobyła w Polsce cztery platyny, czyli dwa razy więcej niż debiut Spice Girls z tej samej wytwórni, a w całej Europie Smerfy sprzedały w trzy lata 8 milionów płyt, mimo że stacje radiowe nie chciały puszczać tych piosenek.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -254,11 +305,11 @@
   <img src="https://i.ytimg.com/vi/mQ6xJxZlSSI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/mQ6xJxZlSSI/hqdefault.jpg';" alt="Piraci w polskim eterze. Nieopowiedziana historia" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.23</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Piraci w polskim eterze. Nieopowiedziana historia</h2>
+    <h3 class="card-title">Piraci w polskim eterze. Nieopowiedziana historia</h3>
     <p class="card-excerpt">29 sierpnia 1994 roku o godzinie 10:02 inspektorzy Państwowej Agencji Radiokomunikacyjnej wraz z policją przerwali emisję serialu MacGyver i zaplombowali nadajniki sześciu stacji sieci Polonia 1, w tym szczecińskiej PTV Morze. Choć lokalni nadawcy bez koncesji działali od końca lat osiemdziesiątych, dopiero rozstrzygnięcie pierwszego ogólnopolskiego konkursu koncesyjnego na korzyść Polsatu i zarzuty zajmowania pasm wojskowych doprowadziły do masowej czystki w eterze.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -271,11 +322,11 @@
   <img src="https://i.ytimg.com/vi/-udmlS9Wxr8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/-udmlS9Wxr8/hqdefault.jpg';" alt="Film syna kontra teczka IPN. Prawdziwa historia Violetty Villas" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.22</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Film syna kontra teczka IPN. Prawdziwa historia Violetty Villas</h2>
+    <h3 class="card-title">Film syna kontra teczka IPN. Prawdziwa historia Violetty Villas</h3>
     <p class="card-excerpt">Jesienią 2026 roku na ekranach pojawił się film „Violetta Villas” w reżyserii Karoliny Bielawskiej, oparty na wspomnieniach syna artystki, Krzysztofa Gospodarka. W odcinku zestawiamy ekranową opowieść o naciskach i szantażu paszportowym bezpieki z aktami zgromadzonymi w Instytucie Pamięci Narodowej oraz ustaleniami biografów dotyczącymi kontaktów piosenkarki ze służbami PRL pod kryptonimem „Gabriella”.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -288,11 +339,11 @@
   <img src="https://i.ytimg.com/vi/BFEo4YheQb0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/BFEo4YheQb0/hqdefault.jpg';" alt="Jak wyreżyserowany skandal uratował pierwsze GTA" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.21</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak wyreżyserowany skandal uratował pierwsze GTA</h2>
+    <h3 class="card-title">Jak wyreżyserowany skandal uratował pierwsze GTA</h3>
     <p class="card-excerpt">Projekt o roboczym tytule Race&#x27;n&#x27;Chase powstał w marcu 1995 roku w szkockim studiu DMA Design i w wewnętrznym głosowaniu pracowników zajął ostatnie miejsce jako gra o najmniejszych szansach na sukces. Wydawca BMG Interactive wielokrotnie chciał go skasować, ale przed brytyjską premierą w listopadzie 1997 roku zatrudnił specjalistę od tabloidów Maxa Clifforda, który zaplanował tygodniową burzę medialną sięgającą aż do Izby Lordów.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -305,11 +356,11 @@
   <img src="https://i.ytimg.com/vi/fD-1bsIaY8M/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/fD-1bsIaY8M/hqdefault.jpg';" alt="Jeden podpis zniszczył zespół. Wojna o szyld TSA" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.19</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jeden podpis zniszczył zespół. Wojna o szyld TSA</h2>
+    <h3 class="card-title">Jeden podpis zniszczył zespół. Wojna o szyld TSA</h3>
     <p class="card-excerpt">W czerwcu 2019 roku między Andrzejem Nowakiem a Januszem Niekraszem i Markiem Kapłonem wybuchł otwarty spór o prawa do nazwy i logo TSA. Choć założyciel grupy zarejestrował znak w Urzędzie Patentowym, w lutym 2019 roku prawo ochronne zostało unieważnione na podstawie opolskiej ugody sądowej z 2000 roku, co doprowadziło do równoległego funkcjonowania dwóch składów pod tym samym szyldem.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -322,11 +373,11 @@
   <img src="https://i.ytimg.com/vi/QPjbRccW70M/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/QPjbRccW70M/hqdefault.jpg';" alt="Konsola Nokii, która działała u konkurencji" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.19</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Konsola Nokii, która działała u konkurencji</h2>
+    <h3 class="card-title">Konsola Nokii, która działała u konkurencji</h3>
     <p class="card-excerpt">7 października 2003 roku Nokia wprowadziła model N Gage jednocześnie do ponad 30 tysięcy sklepów w 60 krajach, licząc na sprzedaż od 6 do 9 milionów urządzeń do końca 2004 roku. Już po dwóch tygodniach wybuchł spór między komunikatem producenta o 400 tysiącach sztuk wysłanych do sklepów a danymi badaczy Chart Track o sprzedaży poniżej 500 sztuk w brytyjskich sklepach z grami, a do tego doszedł zakaz serii brytyjskich reklam wydany przez organizację ASA.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -339,11 +390,11 @@
   <img src="https://i.ytimg.com/vi/_b34ttW1yHs/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_b34ttW1yHs/hqdefault.jpg';" alt="Złota płyta za dwie butelki, jak Jary stracił głos u szczytu sławy?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.16</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Złota płyta za dwie butelki, jak Jary stracił głos u szczytu sławy?</h2>
+    <h3 class="card-title">Złota płyta za dwie butelki, jak Jary stracił głos u szczytu sławy?</h3>
     <p class="card-excerpt">W 1984 roku tłum fanów Oddziału Zamkniętego blokował Nowy Świat w Warszawie, a zaledwie rok później wokalista Krzysztof „Jary” Jaryczewski stracił głos i odszedł z zespołu u szczytu popularności. W odcinku opisujemy początki grupy na Mokotowie, sukces płyt „Oddział Zamknięty” i „Reda by Night”, kilkanaście lat ciężkiego uzależnienia, przeszczep wątroby z 2017 roku oraz spór prawny z Wojciechem Łuczajem Pogorzelskim.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -356,11 +407,11 @@
   <img src="https://i.ytimg.com/vi/DLe_orUZTo0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/DLe_orUZTo0/hqdefault.jpg';" alt="Pobili GeForce&#x27;a o 50%, a potem zniknęli. Prawda o upadku ATI" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.15</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Pobili GeForce&#x27;a o 50%, a potem zniknęli. Prawda o upadku ATI</h2>
+    <h3 class="card-title">Pobili GeForce&#x27;a o 50%, a potem zniknęli. Prawda o upadku ATI</h3>
     <p class="card-excerpt">W sierpniu 2002 roku ATI wysłało do sklepów pierwszego Radeona 9700 Pro ze wsparciem DirectX 9, wyprzedzając GeForce’a 4 Ti 4600 o ponad połowę w rozdzielczości 1600 na 1200, a dwa lata później odebrało Nvidii pozycję lidera na rynku osobnych kart graficznych. Mimo tego sukcesu zyski firmy w 2005 roku stopniały z 204 mln dolarów do niespełna 17 mln, a przy 55% udziale Intela w grafice zintegrowanej kanadyjska spółka bez własnego procesora sprzedała się w 2006 roku AMD za około 5,4 mld dolarów.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -373,11 +424,11 @@
   <img src="https://i.ytimg.com/vi/Ac-QurFUEE8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Ac-QurFUEE8/hqdefault.jpg';" alt="Wymazana z historii zespołu. Prawda o odejściu Okupnik z Blue Cafe" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.13</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wymazana z historii zespołu. Prawda o odejściu Okupnik z Blue Cafe</h2>
+    <h3 class="card-title">Wymazana z historii zespołu. Prawda o odejściu Okupnik z Blue Cafe</h3>
     <p class="card-excerpt">We wrześniu 2005 roku Tatiana Okupnik rozstała się z Blue Café po siedmiu latach współpracy, mimo platynowego debiutu „Fanaberia” i złotego albumu „Demi-sec”. W odcinku konfrontujemy sensacyjne doniesienia tabloidów z wypowiedziami wokalistki w programie Magdy Mołek oraz późniejszym komentarzem Pawła Ruraka-Sokala dla Plejady, śledząc także wejście Dominiki Gawędy i powrót przeboju „You May Be in Love” w 2025 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -390,11 +441,11 @@
   <img src="https://i.ytimg.com/vi/hk3lbpa5qTQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/hk3lbpa5qTQ/hqdefault.jpg';" alt="Jak filmy z gazet utrudniły start Blu-raya w Polsce" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.12</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak filmy z gazet utrudniły start Blu-raya w Polsce</h2>
+    <h3 class="card-title">Jak filmy z gazet utrudniły start Blu-raya w Polsce</h3>
     <p class="card-excerpt">Choć 4 stycznia 2008 roku wytwórnia Warner Bros. przesądziła o zwycięstwie Blu raya nad HD DVD, w Polsce nowy format przegrał wieloletnią walkę z najzwyklejszym DVD. Już w latach 2003 i 2004 do magazynów i dzienników w kioskach trafiało ponad sto filmów rocznie za kilka złotych, co według dyrektora polskiego oddziału Warnera Andrzeja Łudzińskiego utrwaliło przekonanie, że film na płycie nie może kosztować kilkudziesięciu czy ponad stu złotych.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -407,11 +458,11 @@
   <img src="https://i.ytimg.com/vi/_C-UCpAHjyI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_C-UCpAHjyI/hqdefault.jpg';" alt="Wojna o Republikę. Dlaczego muzycy poszli na noże?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.11</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wojna o Republikę. Dlaczego muzycy poszli na noże?</h2>
+    <h3 class="card-title">Wojna o Republikę. Dlaczego muzycy poszli na noże?</h3>
     <p class="card-excerpt">Odcinek przedstawia losy grupy Republika od powstania w toruńskim klubie Od Nowa i kryzysu z 1986 roku, przez solową twórczość Grzegorza Ciechowskiego jako Obywatel G.C. oraz powrót zespołu w latach dziewięćdziesiątych, aż po proces sądowy między Zbigniewem Krzywańskim a Anną Skrobiszewską o prawo do nazwy i spuścizny formacji.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -424,11 +475,11 @@
   <img src="https://i.ytimg.com/vi/C5k28DLOPI8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/C5k28DLOPI8/hqdefault.jpg';" alt="Jak najlepszy kineskop stał się problemem Sony" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.10</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak najlepszy kineskop stał się problemem Sony</h2>
+    <h3 class="card-title">Jak najlepszy kineskop stał się problemem Sony</h3>
     <p class="card-excerpt">W kwietniu 1968 roku prezes Sony Masaru Ibuka obiecał dziennikarzom dziesięć tysięcy nowych telewizorów Trinitron do końca roku, choć inżynierowie mieli zaledwie dziesięć próbnych kineskopów. Technologia z jednym działem elektronowym i pionową kratą zamiast maski z otworami uratowała firmę po klapie Chromatronu, ale dekady wielkich zysków i prawie 280 milionów wyprodukowanych sztuk sprawiły, że Sony zbyt późno przestawiło się na płaskie panele LCD.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -441,11 +492,11 @@
   <img src="https://i.ytimg.com/vi/3OTMgn62mEY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/3OTMgn62mEY/hqdefault.jpg';" alt="Wojna o „Szklaną pogodę”. Dlaczego liderzy Lombardu poszli do sądu?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.09</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wojna o „Szklaną pogodę”. Dlaczego liderzy Lombardu poszli do sądu?</h2>
+    <h3 class="card-title">Wojna o „Szklaną pogodę”. Dlaczego liderzy Lombardu poszli do sądu?</h3>
     <p class="card-excerpt">Po latach wspólnych przebojów konflikt między Małgorzatą Ostrowską a Grzegorzem Stróżniakiem przeniósł się ze sceny na salę sądową. W odcinku wracamy do początków grupy Lombard w Poznaniu, odejścia Wandy Kwietniewskiej, rozstań liderów w 1988 i 1999 roku oraz sporu o wykonywanie utworów z repertuaru zespołu, zakończonego prawomocnym wyrokiem Sądu Apelacyjnego w Poznaniu w czerwcu 2021 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -458,11 +509,11 @@
   <img src="https://i.ytimg.com/vi/oTjdYo0IuTE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/oTjdYo0IuTE/hqdefault.jpg';" alt="Największy przekręt „Milionerów”? Historia wygranej, której nie wypłacono" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.08</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Największy przekręt „Milionerów”? Historia wygranej, której nie wypłacono</h2>
+    <h3 class="card-title">Największy przekręt „Milionerów”? Historia wygranej, której nie wypłacono</h3>
     <p class="card-excerpt">We wrześniu 2001 roku major Charles Ingram wygrał główną nagrodę w brytyjskiej edycji teleturnieju „Who Wants to Be a Millionaire?”, jednak producent Celador wstrzymał wypłatę czeku na milion funtów. Podczas procesu w 2003 roku biegli wskazali 192 kaszlnięcia nagrane w studiu, z których prokuratura uznała 19 za sygnały sterujące odpowiedziami, co doprowadziło do skazania Charlesa Ingrama, jego żony Diany oraz Tecwena Whittocka, mimo wieloletnich wątpliwości co do interpretacji nagrań.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -475,11 +526,11 @@
   <img src="https://i.ytimg.com/vi/GIdlNtaRR9k/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/GIdlNtaRR9k/hqdefault.jpg';" alt="Wszedł do polityki i stracił fortunę. Cena decyzji Kukiza" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.07</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wszedł do polityki i stracił fortunę. Cena decyzji Kukiza</h2>
+    <h3 class="card-title">Wszedł do polityki i stracił fortunę. Cena decyzji Kukiza</h3>
     <p class="card-excerpt">Od sceny festiwalu w Jarocinie i przebojów Aya RL oraz zespołu Piersi aż po sejmowe ławy i głosowanie nad nowelizacją ustawy medialnej w 2021 roku. Odcinek podsumowuje, jaką cenę zawodową, towarzyską i finansową zapłacił Paweł Kukiz za wejście do polityki.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -492,11 +543,11 @@
   <img src="https://i.ytimg.com/vi/R_9tAW36qgI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/R_9tAW36qgI/hqdefault.jpg';" alt="Pieniądze, dolary i chałtury. Jak bogate było Lady Pank?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.05</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Pieniądze, dolary i chałtury. Jak bogate było Lady Pank?</h2>
+    <h3 class="card-title">Pieniądze, dolary i chałtury. Jak bogate było Lady Pank?</h3>
     <p class="card-excerpt">W pierwszej połowie lat osiemdziesiątych zespół Lady Pank zapełniał największe hale w Polsce i potrafił grać po kilka koncertów dziennie, ale oficjalne stawki estradowe wyznaczało Ministerstwo Kultury i Sztuki. Odcinek analizuje realne zarobki Jana Borysewicza i Janusza Panasewicza, rolę państwowych Estrad, zyski z plakatów oraz rozliczenia tantiem.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -509,11 +560,11 @@
   <img src="https://i.ytimg.com/vi/AgChpezTeTc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/AgChpezTeTc/hqdefault.jpg';" alt="Chciałeś wejść do internetu? Najpierw musiałeś się dodzwonić" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.05</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Chciałeś wejść do internetu? Najpierw musiałeś się dodzwonić</h2>
+    <h3 class="card-title">Chciałeś wejść do internetu? Najpierw musiałeś się dodzwonić</h3>
     <p class="card-excerpt">Przed wprowadzeniem Neostrady domowy internet w Polsce oznaczał połączenie wdzwaniane przez numer 0 20 21 22 z uniwersalnym loginem i hasłem „ppp”, blokowanie linii telefonicznej oraz czekanie na tańszą taryfę wieczorną po 22:00. Dopiero usługa SDI o przepustowości 115,2 kb/s pozwoliła na stały dostęp bez zliczania impulsów, choć wiązała się z długimi kolejkami przyłączeniowymi i sporami Telekomunikacji Polskiej z konkurencyjnymi dostawcami.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -526,11 +577,11 @@
   <img src="https://i.ytimg.com/vi/cOirf7PRRu4/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/cOirf7PRRu4/hqdefault.jpg';" alt="Założyłeś konto. Pobieraczek wysyłał wezwanie do zapłaty" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.11.03</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Założyłeś konto. Pobieraczek wysyłał wezwanie do zapłaty</h2>
+    <h3 class="card-title">Założyłeś konto. Pobieraczek wysyłał wezwanie do zapłaty</h3>
     <p class="card-excerpt">W 2009 roku serwis Pobieraczek.pl prowadzony przez gdańską spółkę cywilną Eller Service Rafała Peiserta i Iwony Kwiatkowskiej obiecywał na banerach dziesięć dni pobierania za darmo, a już po rejestracji automatycznie przypisywał roczny abonament płatny z góry w wysokości 94,80 zł. Gdy użytkownicy nie płacili, otrzymywali szablony wezwań z groźbą kary do ośmiu lat więzienia z art. 286 kodeksu karnego i zawiadomienia sądu rodzinnego, co skończyło się dwiema karami UOKiK, zamknięciem serwisu w grudniu 2012 roku oraz przegranym przez spółkę w 2018 roku pozwem zbiorowym prawie sześciuset osób.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -543,11 +594,11 @@
   <img src="https://i.ytimg.com/vi/8KZOS-7xRgE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/8KZOS-7xRgE/hqdefault.jpg';" alt="Dlaczego Hołdys nigdy nie wybaczył Markowskiemu?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.11.02</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego Hołdys nigdy nie wybaczył Markowskiemu?</h2>
+    <h3 class="card-title">Dlaczego Hołdys nigdy nie wybaczył Markowskiemu?</h3>
     <p class="card-excerpt">Zbigniew Hołdys skomponował największe przeboje Perfectu, a Grzegorz Markowski nadał im rozpoznawalny głos. Odcinek opisuje kulisy pierwszego rozwiązania zespołu w styczniu 1983 roku, koncert na Stadionie Dziesięciolecia z biletami na rok 2000, spór o wydanie płyty z gdańskiej Hali Olivia oraz reaktywację formacji bez jej założyciela.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -560,11 +611,11 @@
   <img src="https://i.ytimg.com/vi/d5qv_7HZsL0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/d5qv_7HZsL0/hqdefault.jpg';" alt="Dlaczego Polonia 1 naprawdę przegrała z Polsatem?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.30</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego Polonia 1 naprawdę przegrała z Polsatem?</h2>
+    <h3 class="card-title">Dlaczego Polonia 1 naprawdę przegrała z Polsatem?</h3>
     <p class="card-excerpt">Sieć Polonia 1 stworzona przez sardyńskiego przedsiębiorcę Nicolę Grauso z dwunastu lokalnych stacji nadających z kaset wideo wystartowała w marcu 1993 roku, mieszcząc się w ustawowym limicie 33 procent obcego kapitału. O jej przegranej w pierwszym procesie koncesyjnym zdecydowała jednak zmieniona kolejność rozpatrywania wniosków przez KRRiT, uznanie wcześniejszego nadawania bez koncesji za okoliczność dyskwalifikującą oraz uprzywilejowanie polskiego kapitału Polsatu, co w sierpniu 1994 roku zakończyło się zajęciem nadajników sześciu stacji przez prokuratorów i policję, a w 1997 roku odrzuceniem skargi w Strasburgu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -577,11 +628,11 @@
   <img src="https://i.ytimg.com/vi/2pTk-qNb_WI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/2pTk-qNb_WI/hqdefault.jpg';" alt="Odszedł u szczytu sławy. Prawdziwy powód rozłamu w Myslovitz" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.29</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Odszedł u szczytu sławy. Prawdziwy powód rozłamu w Myslovitz</h2>
+    <h3 class="card-title">Odszedł u szczytu sławy. Prawdziwy powód rozłamu w Myslovitz</h3>
     <p class="card-excerpt">W kwietniu 2012 roku muzycy Myslovitz i Artur Rojek ogłosili w krótkim komunikacie, że zgodnie kończą współpracę po dwudziestu latach wspólnego grania. Odcinek śledzi narastające napięcia wokół podpisów pod piosenkami, wyjazdów zagranicznych, nieopublikowanego wywiadu w poznańskim Hotelu Rzymskim oraz echa tego sporu na gali Fryderyków w 2024 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -594,11 +645,11 @@
   <img src="https://i.ytimg.com/vi/DMr1R00sg20/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/DMr1R00sg20/hqdefault.jpg';" alt="Usunęli limit Neostrady. Sieć tego nie wytrzymała" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.28</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Usunęli limit Neostrady. Sieć tego nie wytrzymała</h2>
+    <h3 class="card-title">Usunęli limit Neostrady. Sieć tego nie wytrzymała</h3>
     <p class="card-excerpt">W latach 2004 do 2007 Telekomunikacja Polska nakładała miesięczne limity transferu od 5 do 50 GB nawet na najszybsze domowe opcje Neostrady, po których przekroczeniu prędkość spadała do 32 kb/s, a dodatkowe gigabajty można było dokupić kartą zdrapką. Gdy w lutym 2007 roku pod presją UKE i oferty Netii operator zniósł limity dla ponad półtora miliona klientów, ruch wymiany plików w sieci szkieletowej wzrósł o 70 procent i w części stref numeracyjnych sieć straciła przepustowość, pokazując, że limit działał jako zawór chroniący wąskie gardła infrastruktury.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -611,11 +662,11 @@
   <img src="https://i.ytimg.com/vi/VCfp6Ux2Bls/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/VCfp6Ux2Bls/hqdefault.jpg';" alt="Dlaczego Brainiac zniknął? Nie przez sfałszowane eksperymenty" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.26</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego Brainiac zniknął? Nie przez sfałszowane eksperymenty</h2>
+    <h3 class="card-title">Dlaczego Brainiac zniknął? Nie przez sfałszowane eksperymenty</h3>
     <p class="card-excerpt">Dwa gramy cezu wpadają do wanny, a wybuch rozrywa ją na kawałki. W lipcu 2006 roku lekarz i dziennikarz Ben Goldacre ujawnił w dzienniku „The Guardian” za sprawą konsultanta naukowego Toma Pringle&#x27;a, że reakcja metalu nie wywołała eksplozji, lecz ekipa na planie w Pinewood Studios podłożyła ładunek wybuchowy. Mimo skandalu oraz odejścia Richarda Hammonda we wrześniu 2006 roku program przetrwał na antenie Sky One jeszcze trzy serie i został skasowany dopiero w 2008 roku z powodu wyczerpania formuły.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -628,11 +679,11 @@
   <img src="https://i.ytimg.com/vi/5n_G-TbpQFw/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5n_G-TbpQFw/hqdefault.jpg';" alt="Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.26</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?</h2>
+    <h3 class="card-title">Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?</h3>
     <p class="card-excerpt">Przez dziesięciolecia piosenka „Biały miś” funkcjonowała jako utwór anonimowy lub przypisywany Mirosławowi Górskiemu, a w latach dziewięćdziesiątych ogromną popularność przyniosła jej wersja zespołu Top One. Odcinek przedstawia rozpoczętą w 2015 roku batalię przed Sądem Okręgowym w Gdańsku, w której Janusz Kreft i Jan Tarka dowodzili, że utwór powstał już w latach sześćdziesiątych.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -645,11 +696,11 @@
   <img src="https://i.ytimg.com/vi/T_oLfR38K1k/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/T_oLfR38K1k/hqdefault.jpg';" alt="Co Polska zmyśliła na temat Czesława Niemena?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.23</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Co Polska zmyśliła na temat Czesława Niemena?</h2>
+    <h3 class="card-title">Co Polska zmyśliła na temat Czesława Niemena?</h3>
     <p class="card-excerpt">Czesław Niemen był zdeklarowanym abstynentem, a mimo to przez lata krążyły o nim historie o alkoholowych skandalach i rzekomym poparciu dla władz PRL. Odcinek rozlicza się z trzema mitami narosłymi wokół artysty: złośliwym montażem dokumentu „Sukces” Marka Piwowskiego z 1968 roku, całkowicie zmyśloną plotką o koncercie w Radomsku z 1971 roku oraz zmanipulowanym w Dzienniku Telewizyjnym wywiadem z grudnia 1981 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -662,11 +713,11 @@
   <img src="https://i.ytimg.com/vi/miGj3KYeK6M/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/miGj3KYeK6M/hqdefault.jpg';" alt="Co naprawdę sprzedawano nam z Pegasusem?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.22</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Co naprawdę sprzedawano nam z Pegasusem?</h2>
+    <h3 class="card-title">Co naprawdę sprzedawano nam z Pegasusem?</h3>
     <p class="card-excerpt">W 1991 roku Marek Jutkiewicz i Dariusz Wojdyga założyli spółkę Bobmark International i wprowadzili na polski rynek konsolę Pegasus, tajwańską kopię japońskiego Famicoma z pirackim kartridżem 168 in 1. W rekordowym 1993 roku spółka wypracowała 6,2 miliona złotych zysku netto po denominacji, a późniejsze wycofanie się z gier pod naporem bazarowych podróbek, ustawy o prawie autorskim z 1994 roku oraz konkurencji ze strony Sony nie zatrzymało biznesu twórców, którzy przenieśli kapitał do firmy napojowej Hoop.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -679,11 +730,11 @@
   <img src="https://i.ytimg.com/vi/ui5ZWtV1SDs/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ui5ZWtV1SDs/hqdefault.jpg';" alt="Byli na szczycie i nagle pękli. Dlaczego Mlynkova odeszła?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.21</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Byli na szczycie i nagle pękli. Dlaczego Mlynkova odeszła?</h2>
+    <h3 class="card-title">Byli na szczycie i nagle pękli. Dlaczego Mlynkova odeszła?</h3>
     <p class="card-excerpt">Melodia przeboju „Czerwone korale” grupy Brathanki pojawiła się już w 1979 roku na węgierskim nagraniu Ferenca Sebő, co po sukcesie płyty „Ano!” doprowadziło do sporu o autorstwo i ugody dotyczącej tantiem. Po paśmie sukcesów z początku lat 2000. relacje między muzykami a Haliną Mlynkovą załamały się, wokalistka rozstała się z zespołem w trakcie ciąży, jej głos zastąpiono na trzecim albumie „Galoop”, a po latach wybuchł spór o wykonanie przeboju w Opolu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -696,11 +747,11 @@
   <img src="https://i.ytimg.com/vi/oZFIVoPujWc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/oZFIVoPujWc/hqdefault.jpg';" alt="Po latach opowiedzieli o manipulacji. Kulisy Big Brothera" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.20</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Po latach opowiedzieli o manipulacji. Kulisy Big Brothera</h2>
+    <h3 class="card-title">Po latach opowiedzieli o manipulacji. Kulisy Big Brothera</h3>
     <p class="card-excerpt">Wiosną 2001 roku pierwsza polska edycja programu „Big Brother” na antenie TVN przyciągała przed telewizory miliony widzów, gromadząc w finale blisko 10 milionów odbiorców i przynosząc stacji około 50 milionów złotych przychodu netto z reklam oraz dodatkowe wpływy z głosowań SMS. Po ponad dwóch dekadach i wygaśnięciu wieloletnich klauzul poufności dawni mieszkańcy domu w Sękocinie, wśród nich Karolina Pachniewicz, Grzegorz Mielec i Sebastian Florek, opowiedzieli publicznie o presji psychologicznej, wycinaniu scen w montażu oraz kreowaniu przez produkcję wątku ich ekranowego romansu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -713,11 +764,11 @@
   <img src="https://i.ytimg.com/vi/k0ZRutQ-Pi8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/k0ZRutQ-Pi8/hqdefault.jpg';" alt="Przekłamania w „Mniej obcy”. Jak było naprawdę z Lady Pank?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.18</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Przekłamania w „Mniej obcy”. Jak było naprawdę z Lady Pank?</h2>
+    <h3 class="card-title">Przekłamania w „Mniej obcy”. Jak było naprawdę z Lady Pank?</h3>
     <p class="card-excerpt">Film fabularny „Mniej obcy” z 2026 roku w reżyserii Kristoffera Rusa pokazuje drogę Jana Borysewicza od odejścia z Budki Suflera po powstanie Lady Pank. Zestawienie scenariusza ze wspomnieniami muzyków i publicznym sprostowaniem córki gitarzysty Joanny Borysewicz ujawnia szereg zmian względem faktów, w tym okoliczności dołączenia Janusza Panasewicza, bójki z Andrzejem Mogielnickim oraz aresztowania we Wrocławiu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -730,11 +781,11 @@
   <img src="https://i.ytimg.com/vi/-JiuMHFp4oc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/-JiuMHFp4oc/hqdefault.jpg';" alt="Darmowe SMS-y z internetu. Kto naprawdę za nie płacił?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.16</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Darmowe SMS-y z internetu. Kto naprawdę za nie płacił?</h2>
+    <h3 class="card-title">Darmowe SMS-y z internetu. Kto naprawdę za nie płacił?</h3>
     <p class="card-excerpt">W pierwszej dekadzie po 2000 roku darmowe bramki SMS pozwalały wysyłać wiadomości z komputera na telefony w sieciach Era, Idea i Plus bez ponoszenia opłat przez nadawcę. Operatorzy oraz portale pokrywali koszty poprzez doklejanie reklam do treści wiadomości, płatne odpowiedzi odbiorców, dzienne limity oraz kody z obrazka, a z projektu internetowej bramki SMS Express autorstwa Łukasza Foltyna wyrosło kultowe Gadu Gadu. Bramki przetrwały aż do przełomu lat 2019 i 2020, kiedy zostały wyłączone po upowszechnieniu się taryf bez limitu oraz komunikatorów mobilnych.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -747,11 +798,11 @@
   <img src="https://i.ytimg.com/vi/qhz-8TLbK10/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qhz-8TLbK10/hqdefault.jpg';" alt="Ludzie umierali w tunelu, a muzyka grała. Dlaczego nie przerwano Love Parade?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.15</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ludzie umierali w tunelu, a muzyka grała. Dlaczego nie przerwano Love Parade?</h2>
+    <h3 class="card-title">Ludzie umierali w tunelu, a muzyka grała. Dlaczego nie przerwano Love Parade?</h3>
     <p class="card-excerpt">24 lipca 2010 roku podczas parady Love Parade w Duisburgu w ścisku na rampie prowadzącej na teren dawnego dworca towarowego zginęło 21 osób, a ponad 650 zostało rannych. Mimo wcześniejszych ostrzeżeń komendanta policji w Bochum Thomasa Wennera, straży pożarnej oraz miejskich urzędników wydano zgodę na imprezę, a ciągnący się proces przed Sądem Krajowym w Duisburgu zakończył się w maju 2020 roku umorzeniem bez wyroku skazującego.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -764,11 +815,11 @@
   <img src="https://i.ytimg.com/vi/xRH64--EWaU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xRH64--EWaU/hqdefault.jpg';" alt="Unitra pod cudzym logo. Nieopowiedziana historia" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.14</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Unitra pod cudzym logo. Nieopowiedziana historia</h2>
+    <h3 class="card-title">Unitra pod cudzym logo. Nieopowiedziana historia</h3>
     <p class="card-excerpt">Zjednoczenie Przemysłu Elektronicznego i Teletechnicznego Unitra było urzędem nad dziesiątkami fabryk takich jak Diora, Tonsil, Fonica, Kasprzak czy Radmor, a nie pojedynczym zakładem produkcyjnym. Najlepsze wzmacniacze, magnetofony i przetworniki powstawały na zagranicznych licencjach firm Thomson, Grundig, Sanyo czy Pioneer, a ich eksport pod zachodnimi markami służył spłacie zobowiązań licencyjnych, podczas gdy krajowy klient spotykał puste półki i drugi obieg. Po upadku fabryk w latach dziewięćdziesiątych i nieudanej próbie powrotu z produkcją w Chinach w 2014 roku marka została reaktywowana w Polsce w 2021 roku z udziałem Michała Kicińskiego, jednak z cenami kierowanymi głównie na rynek zagraniczny.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -781,11 +832,11 @@
   <img src="https://i.ytimg.com/vi/ylbcGwKctaQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ylbcGwKctaQ/hqdefault.jpg';" alt="Mieli być przeciwieństwem MTV. Skończyli pod jego logo!" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.12</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Mieli być przeciwieństwem MTV. Skończyli pod jego logo!</h2>
+    <h3 class="card-title">Mieli być przeciwieństwem MTV. Skończyli pod jego logo!</h3>
     <p class="card-excerpt">Atomic TV wystartowało w polskich kablówkach w drugiej połowie lat 90. jako rodzima alternatywa dla anglojęzycznego MTV, emitując kultowe programy „Dzika Szafa Grająca”, „Bunkier” oraz „Pieprz”. W 2000 roku stacja została przekształcona w MTV Polska w wyniku decyzji właścicielskich z udziałem koncernu PolyGram, spółki Planet 24 Boba Geldofa i operatora UPC, na tle rywalizacji z VIVA Polska.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -798,11 +849,11 @@
   <img src="https://i.ytimg.com/vi/XWsEnCxpOd0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/XWsEnCxpOd0/hqdefault.jpg';" alt="Telewizja n rosła do końca. Dlaczego zniknęła?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.12</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Telewizja n rosła do końca. Dlaczego zniknęła?</h2>
+    <h3 class="card-title">Telewizja n rosła do końca. Dlaczego zniknęła?</h3>
     <p class="card-excerpt">Jesienią 2006 roku Grupa ITI uruchomiła telewizję nowej generacji n, która jako pierwsza w Polsce postawiła na kanały w wysokiej rozdzielczości HD i dekodery z nagrywarką, gromadząc przed fuzją blisko milion abonentów. Mimo rosnącej bazy klientów projekt przynosił straty finansowane kredytami, a po śmierci Jana Wejcherta w 2009 roku spadkobiercy zażądali wyjścia z holdingu, co doprowadziło do sprzedaży udziałów Grupie Canal+ i połączenia n z Cyfrą+ w platformę nc+ w marcu 2013 roku. Listy o jednostronnej zmianie umów wywołały bunt Anty nc+ prowadzony przez Dawida Zielińskiego, dymisję Beaty Mońki oraz postępowanie UOKiK zakończone wyrokiem Sądu Najwyższego w 2019 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -815,11 +866,11 @@
   <img src="https://i.ytimg.com/vi/tPBRKq70Z_g/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/tPBRKq70Z_g/hqdefault.jpg';" alt="Dostał 5 procent od płyty, która zbudowała Virgin" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.10</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dostał 5 procent od płyty, która zbudowała Virgin</h2>
+    <h3 class="card-title">Dostał 5 procent od płyty, która zbudowała Virgin</h3>
     <p class="card-excerpt">W 1973 roku dziewiętnastoletni Mike Oldfield wydał w raczkującej wytwórni Virgin Records instrumentalny album „Tubular Bells”, otrzymując na mocy pierwotnej umowy zaledwie 5 procent tantiem. Wielomilionowa sprzedaż płyty położyła fundament pod biznesowe imperium Richarda Bransona, jednak spory o wynagrodzenie i naciski na komercyjne przeboje doprowadziły do głębokiego konfliktu oraz ukrytej wiadomości alfabetem Morse’a na płycie „Amarok” z 1990 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -832,11 +883,11 @@
   <img src="https://i.ytimg.com/vi/V2B_CIS-xpY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/V2B_CIS-xpY/hqdefault.jpg';" alt="Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.07</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat</h2>
+    <h3 class="card-title">Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat</h3>
     <p class="card-excerpt">W 2004 roku szwedzki producent Eric Prydz wydał singiel „Call on Me” z ponownie nagranym wokalem Steve’a Winwooda z piosenki „Valerie” z 1982 roku. Kontrowersyjny teledysk z salą aerobiku w reżyserii Huse Monfaradiego powstał bez zgody artysty, który od 2005 roku przez dwadzieścia lat konsekwentnie odmawiał grania utworu na żywo, budując własną markę pod aliasami Pryda i Cirez D oraz w ramach widowisk EPIC i HOLOSPHERE, zanim w marcu 2025 roku zagrał go ponownie w Austin.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -849,11 +900,11 @@
   <img src="https://i.ytimg.com/vi/5Y4S38b8RAU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5Y4S38b8RAU/hqdefault.jpg';" alt="Plastelinowy Kapturek z Heyah groźniejszy niż Amber Gold?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.07</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Plastelinowy Kapturek z Heyah groźniejszy niż Amber Gold?</h2>
+    <h3 class="card-title">Plastelinowy Kapturek z Heyah groźniejszy niż Amber Gold?</h3>
     <p class="card-excerpt">W lipcu 2012 roku tygodnik „Wprost” wydrukował reklamę Amber Gold z zapewnieniem, że firma jest „pewna i bezpieczna dla wszystkich klientów”, choć już od 30 października 2009 roku widniała na liście ostrzeżeń publicznych Komisji Nadzoru Finansowego. Tymczasem w lipcu 2005 roku plastelinowy spot sieci Heyah z Czerwonym Kapturkiem wpadającym we wnyki został wstrzymany przez KRRiT po zaledwie ośmiu dniach emisji na skutek kilkunastu listów od rodziców.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -866,11 +917,11 @@
   <img src="https://i.ytimg.com/vi/EgU_2FrH0Ew/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/EgU_2FrH0Ew/hqdefault.jpg';" alt="Telegazeta przeżyła internet. Dlaczego wciąż działa?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.05</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Telegazeta przeżyła internet. Dlaczego wciąż działa?</h2>
+    <h3 class="card-title">Telegazeta przeżyła internet. Dlaczego wciąż działa?</h3>
     <p class="card-excerpt">Telegazeta TVP ruszyła w Jedynce 29 grudnia 1988 roku z inicjatywy Czesława Berendy, gdy w Polsce działało zaledwie około tysiąca telewizorów z dekoderem teletekstu. Przetrwała internet i wyłączenie telewizji analogowej, a według danych przywoływanych przez TVP wciąż przyciągała półtora miliona czytelników miesięcznie, choć w zakładach karnych przez czaty SMS zniknęły z jej powodu piloty.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -883,11 +934,11 @@
   <img src="https://i.ytimg.com/vi/Kg1p3QX7QEE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Kg1p3QX7QEE/hqdefault.jpg';" alt="Wytwórnia chciała wyrzucić Shinodę. Chester się nie zgodził" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.04</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wytwórnia chciała wyrzucić Shinodę. Chester się nie zgodził</h2>
+    <h3 class="card-title">Wytwórnia chciała wyrzucić Shinodę. Chester się nie zgodził</h3>
     <p class="card-excerpt">W 2000 roku podczas nagrań debiutanckiego albumu Linkin Park ludzie z wytwórni namawiali Chestera Benningtona, by odsunąć Mike’a Shinodę i zrobić z wokalisty jedynego frontmana. Cztery lata później to właśnie Shinoda wyprodukował i zmiksował wspólny minialbum „Collision Course” z Jayem-Z, który dotarł na pierwsze miejsce listy Billboard 200 i przyniósł grupie nagrodę Grammy za „Numb/Encore”.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -900,11 +951,11 @@
   <img src="https://i.ytimg.com/vi/hyxp7mEcUMk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/hyxp7mEcUMk/hqdefault.jpg';" alt="Mirek Breguła kończył za niego zdania. Potem było odwrotnie" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.10.02</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Mirek Breguła kończył za niego zdania. Potem było odwrotnie</h2>
+    <h3 class="card-title">Mirek Breguła kończył za niego zdania. Potem było odwrotnie</h3>
     <p class="card-excerpt">W latach 80. w wywiadach zespołu Universe mówił wyłącznie Mirosław Breguła, a Henryk Czich stał obok i kiwał głową, ukrywając silne jąkanie. W 1983 roku zdobyli drugą nagrodę na festiwalu w Opolu za „Mr. Lennona”, jednak na pierwszą płytę długogrającą musieli czekać aż do początków lat 90., a w 2000 roku Czich przeszedł terapię mowy i kilka lat później zaczął zastępować chorego przyjaciela na scenie.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -917,11 +968,11 @@
   <img src="https://i.ytimg.com/vi/BhoZWhPnbCw/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/BhoZWhPnbCw/hqdefault.jpg';" alt="Chronił polskie komputery. Potem zaczęła się wojna o mks_vir" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.10.02</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Chronił polskie komputery. Potem zaczęła się wojna o mks_vir</h2>
+    <h3 class="card-title">Chronił polskie komputery. Potem zaczęła się wojna o mks_vir</h3>
     <p class="card-excerpt">Stworzony w 1987 roku przez Marka Sella i pisany w asemblerze mks_vir przez lata chronił komputery w polskich domach, szkołach i urzędach. Po śmierci twórcy bez testamentu w czerwcu 2004 roku wybuchł wieloletni spór o spadek i kody źródłowe między spadkobiercami, zarządem spółki MKS oraz programistami z nowo założonego ArcaBitu, zakończony upadłością MKS w 2010 roku i sprzedażą marki konkurentowi.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -934,11 +985,11 @@
   <img src="https://i.ytimg.com/vi/sRlmMyFotpI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/sRlmMyFotpI/hqdefault.jpg';" alt="Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.30</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?</h2>
+    <h3 class="card-title">Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?</h3>
     <p class="card-excerpt">Płyta „Secrets” z 1996 roku oraz ballada „Un-Break My Heart” przyniosły Toni Braxton światowy sukces i nagrody Grammy, a sprzedaż albumu przekroczyła piętnaście milionów egzemplarzy. Według relacji artystki jej umowa z LaFace Records zapewniała około trzydziestu pięciu centów od płyty przed potrąceniem kosztów produkcji i promocji, co zakończyło się sporem sądowym i dwoma bankructwami w 1998 oraz 2010 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -951,11 +1002,11 @@
   <img src="https://i.ytimg.com/vi/0Gjh3PSdeOc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/0Gjh3PSdeOc/hqdefault.jpg';" alt="Dlaczego zamknięto pierwszy McDonald&#x27;s w Polsce?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.30</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego zamknięto pierwszy McDonald&#x27;s w Polsce?</h2>
+    <h3 class="card-title">Dlaczego zamknięto pierwszy McDonald&#x27;s w Polsce?</h3>
     <p class="card-excerpt">17 czerwca 1992 roku przy Spółdzielczym Domu Handlowym Sezam w Warszawie otwarto pierwszy bar sieci McDonald&#x27;s w Polsce, gdzie Big Mac kosztował 25 tysięcy starych złotych, a pierwszego dnia padł światowy rekord ponad 13 tysięcy transakcji. Po ponad 22 latach, 30 września 2014 roku, kultowy szklany pawilon zamknięto mimo tłumów klientów ze względu na wyburzenie całego kompleksu Sezamu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -968,11 +1019,11 @@
   <img src="https://i.ytimg.com/vi/WBDgvTqC18E/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/WBDgvTqC18E/hqdefault.jpg';" alt="Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.28</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku</h2>
+    <h3 class="card-title">Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku</h3>
     <p class="card-excerpt">Po debiucie „Goodies”, który przez siedem tygodni utrzymywał się na szczycie listy Billboard Hot 100, Ciara wpadła w wieloletni spór z wytwórnią Jive Records wokół premier albumów „Fantasy Ride” oraz „Basic Instinct”. Kiedy na teledysk do „Gimmie Dat” wyłożyła z własnej kieszeni ponad sto tysięcy dolarów bez wsparcia radiowego wytwórni, w lutym 2011 roku poprosiła na Facebooku o zwolnienie z kontraktu, a później odzyskała własne nagrania i założyła wytwórnię Beauty Marks Entertainment.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -985,11 +1036,11 @@
   <img src="https://i.ytimg.com/vi/0741S5DqCds/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/0741S5DqCds/hqdefault.jpg';" alt="Chomik miał miliard plików. Co z niego zostało?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.28</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Chomik miał miliard plików. Co z niego zostało?</h2>
+    <h3 class="card-title">Chomik miał miliard plików. Co z niego zostało?</h3>
     <p class="card-excerpt">Założony w 2006 roku za około 700 złotych przez braci Mariusza i Piotra Truszkowskich serwis Chomikuj.pl zaczynał jako studencki dysk do wymiany notatek, by dzień po zamknięciu Megaupload przekroczyć miliard plików. Podczas gdy użytkownik z Olsztyna musiał zapłacić 3500 złotych za udostępniony w folderze podręcznik do włoskiego, piętnaście wydawnictw procesowało się ze spółkami stojącymi za portalem od 2012 roku na Cyprze i w Belize, a sprawa w 2024 roku wróciła do ponownego rozpoznania.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -1002,11 +1053,11 @@
   <img src="https://i.ytimg.com/vi/OEfIffqui-g/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/OEfIffqui-g/hqdefault.jpg';" alt="Najsłynniejsze smyczki lat 90. Kto naprawdę je napisał?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.26</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Najsłynniejsze smyczki lat 90. Kto naprawdę je napisał?</h2>
+    <h3 class="card-title">Najsłynniejsze smyczki lat 90. Kto naprawdę je napisał?</h3>
     <p class="card-excerpt">Zespół The Verve wykupił od Decca Records licencję na wykorzystanie czterotaktowego sampla z orkiestrowej wersji „The Last Time” Andrew Oldham Orchestra, nie zabezpieczając jednak praw do samej kompozycji należących do firmy ABKCO Allena Kleina. W 1997 roku Richard Ashcroft został zmuszony do oddania stu procent praw autorskich Mickowi Jaggerowi i Keithowi Richardsowi za tysiąc dolarów, a dopiero w maju 2019 roku obaj muzycy zrzekli się swojej części tantiem autorskich na rzecz twórcy przeboju.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -1019,11 +1070,11 @@
   <img src="https://i.ytimg.com/vi/8W6aJKhTjDk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/8W6aJKhTjDk/hqdefault.jpg';" alt="Dlaczego eBay przegrał w Polsce z Allegro?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.25</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego eBay przegrał w Polsce z Allegro?</h2>
+    <h3 class="card-title">Dlaczego eBay przegrał w Polsce z Allegro?</h3>
     <p class="card-excerpt">21 kwietnia 2005 roku do Polski wszedł eBay, mając 147 milionów kont na świecie i zerową prowizję na start, podczas gdy poznańskie Allegro miało blisko 3 miliony kont. Lokalny lider zatrzymał jednak kupujących i sprzedawców dzięki efektowi sieciowemu, wypracowanej historii ocen, własnym płatnościom i znajomemu interfejsowi, a po wprowadzeniu opłat w lutym 2008 roku liczba aukcji na eBay.pl spadła w miesiąc z blisko 390 tysięcy do 75 tysięcy.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -1036,11 +1087,11 @@
   <img src="https://i.ytimg.com/vi/6ntSO1agH48/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/6ntSO1agH48/hqdefault.jpg';" alt="Cała Europa znała „Boys”. O karierze Sabriny decydował menedżer" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.23</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Cała Europa znała „Boys”. O karierze Sabriny decydował menedżer</h2>
+    <h3 class="card-title">Cała Europa znała „Boys”. O karierze Sabriny decydował menedżer</h3>
     <p class="card-excerpt">W 1987 roku dziewiętnastoletnia Sabrina Salerno nagrała przebój „Boys (Summertime Love)”, który za sprawą teledysku nakręconego w basenie w Jesolo podbił europejskie listy sprzedaży i przyniósł jej ponad półtora miliona sprzedanych singli. W kolejnych latach o repertuarze i zagranicznych propozycjach, w tym albumach ze Stock Aitken Waterman, Seymourem Steinem oraz Nile’em Rodgersem, decydował jednak menedżer artystki, zanim wokalistka postawiła na samodzielne nagrania i występy sceniczne.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -1053,11 +1104,11 @@
   <img src="https://i.ytimg.com/vi/Al5S3uBzW8U/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Al5S3uBzW8U/hqdefault.jpg';" alt="Nikt już nie produkuje dyskietek. Kto je jeszcze kupuje?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.23</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Nikt już nie produkuje dyskietek. Kto je jeszcze kupuje?</h2>
+    <h3 class="card-title">Nikt już nie produkuje dyskietek. Kto je jeszcze kupuje?</h3>
     <p class="card-excerpt">Choć ostatni wielki producent zakończył produkcję dyskietek w 2011 roku, amerykańskie wojsko korzystało z 8 calowych nośników w systemie dowodzenia siłami jądrowymi SACCS aż do czerwca 2019 roku. Metro w San Francisco wciąż ładuje z 5,25 calowych dyskietek oprogramowanie sterujące ruchem pociągów, Boeingi 747 wersji 400 wymagały aktualizacji baz nawigacyjnych co 28 dni, a Japonia dopiero w 2024 roku wykreśliła z prawa 1034 przepisy wymagające dyskietek w kontaktach z urzędami.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -1070,11 +1121,11 @@
   <img src="https://i.ytimg.com/vi/WYpkT_2G5Eg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/WYpkT_2G5Eg/hqdefault.jpg';" alt="Wygaszacze ekranu zarabiały miliony. Dlaczego zniknęły?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.21</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Wygaszacze ekranu zarabiały miliony. Dlaczego zniknęły?</h2>
+    <h3 class="card-title">Wygaszacze ekranu zarabiały miliony. Dlaczego zniknęły?</h3>
     <p class="card-excerpt">Pierwszy wygaszacz ekranu SCRNSAVE z grudnia 1983 roku autorstwa Johna Sochy po prostu gasił monitor, żeby chronić kineskop przed wypaleniem obrazu. W latach 90. programy takie jak After Dark ze słynnymi latającymi tosterami, fabularny Johnny Castaway, trójwymiarowe rury i labirynt w Windows oraz naukowy projekt SETI@home zamieniły jednak ochronę ekranu w osobny rynek wart miliony dolarów, zanim wykończyły go monitory LCD oraz systemowe funkcje usypiania.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -1087,11 +1138,11 @@
   <img src="https://i.ytimg.com/vi/M6ebyHfkASk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/M6ebyHfkASk/hqdefault.jpg';" alt="Mąż zdradził ją z przyjaciółką. Shania Twain wyszła za jej męża" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.20</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Mąż zdradził ją z przyjaciółką. Shania Twain wyszła za jej męża</h2>
+    <h3 class="card-title">Mąż zdradził ją z przyjaciółką. Shania Twain wyszła za jej męża</h3>
     <p class="card-excerpt">Shania Twain sprzedała 40 milionów egzemplarzy albumu „Come On Over” i sprawiła, że konserwatywna scena z Nashville śpiewała popowe refreny. W szczycie sławy zachorowała jednak na boreliozę, straciła kontrolę nad strunami głosowymi w wyniku dysfonii, a jej małżeństwo z producentem Robertem Johnem „Muttem” Lange rozpadło się po jego romansie z jej bliską przyjaciółką.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -1104,11 +1155,11 @@
   <img src="https://i.ytimg.com/vi/Yc-kUQugSNk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Yc-kUQugSNk/hqdefault.jpg';" alt="Płyty CD były za dobre, żeby przetrwać" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.19</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Płyty CD były za dobre, żeby przetrwać</h2>
+    <h3 class="card-title">Płyty CD były za dobre, żeby przetrwać</h3>
     <p class="card-excerpt">Standard płyty kompaktowej opracowany wspólnie przez Philipsa i Sony w 1980 roku miał oferować trwały i odporny na zużycie dźwięk cyfrowy, a album Brothers in Arms zespołu Dire Straits z 1985 roku jako pierwszy przekroczył próg miliona sprzedanych płyt CD. Ta sama cyfrowa doskonałość bezstratnego zapisu sprawiła jednak, że wraz z pojawieniem się domowych nagrywarek, formatu MP3, Napstera w 1999 roku oraz później sklepu iTunes i streamingu płyta CD stała się najłatwiejszym źródłem idealnych kopii.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -1121,11 +1172,11 @@
   <img src="https://i.ytimg.com/vi/4okcEXyhXfo/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/4okcEXyhXfo/hqdefault.jpg';" alt="Groove Coverage: ich stare hity wróciły. Nowe wersje wygrywają" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.18</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Groove Coverage: ich stare hity wróciły. Nowe wersje wygrywają</h2>
+    <h3 class="card-title">Groove Coverage: ich stare hity wróciły. Nowe wersje wygrywają</h3>
     <p class="card-excerpt">„Moonlight Shadow”, „God Is a Girl” i „Poison” na początku lat dwutysięcznych królowały na szkolnych dyskotekach i składankach eurodance. Po latach niemiecki projekt Groove Coverage wrócił za sprawą nowych wersji nagranych z duetem W&amp;W, które w streamingu osiągają wyniki wyższe niż klasyczne wydania sprzed dwóch dekad.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -1138,11 +1189,11 @@
   <img src="https://i.ytimg.com/vi/lE12LB95Yb4/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/lE12LB95Yb4/hqdefault.jpg';" alt="Dlaczego 3G znika, a 2G zostaje? Prawda o miliardach w błoto" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.17</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego 3G znika, a 2G zostaje? Prawda o miliardach w błoto</h2>
+    <h3 class="card-title">Dlaczego 3G znika, a 2G zostaje? Prawda o miliardach w błoto</h3>
     <p class="card-excerpt">Pod koniec 2000 roku trzej polscy operatorzy komórkowi (Era, Plus i Idea) otrzymali koncesje na sieci 3G w standardzie UMTS, zobowiązując się zapłacić po 650 milionów euro rozłożone w ratach aż do 2022 roku. Kiedy nadszedł termin ostatnich rozliczeń, technologia 3G zaczęła znikać z masztów na rzecz LTE i 5G, podczas gdy starsza sieć 2G została zachowana ze względu na miliony urządzeń telemetrycznych M2M, terminali płatniczych i systemów alarmowych.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -1155,11 +1206,11 @@
   <img src="https://i.ytimg.com/vi/84uPS90ZlpA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/84uPS90ZlpA/hqdefault.jpg';" alt="Ten wywiad miał uciszyć oskarżenia wobec New Kids on the Block" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.16</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Ten wywiad miał uciszyć oskarżenia wobec New Kids on the Block</h2>
+    <h3 class="card-title">Ten wywiad miał uciszyć oskarżenia wobec New Kids on the Block</h3>
     <p class="card-excerpt">Na początku lat dziewięćdziesiątych New Kids on the Block wyprzedzali Michaela Jacksona i Madonnę na liście najlepiej zarabiających gwiazd magazynu Forbes. Kiedy były dyrektor muzyczny Gregory McPherson publicznie zarzucił im playback oraz podstawione wokale na płytach, grupa przerwała trasę w Australii i przyleciała zaśpiewać na żywo w programie Arsenio Halla.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -1172,11 +1223,11 @@
   <img src="https://i.ytimg.com/vi/ziluAQZ3nec/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ziluAQZ3nec/hqdefault.jpg';" alt="Dlaczego drukarka kosztuje mniej niż tusz do niej?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.15</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Dlaczego drukarka kosztuje mniej niż tusz do niej?</h2>
+    <h3 class="card-title">Dlaczego drukarka kosztuje mniej niż tusz do niej?</h3>
     <p class="card-excerpt">Od wynajmu kopiarek Xerox 914 rozliczanych za stronę w 1959 roku, przez spadek cen domowych drukarek HP w latach 90., aż po aktualizację Dynamic Security z 13 września 2016 roku oraz plany abonamentowe Instant Ink i All In: producenci wypracowali model, w którym tani sprzęt uzależnia użytkownika od drogiego tuszu i zdalnych reguł oprogramowania. Nawet po wyroku Sądu Najwyższego USA w sprawie Lexmarka z maja 2017 roku oraz po karze 10 mln euro nałożonej przez włoski urząd AGCM w 2020 roku kontrolę nad zamiennikami, skanowaniem i subskrypcją przejął kod drukarki.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -1189,11 +1240,11 @@
   <img src="https://i.ytimg.com/vi/uQJN727owzo/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/uQJN727owzo/hqdefault.jpg';" alt="Pamiętasz ten klip z MTV? Za Jamiroquai stał cały zespół" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.14</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Pamiętasz ten klip z MTV? Za Jamiroquai stał cały zespół</h2>
+    <h3 class="card-title">Pamiętasz ten klip z MTV? Za Jamiroquai stał cały zespół</h3>
     <p class="card-excerpt">Wielki kapelusz i uciekająca podłoga z teledysku „Virtual Insanity” uczyniły z Jaya Kaya symbol Jamiroquai, ale wczesne brzmienie grupy tworzył cały zespół z klawiszowcem Tobym Smithem i basistą Stuartem Zenderem na czele. Gdy w 1998 roku Zender odszedł w trakcie prac nad płytą „Synkronized” przez spory o autorstwo i pieniądze, zespół usunął wszystkie jego ścieżki basu i zastąpił go Nickiem Fyffe&#x27;em.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>10</strong></span>
@@ -1206,11 +1257,11 @@
   <img src="https://i.ytimg.com/vi/_SkfcT9dBHk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_SkfcT9dBHk/hqdefault.jpg';" alt="Kobiety, wiertarki i bas. Czego nie wiesz o „Satisfaction”?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.12</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Kobiety, wiertarki i bas. Czego nie wiesz o „Satisfaction”?</h2>
+    <h3 class="card-title">Kobiety, wiertarki i bas. Czego nie wiesz o „Satisfaction”?</h3>
     <p class="card-excerpt">Przebój „Satisfaction” Benny’ego Benassiego z 2002 roku zdefiniował brzmienie electro house, choć jego znakiem rozpoznawczym stał się dopiero drugi teledysk z modelkami obsługującymi elektronarzędzia. W rzeczywistości motyw muzyczny powstał podczas podróży kuzyna Allego Benassiego po Tunezji, a słynny wokal nagrał komputerowy syntezator mowy.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -1223,11 +1274,11 @@
   <img src="https://i.ytimg.com/vi/ccIS1UZyxWU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ccIS1UZyxWU/hqdefault.jpg';" alt="Jak Producenci Aparatów Cyfrowych Naciągali Nas Na Megapiksele!" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.12</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak Producenci Aparatów Cyfrowych Naciągali Nas Na Megapiksele!</h2>
+    <h3 class="card-title">Jak Producenci Aparatów Cyfrowych Naciągali Nas Na Megapiksele!</h3>
     <p class="card-excerpt">Przez lata producenci aparatów kompaktowych używali liczby megapikseli na pudełku jako głównego argumentu sprzedażowego, mimo że upychanie większej liczby pikseli na tej samej powierzchni matrycy zmniejszało pojedyncze fotodiody i pogarszało pracę w słabym świetle. Zderzenie modeli Sony Cyber shot F717 (5 MP) i F828 (8 MP na identycznej matrycy 2/3 cala), słynny test wydruków Davida Pogue&#x27;a w The New York Times z 2007 roku oraz późniejszy powrót wielkich liczb w smartfonach z techniką pixel binning pokazują granice tego wyścigu.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -1240,11 +1291,11 @@
   <img src="https://i.ytimg.com/vi/62Kc4b3eRiY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/62Kc4b3eRiY/hqdefault.jpg';" alt="Co Sprawiło Że Śmierdziele Zniknęły z Polski?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#1eb980">Neostradamus2000</span>
+    <span class="card-channel-tag" style="color:#117a56">Neostradamus2000</span>
     <span class="card-date">2026.09.10</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Co Sprawiło Że Śmierdziele Zniknęły z Polski?</h2>
+    <h3 class="card-title">Co Sprawiło Że Śmierdziele Zniknęły z Polski?</h3>
     <p class="card-excerpt">W maju 2004 roku szczecińska spółka EPEE Polska wprowadziła na polski rynek serię śmierdzących figurek kolekcjonerskich Stink Blasters, sprzedając w ciągu kilku miesięcy dokładnie 95 184 egzemplarze. Choć w maju 2005 roku Prezes UOKiK wszczął postępowanie w sprawie wykrytego cykloheksanonu, w momencie wydania decyzji umarzających w styczniu 2006 roku zabawka od dawna nie była już obecna na półkach, a jej sprzedaż konsumentom zakończyła się we wrześniu 2004 roku.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>12</strong></span>
@@ -1257,11 +1308,11 @@
   <img src="https://i.ytimg.com/vi/TChmysILB14/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/TChmysILB14/hqdefault.jpg';" alt="Jej głos znał cały świat. Jej twarzy prawie nikt" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.10</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jej głos znał cały świat. Jej twarzy prawie nikt</h2>
+    <h3 class="card-title">Jej głos znał cały świat. Jej twarzy prawie nikt</h3>
     <p class="card-excerpt">W słynnym teledysku do przeboju „Pump Up the Jam” grupy Technotronic występowała modelka Felly Kilingi, podczas gdy prawdziwy tekst napisała i zaśpiewała Manuela Kamosi, znana jako Ya Kid K. Zjawisko chowania prawdziwych wokalistek za wizerunkiem modelek zdominowało przełom lat osiemdziesiątych i dziewięćdziesiątych w muzyce tanecznej.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>8</strong></span>
@@ -1274,11 +1325,11 @@
   <img src="https://i.ytimg.com/vi/dcBu7g7TUs0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/dcBu7g7TUs0/hqdefault.jpg';" alt="Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#d9383a">Kurtyna</span>
+    <span class="card-channel-tag" style="color:#b8292b">Kurtyna</span>
     <span class="card-date">2026.09.08</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?</h2>
+    <h3 class="card-title">Kool &amp; the Gang - Tańczysz do nich od lat. Znasz ich historię?</h3>
     <p class="card-excerpt">W 1964 roku siedmiu kolegów z Jersey City założyło instrumentalny zespół funkowy, który przez pierwszą dekadę działalności nie miał stałego frontmana. Dopiero zaproszenie wokalisty Jamesa „J.T.” Taylora oraz brazylijskiego producenta Eumira Deodato zmieniło brzmienie Kool &amp; the Gang i przyniosło im światowe przeboje z „Celebration” na czele, zanim po dziewięciu latach wspólnego sukcesu doszło do głośnego rozstania.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>11</strong></span>
@@ -1289,9 +1340,11 @@
 <script>
 const input = document.getElementById('searchInput');
 const counter = document.getElementById('visibleCount');
+const feat = document.querySelector('.featured-episode');
 if (input) {
   input.addEventListener('input', () => {
     const q = input.value.trim().toLowerCase();
+    if (feat) feat.style.display = q ? 'none' : '';
     let vis = 0;
     document.querySelectorAll('.episode-card').forEach(card => {
       const hay = card.getAttribute('data-search') || '';

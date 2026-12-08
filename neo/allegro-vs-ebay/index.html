@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/allegro-vs-ebay/">
   <meta property="og:image" content="https://i.ytimg.com/vi/8W6aJKhTjDk/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/8W6aJKhTjDk" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Dlaczego eBay przegrał w Polsce z Allegro?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.09.25</strong></span>
-      <span>Źródła: <strong>10</strong></span>
-      <span>Montaż: <strong>2</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (10)</a>
-      <a href="#montaz">Montaż (2)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.09.25</strong></li>
+      <li><span>Źródła</span><strong>10</strong></li>
+      <li><span>Montaż</span><strong>2</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Badania akademickie, dane rynkowe i kalendarium (3)</a></li><li><a href="#src-2">Archiwalna prasa i analizy biznesowe (7)</a></li><li><a href="#montaz">Materiały montażowe (2)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/8W6aJKhTjDk" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/8W6aJKhTjDk" title="Dlaczego eBay przegrał w Polsce z Allegro?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>21 kwietnia 2005 roku do Polski wszedł eBay, mając 147 milionów kont na świecie i zerową prowizję na start, podczas gdy poznańskie Allegro miało blisko 3 miliony kont. Lokalny lider zatrzymał jednak kupujących i sprzedawców dzięki efektowi sieciowemu, wypracowanej historii ocen, własnym płatnościom i znajomemu interfejsowi, a po wprowadzeniu opłat w lutym 2008 roku liczba aukcji na eBay.pl spadła w miesiąc z blisko 390 tysięcy do 75 tysięcy.</p><p>Poniżej znajduje się zestawienie badań akademickich, relacji prasowych z lat 2005 do 2008 oraz opracowań biznesowych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Badania akademickie, dane rynkowe i kalendarium</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="http://presnick.people.si.umich.edu/papers/postcards/PostcardsFinalPrePub.pdf" target="_blank" rel="noopener noreferrer">Paul Resnick, Richard Zeckhauser, John Swanson, Kate Lockwood (2006): „The Value of Reputation on eBay: A Controlled Experiment”</a><span class="source-note">Kontrolowany eksperyment ze sprzedażą par starych pocztówek na eBayu, który wykazał, że kupujący płacili średnio o 8,1 procent więcej u sprzedawcy o ugruntowanej reputacji niż na nowym koncie.</span></div><a class="source-domain" href="http://presnick.people.si.umich.edu/papers/postcards/PostcardsFinalPrePub.pdf" target="_blank" rel="noopener noreferrer">presnick.people.si.umich.edu ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://appext.hks.harvard.edu/publications/getFile.aspx?Id=71" target="_blank" rel="noopener noreferrer">Harvard Kennedy School (archiwum publikacji): „The Value of Reputation on eBay”</a><span class="source-note">Wersja robocza badania zespołu Resnicka i Zeckhausera opisująca mechanizm zaufania w aukcjach internetowych.</span></div><a class="source-domain" href="https://appext.hks.harvard.edu/publications/getFile.aspx?Id=71" target="_blank" rel="noopener noreferrer">appext.hks.harvard.edu ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://pl.wikipedia.org/wiki/Allegro_(przedsi%C4%99biorstwo)" target="_blank" rel="noopener noreferrer">Wikipedia: Historia przedsiębiorstwa Allegro (od Surf Stop Shop po giełdę)</a><span class="source-note">Start w grudniu 1999 roku z inicjatywy Arjana Bakkera i Tomasza Dudziaka, przejęcie przez QXL Ricardo za 75 tysięcy dolarów, ugoda z 2006 roku, zakup przez Naspers w 2008 roku za 946 milionów funtów oraz debiut giełdowy w 2020 roku.</span></div><a class="source-domain" href="https://pl.wikipedia.org/wiki/Allegro_(przedsi%C4%99biorstwo)" target="_blank" rel="noopener noreferrer">pl.wikipedia.org ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwalna prasa i analizy biznesowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.fotopolis.pl/newsy-sprzetowe/branza/2652-wystartowal-ebaypl" target="_blank" rel="noopener noreferrer">Fotopolis.pl (kwiecień 2005): „Wystartował eBay.pl”</a><span class="source-note">Relacja z premiery polskiej wersji eBaya w kwietniu 2005 roku oraz wskazanie systemu reputacji na Allegro jako głównej bariery przed przenoszeniem kont przez użytkowników.</span></div><a class="source-domain" href="https://www.fotopolis.pl/newsy-sprzetowe/branza/2652-wystartowal-ebaypl" target="_blank" rel="noopener noreferrer">fotopolis.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://wiadomosci.onet.pl/rusza-polski-ebay/nb0g3" target="_blank" rel="noopener noreferrer">Onet Wiadomości (kwiecień 2005): „Rusza polski eBay”</a><span class="source-note">Opis wejścia amerykańskiego serwisu do Polski, zerowych prowizji na start, pierwszych ofert oraz braku dostępności systemu PayPal w momencie premiery.</span></div><a class="source-domain" href="https://wiadomosci.onet.pl/rusza-polski-ebay/nb0g3" target="_blank" rel="noopener noreferrer">wiadomosci.onet.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.purepc.pl/ugoda-w-sprawie-allegro-pl" target="_blank" rel="noopener noreferrer">PurePC (2006): „Ugoda w sprawie Allegro.pl”</a><span class="source-note">Szczegóły porozumienia z 29 czerwca 2006 roku kończącego spór właścicielski między QXL Ricardo a zarządem QXL Poland oraz dane o wynikach finansowych polskiego oddziału.</span></div><a class="source-domain" href="https://www.purepc.pl/ugoda-w-sprawie-allegro-pl" target="_blank" rel="noopener noreferrer">purepc.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/biznes/art8297571-ebay-gwaltownie-traci-polski-rynek-aukcji" target="_blank" rel="noopener noreferrer">Rzeczpospolita (25 lutego 2008): „eBay gwałtownie traci polski rynek aukcji”</a><span class="source-note">Dane o załamaniu liczby aukcji na eBay.pl po wprowadzeniu prowizji 1 lutego 2008 roku (spadek z blisko 390 tysięcy do 75 tysięcy w ciągu miesiąca) oraz komentarze przedstawicieli serwisu.</span></div><a class="source-domain" href="https://www.rp.pl/biznes/art8297571-ebay-gwaltownie-traci-polski-rynek-aukcji" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/media/art16005031-ebay-po-trzech-latach-zegna-sie-z-polska" target="_blank" rel="noopener noreferrer">Rzeczpospolita (październik 2008): „eBay po trzech latach żegna się z Polską”</a><span class="source-note">Zamknięcie polskiego biura eBay w ramach globalnej restrukturyzacji w 2008 roku przy utrzymaniu działania strony dla zakupów transgranicznych.</span></div><a class="source-domain" href="https://www.rp.pl/media/art16005031-ebay-po-trzech-latach-zegna-sie-z-polska" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://businessinsider.com.pl/firmy/historia-allegro-firmy-ktora-wygnala-shopee-z-polski/zjg3lcw" target="_blank" rel="noopener noreferrer">Business Insider Polska: „Historia Allegro, firmy która wygnała Shopee z Polski”</a><span class="source-note">Przegląd najważniejszych etapów rozwoju Allegro od 1999 roku: rozwój Płatności Allegro (PayU), powstanie OtoMoto i Ceneo, transakcja z 2016 roku oraz współczesna skala platformy.</span></div><a class="source-domain" href="https://businessinsider.com.pl/firmy/historia-allegro-firmy-ktora-wygnala-shopee-z-polski/zjg3lcw" target="_blank" rel="noopener noreferrer">businessinsider.com.pl ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><span class="source-title">Archiwum analiz rynkowych (Bankier.pl, TNS OBOP grudzień 2004, raporty finansowe Allegro 2024)</span><span class="source-note">Dane o 2,2 miliona Polaków robiących zakupy w sieci w grudniu 2004 roku, około 100 tysiącach Polaków korzystających z zagranicznego eBaya przed startem eBay.pl oraz wynikach grupy Allegro na koniec 2024 roku.</span></div></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>21 kwietnia 2005 roku do Polski wszedł eBay, mając 147 milionów kont na świecie i zerową prowizję na start, podczas gdy poznańskie Allegro miało blisko 3 miliony kont. Lokalny lider zatrzymał jednak kupujących i sprzedawców dzięki efektowi sieciowemu, wypracowanej historii ocen, własnym płatnościom i znajomemu interfejsowi, a po wprowadzeniu opłat w lutym 2008 roku liczba aukcji na eBay.pl spadła w miesiąc z blisko 390 tysięcy do 75 tysięcy.</p><p>Poniżej znajduje się zestawienie badań akademickich, relacji prasowych z lat 2005 do 2008 oraz opracowań biznesowych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Badania akademickie, dane rynkowe i kalendarium</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="http://presnick.people.si.umich.edu/papers/postcards/PostcardsFinalPrePub.pdf" target="_blank" rel="noopener noreferrer">Paul Resnick, Richard Zeckhauser, John Swanson, Kate Lockwood (2006): „The Value of Reputation on eBay: A Controlled Experiment”</a><span class="source-note">Kontrolowany eksperyment ze sprzedażą par starych pocztówek na eBayu, który wykazał, że kupujący płacili średnio o 8,1 procent więcej u sprzedawcy o ugruntowanej reputacji niż na nowym koncie.</span></div><a class="source-domain" href="http://presnick.people.si.umich.edu/papers/postcards/PostcardsFinalPrePub.pdf" target="_blank" rel="noopener noreferrer">presnick.people.si.umich.edu ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://appext.hks.harvard.edu/publications/getFile.aspx?Id=71" target="_blank" rel="noopener noreferrer">Harvard Kennedy School (archiwum publikacji): „The Value of Reputation on eBay”</a><span class="source-note">Wersja robocza badania zespołu Resnicka i Zeckhausera opisująca mechanizm zaufania w aukcjach internetowych.</span></div><a class="source-domain" href="https://appext.hks.harvard.edu/publications/getFile.aspx?Id=71" target="_blank" rel="noopener noreferrer">appext.hks.harvard.edu ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://pl.wikipedia.org/wiki/Allegro_(przedsi%C4%99biorstwo)" target="_blank" rel="noopener noreferrer">Wikipedia: Historia przedsiębiorstwa Allegro (od Surf Stop Shop po giełdę)</a><span class="source-note">Start w grudniu 1999 roku z inicjatywy Arjana Bakkera i Tomasza Dudziaka, przejęcie przez QXL Ricardo za 75 tysięcy dolarów, ugoda z 2006 roku, zakup przez Naspers w 2008 roku za 946 milionów funtów oraz debiut giełdowy w 2020 roku.</span></div><a class="source-domain" href="https://pl.wikipedia.org/wiki/Allegro_(przedsi%C4%99biorstwo)" target="_blank" rel="noopener noreferrer">pl.wikipedia.org ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwalna prasa i analizy biznesowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.fotopolis.pl/newsy-sprzetowe/branza/2652-wystartowal-ebaypl" target="_blank" rel="noopener noreferrer">Fotopolis.pl (kwiecień 2005): „Wystartował eBay.pl”</a><span class="source-note">Relacja z premiery polskiej wersji eBaya w kwietniu 2005 roku oraz wskazanie systemu reputacji na Allegro jako głównej bariery przed przenoszeniem kont przez użytkowników.</span></div><a class="source-domain" href="https://www.fotopolis.pl/newsy-sprzetowe/branza/2652-wystartowal-ebaypl" target="_blank" rel="noopener noreferrer">fotopolis.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://wiadomosci.onet.pl/rusza-polski-ebay/nb0g3" target="_blank" rel="noopener noreferrer">Onet Wiadomości (kwiecień 2005): „Rusza polski eBay”</a><span class="source-note">Opis wejścia amerykańskiego serwisu do Polski, zerowych prowizji na start, pierwszych ofert oraz braku dostępności systemu PayPal w momencie premiery.</span></div><a class="source-domain" href="https://wiadomosci.onet.pl/rusza-polski-ebay/nb0g3" target="_blank" rel="noopener noreferrer">wiadomosci.onet.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.purepc.pl/ugoda-w-sprawie-allegro-pl" target="_blank" rel="noopener noreferrer">PurePC (2006): „Ugoda w sprawie Allegro.pl”</a><span class="source-note">Szczegóły porozumienia z 29 czerwca 2006 roku kończącego spór właścicielski między QXL Ricardo a zarządem QXL Poland oraz dane o wynikach finansowych polskiego oddziału.</span></div><a class="source-domain" href="https://www.purepc.pl/ugoda-w-sprawie-allegro-pl" target="_blank" rel="noopener noreferrer">purepc.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/biznes/art8297571-ebay-gwaltownie-traci-polski-rynek-aukcji" target="_blank" rel="noopener noreferrer">Rzeczpospolita (25 lutego 2008): „eBay gwałtownie traci polski rynek aukcji”</a><span class="source-note">Dane o załamaniu liczby aukcji na eBay.pl po wprowadzeniu prowizji 1 lutego 2008 roku (spadek z blisko 390 tysięcy do 75 tysięcy w ciągu miesiąca) oraz komentarze przedstawicieli serwisu.</span></div><a class="source-domain" href="https://www.rp.pl/biznes/art8297571-ebay-gwaltownie-traci-polski-rynek-aukcji" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/media/art16005031-ebay-po-trzech-latach-zegna-sie-z-polska" target="_blank" rel="noopener noreferrer">Rzeczpospolita (październik 2008): „eBay po trzech latach żegna się z Polską”</a><span class="source-note">Zamknięcie polskiego biura eBay w ramach globalnej restrukturyzacji w 2008 roku przy utrzymaniu działania strony dla zakupów transgranicznych.</span></div><a class="source-domain" href="https://www.rp.pl/media/art16005031-ebay-po-trzech-latach-zegna-sie-z-polska" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://businessinsider.com.pl/firmy/historia-allegro-firmy-ktora-wygnala-shopee-z-polski/zjg3lcw" target="_blank" rel="noopener noreferrer">Business Insider Polska: „Historia Allegro, firmy która wygnała Shopee z Polski”</a><span class="source-note">Przegląd najważniejszych etapów rozwoju Allegro od 1999 roku: rozwój Płatności Allegro (PayU), powstanie OtoMoto i Ceneo, transakcja z 2016 roku oraz współczesna skala platformy.</span></div><a class="source-domain" href="https://businessinsider.com.pl/firmy/historia-allegro-firmy-ktora-wygnala-shopee-z-polski/zjg3lcw" target="_blank" rel="noopener noreferrer">businessinsider.com.pl ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><span class="source-title">Archiwum analiz rynkowych (Bankier.pl, TNS OBOP grudzień 2004, raporty finansowe Allegro 2024)</span><span class="source-note">Dane o 2,2 miliona Polaków robiących zakupy w sieci w grudniu 2004 roku, około 100 tysiącach Polaków korzystających z zagranicznego eBaya przed startem eBay.pl oraz wynikach grupy Allegro na koniec 2024 roku.</span></div></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">2 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

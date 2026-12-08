@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Statyczny generator serwisu zrodla.nos.com.pl w stylu archiwum dokumentalnego."""
+"""Statyczny generator serwisu zrodla.nos.com.pl w stylu archiwum prasowo-dokumentalnego."""
 
 from __future__ import annotations
 
@@ -13,32 +13,39 @@ from urllib.parse import urlparse
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data" / "episodes"
 SITE_URL = "https://zrodla.nos.com.pl"
+CSS_VER = "4"
+
+GOOGLE_FONTS_LINK = (
+    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    '  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">'
+)
 
 CHANNELS: dict[str, dict[str, str]] = {
     "kurtyna": {
-        "code": "KUR",
+        "code": "01 / KUR",
         "name": "Kurtyna",
         "full_name": "Kurtyna - Historie zza sceny",
-        "color": "#d9383a",
-        "rgb": "217, 56, 58",
+        "color": "#b8292b",
+        "rgb": "184, 41, 43",
         "youtube": "https://www.youtube.com/@kurtynamuzyka",
-        "desc": "Książki, archiwa, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.",
+        "desc": "Książki, akta, kroniki filmowe i źródła wykorzystane w odcinkach kanału Kurtyna - Historie zza sceny.",
     },
     "neo": {
-        "code": "NEO",
+        "code": "02 / NEO",
         "name": "Neostradamus2000",
         "full_name": "Neostradamus2000",
-        "color": "#1eb980",
-        "rgb": "30, 185, 128",
+        "color": "#117a56",
+        "rgb": "17, 122, 86",
         "youtube": "https://www.youtube.com/@neostradamus2000",
         "desc": "Dokumenty urzędowe, archiwalna prasa, raporty i źródła z odcinków Neostradamus2000.",
     },
     "katastrofa": {
-        "code": "KAT",
+        "code": "03 / KAT",
         "name": "Przepis Na Katastrofę",
         "full_name": "Przepis Na Katastrofę",
-        "color": "#e59a1a",
-        "rgb": "229, 154, 26",
+        "color": "#b86f06",
+        "rgb": "184, 111, 6",
         "youtube": "https://www.youtube.com/@Przepis_Na_Katastrofe",
         "desc": "Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.",
     },
@@ -60,14 +67,6 @@ def extract_domain(url: str) -> str:
 
 def fmt_date(d: str) -> str:
     return (d or "").replace("-", ".")
-
-
-def plural_sources(n: int) -> str:
-    if n == 1:
-        return "1 źródło"
-    if 2 <= n % 10 <= 4 and not (12 <= n % 100 <= 14):
-        return f"{n} źródła"
-    return f"{n} źródeł"
 
 
 def plural_episodes(n: int) -> str:
@@ -106,18 +105,14 @@ def render_nav(active_channel: str | None = None) -> str:
             f'<span class="nav-dot" style="--dot-color:{ch["color"]}"></span>'
             f'{esc(ch["name"])}</a>'
         )
-    brand_icon = (
-        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
-        'stroke-linecap="round" stroke-linejoin="round">'
-        '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>'
-        "</svg>"
-    )
     return (
         '<header class="topbar">'
+        '<div class="topbar-meta"><div class="topbar-meta-inner">'
+        '<span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span>'
+        '<button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button>'
+        "</div></div>"
         '<div class="topbar-inner">'
-        f'<a class="brand" href="/"><span class="brand-mark">{brand_icon}</span>'
-        '<span class="brand-text"><span class="brand-title">Źródła odcinków</span>'
-        '<span class="brand-sub">zrodla.nos.com.pl</span></span></a>'
+        '<a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a>'
         f'<nav class="nav-links">{"".join(pills)}</nav>'
         "</div>"
         "</header>"
@@ -129,8 +124,8 @@ def render_shell(
     title: str,
     description: str,
     body_html: str,
-    accent: str = "#d9383a",
-    accent_rgb: str = "217, 56, 58",
+    accent: str = "#b8292b",
+    accent_rgb: str = "184, 41, 43",
     active_channel: str | None = None,
     canonical_path: str = "/",
     container_class: str = "container",
@@ -138,6 +133,32 @@ def render_shell(
 ) -> str:
     canonical = f"{SITE_URL}{canonical_path}"
     og_img_tag = f'\n  <meta property="og:image" content="{esc(og_image)}">' if og_image else ""
+    theme_script = """<script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>"""
     return f"""<!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -150,8 +171,10 @@ def render_shell(
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{esc(canonical)}">{og_img_tag}
-  <link rel="stylesheet" href="/assets/style.css">
+  {GOOGLE_FONTS_LINK}
+  <link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">
   <style>:root {{ --accent: {accent}; --accent-rgb: {accent_rgb}; }}</style>
+  {theme_script}
 </head>
 <body>
   {render_nav(active_channel)}
@@ -165,6 +188,36 @@ def render_shell(
 </body>
 </html>
 """
+
+
+def render_featured_episode(ep: dict[str, Any]) -> str:
+    ch = CHANNELS[ep["channel"]]
+    href = f'/{ep["channel"]}/{ep["slug"]}/'
+    total_sources = sum(len(g.get("items", [])) for g in ep.get("sources", []))
+    total_montage = sum(len(g.get("items", [])) for g in ep.get("montageCredits", []))
+    excerpt = ep.get("summary", [""])[0]
+    yt_id = ep.get("youtubeId", "").strip()
+    thumb_url = f"https://i.ytimg.com/vi/{esc(yt_id)}/maxresdefault.jpg"
+    fallback_url = f"https://i.ytimg.com/vi/{esc(yt_id)}/hqdefault.jpg"
+    return f"""<a class="featured-episode" href="{esc(href)}">
+  <div class="featured-thumb">
+    <img src="{thumb_url}" onerror="this.onerror=null;this.src='{fallback_url}';" alt="{esc(ep['title'])}">
+  </div>
+  <div class="featured-body">
+    <div>
+      <div class="featured-kicker">
+        <span style="color:{ch['color']};font-weight:700;">Najnowszy odcinek · {esc(ch['name'])}</span>
+        <span style="color:var(--subtle);">{esc(fmt_date(ep.get("publishedAt", "")))}</span>
+      </div>
+      <h2 class="featured-title">{esc(ep["title"])}</h2>
+      <p class="featured-excerpt">{esc(excerpt)}</p>
+    </div>
+    <div class="featured-foot">
+      <span style="color:var(--muted);">Źródła: <strong style="color:var(--ink);">{total_sources}</strong> · Montaż: <strong style="color:var(--ink);">{total_montage}</strong></span>
+      <span class="featured-cta">Otwórz teczkę →</span>
+    </div>
+  </div>
+</a>"""
 
 
 def render_episode_card(ep: dict[str, Any]) -> str:
@@ -191,7 +244,7 @@ def render_episode_card(ep: dict[str, Any]) -> str:
     <span class="card-date">{esc(fmt_date(ep.get("publishedAt", "")))}</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">{esc(ep["title"])}</h2>
+    <h3 class="card-title">{esc(ep["title"])}</h3>
     <p class="card-excerpt">{esc(excerpt)}</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>{total_sources}</strong></span>
@@ -205,7 +258,7 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
     if channel_code:
         ch = CHANNELS[channel_code]
         filtered = [e for e in episodes if e["channel"] == channel_code]
-        eyebrow = f'Archiwum kanału · {ch["code"]}'
+        eyebrow = f'Teczka kanału · {ch["code"]}'
         heading = ch["full_name"]
         subtitle = ch["desc"]
         accent = ch["color"]
@@ -215,11 +268,11 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
         showcase_html = ""
     else:
         filtered = episodes
-        eyebrow = "Katalog bibliografii i materiałów"
+        eyebrow = "Indeks bibliografii i materiałów"
         heading = "Źródła do odcinków"
-        subtitle = "Książki, akta, kroniki filmowe, raporty techniczne oraz pełne zestawienia materiałów wykorzystanych w odcinkach kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę."
-        accent = "#d9383a"
-        accent_rgb = "217, 56, 58"
+        subtitle = "Książki, akta, kroniki filmowe, raporty techniczne oraz zestawienia materiałów montażowych do odcinków kanałów Kurtyna - Historie zza sceny, Neostradamus2000 oraz Przepis Na Katastrofę."
+        accent = "#b8292b"
+        accent_rgb = "184, 41, 43"
         canonical_path = "/"
         page_title = "Źródła odcinków (zrodla.nos.com.pl)"
         tiles = []
@@ -254,6 +307,9 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
   </div>
 </div>"""
 
+    featured_html = render_featured_episode(filtered[0]) if filtered else ""
+    rest = filtered[1:] if len(filtered) > 1 else []
+
     if filtered:
         cards = "\n".join(render_episode_card(ep) for ep in filtered)
         list_html = f'<div class="episode-grid" id="episodeGrid">{cards}</div>'
@@ -268,9 +324,11 @@ def render_index(episodes: list[dict[str, Any]], channel_code: str | None = None
     search_script = """<script>
 const input = document.getElementById('searchInput');
 const counter = document.getElementById('visibleCount');
+const feat = document.querySelector('.featured-episode');
 if (input) {
   input.addEventListener('input', () => {
     const q = input.value.trim().toLowerCase();
+    if (feat) feat.style.display = q ? 'none' : '';
     let vis = 0;
     document.querySelectorAll('.episode-card').forEach(card => {
       const hay = card.getAttribute('data-search') || '';
@@ -292,12 +350,16 @@ if (input) {
   {ledger_html}
 </section>
 {showcase_html}
+{featured_html}
 <div class="catalog-toolbar">
-  <div class="search-box">
-    {search_icon}
-    <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
+  <h2 class="catalog-heading">Wszystkie teczki odcinków</h2>
+  <div class="catalog-controls">
+    <div class="search-box">
+      {search_icon}
+      <input id="searchInput" class="search-input" type="search" placeholder="Szukaj po tytule lub temacie..." aria-label="Szukaj odcinka">
+    </div>
+    <span class="section-label" id="visibleCount">{len(filtered)} poz.</span>
   </div>
-  <span class="section-label" id="visibleCount">{len(filtered)} poz.</span>
 </div>
 {list_html}
 {search_script}"""
@@ -340,15 +402,21 @@ def render_episode_page(ep: dict[str, Any]) -> str:
                 f'<p class="correction-text">{esc(c.get("text", ""))}</p>'
                 f"</div>"
             )
-        corrections_html = f"""<section class="section-block">
+        corrections_html = f"""<section class="section-block" id="sprostowania">
   <h2 class="section-title">Sprostowania i doprecyzowania</h2>
   {"".join(items)}
 </section>"""
 
     counter = 1
     groups_html = []
-    for group in ep.get("sources", []):
+    toc_links = []
+    if corrections:
+        toc_links.append('<li><a href="#sprostowania">Sprostowania</a></li>')
+
+    for idx, group in enumerate(ep.get("sources", []), start=1):
         cat = group.get("category", "Źródła")
+        gid = f"src-{idx}"
+        toc_links.append(f'<li><a href="#{gid}">{esc(cat)} ({len(group.get("items", []))})</a></li>')
         rows = []
         for item in group.get("items", []):
             title = esc(item.get("title", ""))
@@ -371,7 +439,7 @@ def render_episode_page(ep: dict[str, Any]) -> str:
             )
             counter += 1
         groups_html.append(
-            f'<div class="source-group">'
+            f'<div class="source-group" id="{gid}">'
             f'<div class="source-group-header"><h3>{esc(cat)}</h3></div>'
             f'<ol class="source-list">{"".join(rows)}</ol>'
             f"</div>"
@@ -382,6 +450,7 @@ def render_episode_page(ep: dict[str, Any]) -> str:
     total_credits = sum(len(g.get("items", [])) for g in montage_credits)
     credits_html = ""
     if montage_credits:
+        toc_links.append(f'<li><a href="#montaz">Materiały montażowe ({total_credits})</a></li>')
         c_groups = []
         for grp in montage_credits:
             g_title = esc(grp.get("category", "Materiały"))
@@ -408,7 +477,7 @@ def render_episode_page(ep: dict[str, Any]) -> str:
         filter_box = (
             '<div class="credits-filter-wrap">'
             '<input id="creditsFilter" class="credits-filter" type="search" '
-            'placeholder="Filtruj materiały montażowe (np. TVP, reklama, nazwa kanału)..." '
+            'placeholder="Filtruj materiały montażowe (np. TVP, reklama, kanał)..." '
             'aria-label="Filtruj materiały montażowe">'
             "</div>"
             if total_credits > 12
@@ -429,12 +498,10 @@ def render_episode_page(ep: dict[str, Any]) -> str:
 </section>"""
 
     yt_watch_btn = (
-        f'<a class="btn-ghost" href="https://youtu.be/{esc(yt_id)}" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>'
+        f'<a class="btn-editorial primary" href="https://youtu.be/{esc(yt_id)}" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>'
         if yt_id
         else ""
     )
-
-    montage_jump = f'<a href="#montaz">Montaż ({total_credits})</a>' if total_credits else ""
 
     page_script = """<script>
 const copyBtn = document.getElementById('copyLinkBtn');
@@ -443,7 +510,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }
@@ -473,32 +540,37 @@ if (cFilter) {
 <header class="episode-header">
   <div class="episode-meta-row">
     <span class="channel-badge" style="color:{ch['color']}">{esc(ch['full_name'])}</span>
-    <div class="episode-actions">
-      {yt_watch_btn}
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
   </div>
   <h1>{esc(ep["title"])}</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>{esc(fmt_date(ep.get("publishedAt", "")))}</strong></span>
-      <span>Źródła: <strong>{total_sources}</strong></span>
-      <span>Montaż: <strong>{total_credits}</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła ({total_sources})</a>
-      {montage_jump}
-    </div>
-  </div>
 </header>
-{video_html}
-<div class="episode-summary">{summary_html}</div>
-{corrections_html}
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">{total_sources} poz.</span></h2>
-  {"".join(groups_html)}
-</section>
-{credits_html}
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>{esc(fmt_date(ep.get("publishedAt", "")))}</strong></li>
+      <li><span>Źródła</span><strong>{total_sources}</strong></li>
+      <li><span>Montaż</span><strong>{total_credits}</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      {"".join(toc_links)}
+    </ul>
+    <div class="sidebar-actions">
+      {yt_watch_btn}
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    {video_html}
+    <div class="episode-summary">{summary_html}</div>
+    {corrections_html}
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">{total_sources} poz.</span></h2>
+      {"".join(groups_html)}
+    </section>
+    {credits_html}
+  </div>
+</div>
 {page_script}"""
 
     return render_shell(

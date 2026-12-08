@@ -10,15 +10,44 @@
   <meta property="og:description" content="Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/katastrofa/">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #e59a1a; --accent-rgb: 229, 154, 26; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b86f06; --accent-rgb: 184, 111, 6; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill active" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill active" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container">
     <section class="hero">
   <div>
-    <span class="hero-eyebrow">Archiwum kanału · KAT</span>
+    <span class="hero-eyebrow">Teczka kanału · 03 / KAT</span>
     <h1>Przepis Na Katastrofę</h1>
     <p>Raporty komisji śledczych, ekspertyzy inżynieryjne i dokumenty do odcinków Przepis Na Katastrofę.</p>
   </div>
@@ -38,23 +67,45 @@
 </div>
 </section>
 
-<div class="catalog-toolbar">
-  <div class="search-box">
-    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-    <input id="searchInput" class="search-input" type="search" placeholder="Szukaj odcinka po tytule lub temacie..." aria-label="Szukaj odcinka">
+<a class="featured-episode" href="/katastrofa/kings-cross/">
+  <div class="featured-thumb">
+    <img src="https://i.ytimg.com/vi/VE29_VqPcu0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/VE29_VqPcu0/hqdefault.jpg';" alt="Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?">
   </div>
-  <span class="section-label" id="visibleCount">1 poz.</span>
+  <div class="featured-body">
+    <div>
+      <div class="featured-kicker">
+        <span style="color:#b86f06;font-weight:700;">Najnowszy odcinek · Przepis Na Katastrofę</span>
+        <span style="color:var(--subtle);">2026.12.06</span>
+      </div>
+      <h2 class="featured-title">Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?</h2>
+      <p class="featured-excerpt">18 listopada 1987 roku o 19:43 pożar pod drewnianymi schodami na londyńskiej stacji King&#x27;s Cross wyglądał niegroźnie. Dwie minuty później hala biletowa rozgrzała się do 600 stopni Celsjusza, a w ogniu i dymie zginęło 31 osób.</p>
+    </div>
+    <div class="featured-foot">
+      <span style="color:var(--muted);">Źródła: <strong style="color:var(--ink);">9</strong> · Montaż: <strong style="color:var(--ink);">9</strong></span>
+      <span class="featured-cta">Otwórz teczkę →</span>
+    </div>
+  </div>
+</a>
+<div class="catalog-toolbar">
+  <h2 class="catalog-heading">Wszystkie teczki odcinków</h2>
+  <div class="catalog-controls">
+    <div class="search-box">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="searchInput" class="search-input" type="search" placeholder="Szukaj po tytule lub temacie..." aria-label="Szukaj odcinka">
+    </div>
+    <span class="section-label" id="visibleCount">1 poz.</span>
+  </div>
 </div>
 <div class="episode-grid" id="episodeGrid"><a class="episode-card" href="/katastrofa/kings-cross/" data-search="jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia? przepis na katastrofę przepis na katastrofę kings-cross">
   <div class="card-thumb">
   <img src="https://i.ytimg.com/vi/VE29_VqPcu0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/VE29_VqPcu0/hqdefault.jpg';" alt="Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?" loading="lazy">
 </div>
   <div class="card-meta-bar">
-    <span class="card-channel-tag" style="color:#e59a1a">Przepis Na Katastrofę</span>
+    <span class="card-channel-tag" style="color:#b86f06">Przepis Na Katastrofę</span>
     <span class="card-date">2026.12.06</span>
   </div>
   <div class="card-body">
-    <h2 class="card-title">Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?</h2>
+    <h3 class="card-title">Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?</h3>
     <p class="card-excerpt">18 listopada 1987 roku o 19:43 pożar pod drewnianymi schodami na londyńskiej stacji King&#x27;s Cross wyglądał niegroźnie. Dwie minuty później hala biletowa rozgrzała się do 600 stopni Celsjusza, a w ogniu i dymie zginęło 31 osób.</p>
     <div class="card-footer-counts">
       <span>Źródła: <strong>9</strong></span>
@@ -65,9 +116,11 @@
 <script>
 const input = document.getElementById('searchInput');
 const counter = document.getElementById('visibleCount');
+const feat = document.querySelector('.featured-episode');
 if (input) {
   input.addEventListener('input', () => {
     const q = input.value.trim().toLowerCase();
+    if (feat) feat.style.display = q ? 'none' : '';
     let vis = 0;
     document.querySelectorAll('.episode-card').forEach(card => {
       const hay = card.getAttribute('data-search') || '';

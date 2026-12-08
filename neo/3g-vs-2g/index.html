@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/3g-vs-2g/">
   <meta property="og:image" content="https://i.ytimg.com/vi/lE12LB95Yb4/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/lE12LB95Yb4" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Dlaczego 3G znika, a 2G zostaje? Prawda o miliardach w błoto</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.09.17</strong></span>
-      <span>Źródła: <strong>10</strong></span>
-      <span>Montaż: <strong>3</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (10)</a>
-      <a href="#montaz">Montaż (3)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.09.17</strong></li>
+      <li><span>Źródła</span><strong>10</strong></li>
+      <li><span>Montaż</span><strong>3</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Dokumenty regulatora i komunikaty operatorów (3)</a></li><li><a href="#src-2">Archiwalna prasa polska i analizy rynku (5)</a></li><li><a href="#src-3">Archiwa reklamowe i materiały wideo (2)</a></li><li><a href="#montaz">Materiały montażowe (3)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/lE12LB95Yb4" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/lE12LB95Yb4" title="Dlaczego 3G znika, a 2G zostaje? Prawda o miliardach w błoto" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Pod koniec 2000 roku trzej polscy operatorzy komórkowi (Era, Plus i Idea) otrzymali koncesje na sieci 3G w standardzie UMTS, zobowiązując się zapłacić po 650 milionów euro rozłożone w ratach aż do 2022 roku. Kiedy nadszedł termin ostatnich rozliczeń, technologia 3G zaczęła znikać z masztów na rzecz LTE i 5G, podczas gdy starsza sieć 2G została zachowana ze względu na miliony urządzeń telemetrycznych M2M, terminali płatniczych i systemów alarmowych.</p><p>Poniżej znajduje się zestawienie raportów regulatora, komunikatów operatorów, archiwalnych depesz prasowych oraz reklam telewizyjnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Dokumenty regulatora i komunikaty operatorów</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://bip.uke.gov.pl/download/gfx/bip/pl/defaultaktualnosci/23/89/4/raport_o_stanie_rynku_telekomunikacyjnego.pdf" target="_blank" rel="noopener noreferrer">Urząd Komunikacji Elektronicznej (UKE): „Raport o stanie rynku telekomunikacyjnego”</a><span class="source-note">Zbiorcze dane UKE obrazujące strukturę ruchu głosowego i transmisji danych oraz udział kart komunikacji maszynowej (M2M) działających na starszych technologiach.</span></div><a class="source-domain" href="https://bip.uke.gov.pl/download/gfx/bip/pl/defaultaktualnosci/23/89/4/raport_o_stanie_rynku_telekomunikacyjnego.pdf" target="_blank" rel="noopener noreferrer">bip.uke.gov.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.uke.gov.pl/blog/wylaczenie-sieci-3g-co-warto-wiedziec,89.html" target="_blank" rel="noopener noreferrer">Urząd Komunikacji Elektronicznej (UKE): „Wyłączenie sieci 3G: co warto wiedzieć”</a><span class="source-note">Wyjaśnienie zasady neutralności technologicznej, uwalniania pasm dla sieci 4G LTE oraz konsekwencji wygaszania 3G dla starszych telefonów i systemów.</span></div><a class="source-domain" href="https://www.uke.gov.pl/blog/wylaczenie-sieci-3g-co-warto-wiedziec,89.html" target="_blank" rel="noopener noreferrer">uke.gov.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://firma.t-mobile.pl/dla-mediow/aktualnosci/informacja-prasowa/2022/09/t-mobile-odzyskuje-zasoby-czestotliwosci-pod-nowe-technologie-i-od-26-wrzesnia-oficjalnie-rozpoczyna-proces-stopniowego-wylaczenia-3g-na-terenie-kraju.html" target="_blank" rel="noopener noreferrer">T Mobile Polska (wrzesień 2022): Komunikat o starcie procesu wyłączania sieci 3G</a><span class="source-note">Oficjalna informacja o rozpoczęciu wygaszania 3G od 26 września 2022 roku i przenoszeniu zasobów częstotliwości na potrzeby LTE oraz 5G.</span></div><a class="source-domain" href="https://firma.t-mobile.pl/dla-mediow/aktualnosci/informacja-prasowa/2022/09/t-mobile-odzyskuje-zasoby-czestotliwosci-pod-nowe-technologie-i-od-26-wrzesnia-oficjalnie-rozpoczyna-proces-stopniowego-wylaczenia-3g-na-terenie-kraju.html" target="_blank" rel="noopener noreferrer">firma.t-mobile.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwalna prasa polska i analizy rynku</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://wydarzenia.interia.pl/kraj/news-koncesja-na-umts-podpisana,nId,783146" target="_blank" rel="noopener noreferrer">Interia Wydarzenia (grudzień 2000): „Koncesja na UMTS podpisana”</a><span class="source-note">Archiwalna depesza o przyznaniu koncesji UMTS trzem głównym operatorom w Polsce i zobowiązaniach po 650 milionów euro od każdego podmiotu.</span></div><a class="source-domain" href="https://wydarzenia.interia.pl/kraj/news-koncesja-na-umts-podpisana,nId,783146" target="_blank" rel="noopener noreferrer">wydarzenia.interia.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.telko.in/prawie-14-mld-zl-wplynie-od-operatorow-za-pasmo-umts" target="_blank" rel="noopener noreferrer">Telko.in: „Prawie 14 mld zł wpłynie od operatorów za pasmo UMTS”</a><span class="source-note">Podsumowanie wieloletnich rat za rezerwacje w paśmie 2100 MHz rozpisanych do 2022 roku oraz warunków przedłużenia rezerwacji na kolejne 15 lat.</span></div><a class="source-domain" href="https://www.telko.in/prawie-14-mld-zl-wplynie-od-operatorow-za-pasmo-umts" target="_blank" rel="noopener noreferrer">telko.in ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.prawo.pl/szkoly-i-uczelnie/komputery-dla-uczniow-za-czesc-pieniedzy-z-koncesji-na-umts,115950.html" target="_blank" rel="noopener noreferrer">Prawo.pl (2011): „Komputery dla uczniów za część pieniędzy z koncesji na UMTS”</a><span class="source-note">Informacja o zmianie formy części pozostałych zobowiązań koncesyjnych UMTS na inwestycje w sieci szerokopasmowe.</span></div><a class="source-domain" href="https://www.prawo.pl/szkoly-i-uczelnie/komputery-dla-uczniow-za-czesc-pieniedzy-z-koncesji-na-umts,115950.html" target="_blank" rel="noopener noreferrer">prawo.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.benchmark.pl/orange-koniec-3g-t-mobile-play-plus-7268584890831425a" target="_blank" rel="noopener noreferrer">Benchmark.pl: Harmonogram wyłączania 3G u wszystkich polskich operatorów</a><span class="source-note">Zestawienie dat wyłączania 3G w sieciach T Mobile, Orange, Play i Plus oraz powodów pozostawienia aktywnej sieci 2G.</span></div><a class="source-domain" href="https://www.benchmark.pl/orange-koniec-3g-t-mobile-play-plus-7268584890831425a" target="_blank" rel="noopener noreferrer">benchmark.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/uslugi/art44750361-kierowcy-alarmuja-internet-znika-na-trasach-uke-wskazuje-kiedy-problem-zniknie" target="_blank" rel="noopener noreferrer">Rzeczpospolita: „Kierowcy alarmują: internet znika na trasach. UKE wskazuje, kiedy problem zniknie”</a><span class="source-note">Analiza skutków pokryciowych po wyłączeniu sieci 3G oraz wymogów jakościowych dla sieci LTE i 5G.</span></div><a class="source-domain" href="https://www.rp.pl/uslugi/art44750361-kierowcy-alarmuja-internet-znika-na-trasach-uke-wskazuje-kiedy-problem-zniknie" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa reklamowe i materiały wideo</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.youtube.com/watch?v=FdDWiZ59hhQ" target="_blank" rel="noopener noreferrer">Archiwum spotów Era Omnix (czerwiec 2003, YouTube)</a><span class="source-note">Archiwalna reklama prezentująca wczesne usługi multimedialne i kolorowe telefony z początku XXI wieku.</span></div><a class="source-domain" href="https://www.youtube.com/watch?v=FdDWiZ59hhQ" target="_blank" rel="noopener noreferrer">youtube.com ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://www.youtube.com/watch?v=7snxaqe39fY" target="_blank" rel="noopener noreferrer">Przegląd archiwalnych reklam polskich operatorów komórkowych (YouTube)</a><span class="source-note">Zestawienie historycznych kampanii sieci Era, Plus oraz Idea z przełomu lat 90. i ery 3G.</span></div><a class="source-domain" href="https://www.youtube.com/watch?v=7snxaqe39fY" target="_blank" rel="noopener noreferrer">youtube.com ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Pod koniec 2000 roku trzej polscy operatorzy komórkowi (Era, Plus i Idea) otrzymali koncesje na sieci 3G w standardzie UMTS, zobowiązując się zapłacić po 650 milionów euro rozłożone w ratach aż do 2022 roku. Kiedy nadszedł termin ostatnich rozliczeń, technologia 3G zaczęła znikać z masztów na rzecz LTE i 5G, podczas gdy starsza sieć 2G została zachowana ze względu na miliony urządzeń telemetrycznych M2M, terminali płatniczych i systemów alarmowych.</p><p>Poniżej znajduje się zestawienie raportów regulatora, komunikatów operatorów, archiwalnych depesz prasowych oraz reklam telewizyjnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Dokumenty regulatora i komunikaty operatorów</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://bip.uke.gov.pl/download/gfx/bip/pl/defaultaktualnosci/23/89/4/raport_o_stanie_rynku_telekomunikacyjnego.pdf" target="_blank" rel="noopener noreferrer">Urząd Komunikacji Elektronicznej (UKE): „Raport o stanie rynku telekomunikacyjnego”</a><span class="source-note">Zbiorcze dane UKE obrazujące strukturę ruchu głosowego i transmisji danych oraz udział kart komunikacji maszynowej (M2M) działających na starszych technologiach.</span></div><a class="source-domain" href="https://bip.uke.gov.pl/download/gfx/bip/pl/defaultaktualnosci/23/89/4/raport_o_stanie_rynku_telekomunikacyjnego.pdf" target="_blank" rel="noopener noreferrer">bip.uke.gov.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.uke.gov.pl/blog/wylaczenie-sieci-3g-co-warto-wiedziec,89.html" target="_blank" rel="noopener noreferrer">Urząd Komunikacji Elektronicznej (UKE): „Wyłączenie sieci 3G: co warto wiedzieć”</a><span class="source-note">Wyjaśnienie zasady neutralności technologicznej, uwalniania pasm dla sieci 4G LTE oraz konsekwencji wygaszania 3G dla starszych telefonów i systemów.</span></div><a class="source-domain" href="https://www.uke.gov.pl/blog/wylaczenie-sieci-3g-co-warto-wiedziec,89.html" target="_blank" rel="noopener noreferrer">uke.gov.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://firma.t-mobile.pl/dla-mediow/aktualnosci/informacja-prasowa/2022/09/t-mobile-odzyskuje-zasoby-czestotliwosci-pod-nowe-technologie-i-od-26-wrzesnia-oficjalnie-rozpoczyna-proces-stopniowego-wylaczenia-3g-na-terenie-kraju.html" target="_blank" rel="noopener noreferrer">T Mobile Polska (wrzesień 2022): Komunikat o starcie procesu wyłączania sieci 3G</a><span class="source-note">Oficjalna informacja o rozpoczęciu wygaszania 3G od 26 września 2022 roku i przenoszeniu zasobów częstotliwości na potrzeby LTE oraz 5G.</span></div><a class="source-domain" href="https://firma.t-mobile.pl/dla-mediow/aktualnosci/informacja-prasowa/2022/09/t-mobile-odzyskuje-zasoby-czestotliwosci-pod-nowe-technologie-i-od-26-wrzesnia-oficjalnie-rozpoczyna-proces-stopniowego-wylaczenia-3g-na-terenie-kraju.html" target="_blank" rel="noopener noreferrer">firma.t-mobile.pl ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwalna prasa polska i analizy rynku</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://wydarzenia.interia.pl/kraj/news-koncesja-na-umts-podpisana,nId,783146" target="_blank" rel="noopener noreferrer">Interia Wydarzenia (grudzień 2000): „Koncesja na UMTS podpisana”</a><span class="source-note">Archiwalna depesza o przyznaniu koncesji UMTS trzem głównym operatorom w Polsce i zobowiązaniach po 650 milionów euro od każdego podmiotu.</span></div><a class="source-domain" href="https://wydarzenia.interia.pl/kraj/news-koncesja-na-umts-podpisana,nId,783146" target="_blank" rel="noopener noreferrer">wydarzenia.interia.pl ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.telko.in/prawie-14-mld-zl-wplynie-od-operatorow-za-pasmo-umts" target="_blank" rel="noopener noreferrer">Telko.in: „Prawie 14 mld zł wpłynie od operatorów za pasmo UMTS”</a><span class="source-note">Podsumowanie wieloletnich rat za rezerwacje w paśmie 2100 MHz rozpisanych do 2022 roku oraz warunków przedłużenia rezerwacji na kolejne 15 lat.</span></div><a class="source-domain" href="https://www.telko.in/prawie-14-mld-zl-wplynie-od-operatorow-za-pasmo-umts" target="_blank" rel="noopener noreferrer">telko.in ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.prawo.pl/szkoly-i-uczelnie/komputery-dla-uczniow-za-czesc-pieniedzy-z-koncesji-na-umts,115950.html" target="_blank" rel="noopener noreferrer">Prawo.pl (2011): „Komputery dla uczniów za część pieniędzy z koncesji na UMTS”</a><span class="source-note">Informacja o zmianie formy części pozostałych zobowiązań koncesyjnych UMTS na inwestycje w sieci szerokopasmowe.</span></div><a class="source-domain" href="https://www.prawo.pl/szkoly-i-uczelnie/komputery-dla-uczniow-za-czesc-pieniedzy-z-koncesji-na-umts,115950.html" target="_blank" rel="noopener noreferrer">prawo.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.benchmark.pl/orange-koniec-3g-t-mobile-play-plus-7268584890831425a" target="_blank" rel="noopener noreferrer">Benchmark.pl: Harmonogram wyłączania 3G u wszystkich polskich operatorów</a><span class="source-note">Zestawienie dat wyłączania 3G w sieciach T Mobile, Orange, Play i Plus oraz powodów pozostawienia aktywnej sieci 2G.</span></div><a class="source-domain" href="https://www.benchmark.pl/orange-koniec-3g-t-mobile-play-plus-7268584890831425a" target="_blank" rel="noopener noreferrer">benchmark.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/uslugi/art44750361-kierowcy-alarmuja-internet-znika-na-trasach-uke-wskazuje-kiedy-problem-zniknie" target="_blank" rel="noopener noreferrer">Rzeczpospolita: „Kierowcy alarmują: internet znika na trasach. UKE wskazuje, kiedy problem zniknie”</a><span class="source-note">Analiza skutków pokryciowych po wyłączeniu sieci 3G oraz wymogów jakościowych dla sieci LTE i 5G.</span></div><a class="source-domain" href="https://www.rp.pl/uslugi/art44750361-kierowcy-alarmuja-internet-znika-na-trasach-uke-wskazuje-kiedy-problem-zniknie" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Archiwa reklamowe i materiały wideo</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.youtube.com/watch?v=FdDWiZ59hhQ" target="_blank" rel="noopener noreferrer">Archiwum spotów Era Omnix (czerwiec 2003, YouTube)</a><span class="source-note">Archiwalna reklama prezentująca wczesne usługi multimedialne i kolorowe telefony z początku XXI wieku.</span></div><a class="source-domain" href="https://www.youtube.com/watch?v=FdDWiZ59hhQ" target="_blank" rel="noopener noreferrer">youtube.com ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><a class="source-title" href="https://www.youtube.com/watch?v=7snxaqe39fY" target="_blank" rel="noopener noreferrer">Przegląd archiwalnych reklam polskich operatorów komórkowych (YouTube)</a><span class="source-note">Zestawienie historycznych kampanii sieci Era, Plus oraz Idea z przełomu lat 90. i ery 3G.</span></div><a class="source-domain" href="https://www.youtube.com/watch?v=7snxaqe39fY" target="_blank" rel="noopener noreferrer">youtube.com ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">3 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

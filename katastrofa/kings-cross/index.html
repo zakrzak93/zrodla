@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/katastrofa/kings-cross/">
   <meta property="og:image" content="https://i.ytimg.com/vi/VE29_VqPcu0/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #e59a1a; --accent-rgb: 229, 154, 26; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b86f06; --accent-rgb: 184, 111, 6; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill active" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill active" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#e59a1a">Przepis Na Katastrofę</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/VE29_VqPcu0" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b86f06">Przepis Na Katastrofę</span>
   </div>
   <h1>Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.12.06</strong></span>
-      <span>Źródła: <strong>9</strong></span>
-      <span>Montaż: <strong>9</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (9)</a>
-      <a href="#montaz">Montaż (9)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.12.06</strong></li>
+      <li><span>Źródła</span><strong>9</strong></li>
+      <li><span>Montaż</span><strong>9</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Raporty śledcze i dokumenty urzędowe (3)</a></li><li><a href="#src-2">Opracowania naukowe i techniczne (2)</a></li><li><a href="#src-3">Artykuły i relacje (4)</a></li><li><a href="#montaz">Materiały montażowe (9)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/VE29_VqPcu0" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/VE29_VqPcu0" title="Jak schody ruchome w londyńskim metrze zmieniły się w miotacz ognia?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>18 listopada 1987 roku o 19:43 pożar pod drewnianymi schodami na londyńskiej stacji King&#x27;s Cross wyglądał niegroźnie. Dwie minuty później hala biletowa rozgrzała się do 600 stopni Celsjusza, a w ogniu i dymie zginęło 31 osób.</p><p>Poniżej znajduje się zestawienie raportów śledczych, aktów prawnych, badań technicznych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Raporty śledcze i dokumenty urzędowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">Desmond Fennell OBE QC, „Investigation into the King&#x27;s Cross Underground Fire”, Department of Transport, Cm 499, HMSO, Londyn, listopad 1988</a><span class="source-note">Główny raport oficjalnego dochodzenia publicznego (91 dni przesłuchań, ponad 80 000 dokumentów), obejmujący architekturę stacji, konstrukcję schodów MH z 1939 roku, przebieg pożaru, ustalenia z Buxton i Harwell, błędy zarządzania oraz 157 zaleceń.</span></div><a class="source-domain" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">railwaysarchive.co.uk ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://hansard-api.parliament.uk/debates/debate/d6274d04-7713-45d6-9b69-863b1b08c6f8.json" target="_blank" rel="noopener noreferrer">Parlament Wielkiej Brytanii (UK Hansard): oświadczenie ministra transportu Paula Channona MP w sprawie publikacji Raportu Fennella (10 listopada 1988, tom 501, kol. 735 do 737)</a><span class="source-note">Oficjalny stenogram parlamentarny z dnia ogłoszenia raportu, obejmujący przyjęcie dymisji Sir Keitha Brighta i dr. Tony&#x27;ego Ridleya oraz zapowiedź przeznaczenia 266 mln funtów na trzyletni program bezpieczeństwa.</span></div><a class="source-domain" href="https://hansard-api.parliament.uk/debates/debate/d6274d04-7713-45d6-9b69-863b1b08c6f8.json" target="_blank" rel="noopener noreferrer">hansard-api.parliament.uk ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.legislation.gov.uk/uksi/1989/1401/made" target="_blank" rel="noopener noreferrer">Akt prawny Wielkiej Brytanii: „The Fire Precautions (Sub-surface Railway Stations) Regulations 1989”, Statutory Instrument 1989 No. 1401 (4 sierpnia 1989)</a><span class="source-note">Rozporządzenie wprowadzające obowiązkowe zraszacze na schodach ruchomych, czujki dymu w maszynowniach, niepalne materiały, regularne próbne ewakuacje w godzinach otwarcia stacji oraz pełny zakaz palenia w podziemnych strefach stacji.</span></div><a class="source-domain" href="https://www.legislation.gov.uk/uksi/1989/1401/made" target="_blank" rel="noopener noreferrer">legislation.gov.uk ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Opracowania naukowe i techniczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">Health and Safety Executive (HSE), laboratorium w Buxton: próby ogniowe na smarze ze schodów nr 4, bilans paliwa (Report 11g) i testy na modelach w skali 1:10 oraz 1:3 (1988)</a><span class="source-note">Badania opisane w Rozdziale 12 oraz Załączniku L Raportu Fennella: próby zapłonu od papierosa i zapałki, bilans 3 950 kg spalonego materiału (81% w tunelu schodów, z czego 76% stanowiło drewno) oraz fizyczne potwierdzenie efektu okopowego z udziałem dr. Dougala Drysdale&#x27;a.</span></div><a class="source-domain" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">railwaysarchive.co.uk ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">Laboratorium w Harwell (Computer Science and Systems Division, dr Ian Jones): symulacja komputerowa HARWELL-FLOW 3D (maj 1988)</a><span class="source-note">Modelowanie przepływu gorących gazów w tunelu nachylonym pod kątem 30 stopni (Raport Fennella, Rozdział 12), które ujawniło efekt okopowy oraz wpływ ruchu pociągów odwracającego ciąg powietrza z 1,75 m/s w dół na 3,25 m/s w górę.</span></div><a class="source-domain" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">railwaysarchive.co.uk ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i relacje</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.bbc.com/news/uk-england-london-41902389" target="_blank" rel="noopener noreferrer">BBC News, Alice Evans i Clifford Thompson: „King&#x27;s Cross fire: &#x27;I was screaming in pain&#x27;” (18 listopada 2017)</a><span class="source-note">Relacje z 30. rocznicy tragedii, w tym wspomnienia ocalałego pasażera Daemonna Brody&#x27;ego i strażaka Stewarta Buttona, opis temperatury sięgającej 600 stopni Celsjusza oraz wyposażenia ochronnego strażaków z 1987 roku.</span></div><a class="source-domain" href="https://www.bbc.com/news/uk-england-london-41902389" target="_blank" rel="noopener noreferrer">bbc.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.bbc.com/news/uk-england-london-42037505" target="_blank" rel="noopener noreferrer">BBC News: „King&#x27;s Cross fire: Victims remembered at wreath-laying service” (18 listopada 2017)</a><span class="source-note">Relacja z uroczystości upamiętniających 31 ofiar i około 60 rannych na stacji King&#x27;s Cross St. Pancras oraz wypowiedź dyrektora zarządzającego London Underground Marka Wilda.</span></div><a class="source-domain" href="https://www.bbc.com/news/uk-england-london-42037505" target="_blank" rel="noopener noreferrer">bbc.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://news.bbc.co.uk/1/hi/magazine/3419647.stm" target="_blank" rel="noopener noreferrer">BBC News Magazine, Jonathan Duffy: „Solved after 16 years: the mystery of victim 115” (22 stycznia 2004)</a><span class="source-note">Historia szesnastoletniego śledztwa zakończonego w styczniu 2004 roku identyfikacją Ofiary nr 115 jako pochodzącego ze Szkocji Alexandra Williama Fallona, który w chwili śmierci miał 73 lata.</span></div><a class="source-domain" href="https://news.bbc.co.uk/1/hi/magazine/3419647.stm" target="_blank" rel="noopener noreferrer">news.bbc.co.uk ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://web.archive.org/web/20141029143253/http://www.london24.com/news/transport/tube_s_only_wooden_escalator_to_carry_last_passengers_1_3419976" target="_blank" rel="noopener noreferrer">London 24 (archiwum Wayback Machine), Sebastian Mann: „Tube&#x27;s only wooden escalator to carry last passengers” (11 marca 2014)</a><span class="source-note">Relacja z wycofania 11 marca 2014 roku ostatnich drewnianych schodów ruchomych z 1947 roku w londyńskim metrze na naziemnej stacji Greenford na linii Central.</span></div><a class="source-domain" href="https://web.archive.org/web/20141029143253/http://www.london24.com/news/transport/tube_s_only_wooden_escalator_to_carry_last_passengers_1_3419976" target="_blank" rel="noopener noreferrer">web.archive.org ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>18 listopada 1987 roku o 19:43 pożar pod drewnianymi schodami na londyńskiej stacji King&#x27;s Cross wyglądał niegroźnie. Dwie minuty później hala biletowa rozgrzała się do 600 stopni Celsjusza, a w ogniu i dymie zginęło 31 osób.</p><p>Poniżej znajduje się zestawienie raportów śledczych, aktów prawnych, badań technicznych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Raporty śledcze i dokumenty urzędowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">Desmond Fennell OBE QC, „Investigation into the King&#x27;s Cross Underground Fire”, Department of Transport, Cm 499, HMSO, Londyn, listopad 1988</a><span class="source-note">Główny raport oficjalnego dochodzenia publicznego (91 dni przesłuchań, ponad 80 000 dokumentów), obejmujący architekturę stacji, konstrukcję schodów MH z 1939 roku, przebieg pożaru, ustalenia z Buxton i Harwell, błędy zarządzania oraz 157 zaleceń.</span></div><a class="source-domain" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">railwaysarchive.co.uk ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://hansard-api.parliament.uk/debates/debate/d6274d04-7713-45d6-9b69-863b1b08c6f8.json" target="_blank" rel="noopener noreferrer">Parlament Wielkiej Brytanii (UK Hansard): oświadczenie ministra transportu Paula Channona MP w sprawie publikacji Raportu Fennella (10 listopada 1988, tom 501, kol. 735 do 737)</a><span class="source-note">Oficjalny stenogram parlamentarny z dnia ogłoszenia raportu, obejmujący przyjęcie dymisji Sir Keitha Brighta i dr. Tony&#x27;ego Ridleya oraz zapowiedź przeznaczenia 266 mln funtów na trzyletni program bezpieczeństwa.</span></div><a class="source-domain" href="https://hansard-api.parliament.uk/debates/debate/d6274d04-7713-45d6-9b69-863b1b08c6f8.json" target="_blank" rel="noopener noreferrer">hansard-api.parliament.uk ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.legislation.gov.uk/uksi/1989/1401/made" target="_blank" rel="noopener noreferrer">Akt prawny Wielkiej Brytanii: „The Fire Precautions (Sub-surface Railway Stations) Regulations 1989”, Statutory Instrument 1989 No. 1401 (4 sierpnia 1989)</a><span class="source-note">Rozporządzenie wprowadzające obowiązkowe zraszacze na schodach ruchomych, czujki dymu w maszynowniach, niepalne materiały, regularne próbne ewakuacje w godzinach otwarcia stacji oraz pełny zakaz palenia w podziemnych strefach stacji.</span></div><a class="source-domain" href="https://www.legislation.gov.uk/uksi/1989/1401/made" target="_blank" rel="noopener noreferrer">legislation.gov.uk ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Opracowania naukowe i techniczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">Health and Safety Executive (HSE), laboratorium w Buxton: próby ogniowe na smarze ze schodów nr 4, bilans paliwa (Report 11g) i testy na modelach w skali 1:10 oraz 1:3 (1988)</a><span class="source-note">Badania opisane w Rozdziale 12 oraz Załączniku L Raportu Fennella: próby zapłonu od papierosa i zapałki, bilans 3 950 kg spalonego materiału (81% w tunelu schodów, z czego 76% stanowiło drewno) oraz fizyczne potwierdzenie efektu okopowego z udziałem dr. Dougala Drysdale&#x27;a.</span></div><a class="source-domain" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">railwaysarchive.co.uk ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">Laboratorium w Harwell (Computer Science and Systems Division, dr Ian Jones): symulacja komputerowa HARWELL-FLOW 3D (maj 1988)</a><span class="source-note">Modelowanie przepływu gorących gazów w tunelu nachylonym pod kątem 30 stopni (Raport Fennella, Rozdział 12), które ujawniło efekt okopowy oraz wpływ ruchu pociągów odwracającego ciąg powietrza z 1,75 m/s w dół na 3,25 m/s w górę.</span></div><a class="source-domain" href="https://www.railwaysarchive.co.uk/documents/DoT_KX1987.pdf" target="_blank" rel="noopener noreferrer">railwaysarchive.co.uk ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Artykuły i relacje</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.bbc.com/news/uk-england-london-41902389" target="_blank" rel="noopener noreferrer">BBC News, Alice Evans i Clifford Thompson: „King&#x27;s Cross fire: &#x27;I was screaming in pain&#x27;” (18 listopada 2017)</a><span class="source-note">Relacje z 30. rocznicy tragedii, w tym wspomnienia ocalałego pasażera Daemonna Brody&#x27;ego i strażaka Stewarta Buttona, opis temperatury sięgającej 600 stopni Celsjusza oraz wyposażenia ochronnego strażaków z 1987 roku.</span></div><a class="source-domain" href="https://www.bbc.com/news/uk-england-london-41902389" target="_blank" rel="noopener noreferrer">bbc.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.bbc.com/news/uk-england-london-42037505" target="_blank" rel="noopener noreferrer">BBC News: „King&#x27;s Cross fire: Victims remembered at wreath-laying service” (18 listopada 2017)</a><span class="source-note">Relacja z uroczystości upamiętniających 31 ofiar i około 60 rannych na stacji King&#x27;s Cross St. Pancras oraz wypowiedź dyrektora zarządzającego London Underground Marka Wilda.</span></div><a class="source-domain" href="https://www.bbc.com/news/uk-england-london-42037505" target="_blank" rel="noopener noreferrer">bbc.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://news.bbc.co.uk/1/hi/magazine/3419647.stm" target="_blank" rel="noopener noreferrer">BBC News Magazine, Jonathan Duffy: „Solved after 16 years: the mystery of victim 115” (22 stycznia 2004)</a><span class="source-note">Historia szesnastoletniego śledztwa zakończonego w styczniu 2004 roku identyfikacją Ofiary nr 115 jako pochodzącego ze Szkocji Alexandra Williama Fallona, który w chwili śmierci miał 73 lata.</span></div><a class="source-domain" href="https://news.bbc.co.uk/1/hi/magazine/3419647.stm" target="_blank" rel="noopener noreferrer">news.bbc.co.uk ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://web.archive.org/web/20141029143253/http://www.london24.com/news/transport/tube_s_only_wooden_escalator_to_carry_last_passengers_1_3419976" target="_blank" rel="noopener noreferrer">London 24 (archiwum Wayback Machine), Sebastian Mann: „Tube&#x27;s only wooden escalator to carry last passengers” (11 marca 2014)</a><span class="source-note">Relacja z wycofania 11 marca 2014 roku ostatnich drewnianych schodów ruchomych z 1947 roku w londyńskim metrze na naziemnej stacji Greenford na linii Central.</span></div><a class="source-domain" href="https://web.archive.org/web/20141029143253/http://www.london24.com/news/transport/tube_s_only_wooden_escalator_to_carry_last_passengers_1_3419976" target="_blank" rel="noopener noreferrer">web.archive.org ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">9 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

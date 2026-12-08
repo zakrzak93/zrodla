@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/eric-prydz/">
   <meta property="og:image" content="https://i.ytimg.com/vi/V2B_CIS-xpY/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#d9383a">Kurtyna - Historie zza sceny</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/V2B_CIS-xpY" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b8292b">Kurtyna - Historie zza sceny</span>
   </div>
   <h1>Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.07</strong></span>
-      <span>Źródła: <strong>9</strong></span>
-      <span>Montaż: <strong>7</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (9)</a>
-      <a href="#montaz">Montaż (7)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.07</strong></li>
+      <li><span>Źródła</span><strong>9</strong></li>
+      <li><span>Montaż</span><strong>7</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Wywiady z artystami i twórcami (3)</a></li><li><a href="#src-2">Artykuły i relacje prasowe (3)</a></li><li><a href="#src-3">Archiwa fonograficzne i bazy muzyczne (3)</a></li><li><a href="#montaz">Materiały montażowe (7)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/V2B_CIS-xpY" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/V2B_CIS-xpY" title="Ten teledysk zrobili bez niego. Eric Prydz nie grał hitu przez 20 lat" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>W 2004 roku szwedzki producent Eric Prydz wydał singiel „Call on Me” z ponownie nagranym wokalem Steve’a Winwooda z piosenki „Valerie” z 1982 roku. Kontrowersyjny teledysk z salą aerobiku w reżyserii Huse Monfaradiego powstał bez zgody artysty, który od 2005 roku przez dwadzieścia lat konsekwentnie odmawiał grania utworu na żywo, budując własną markę pod aliasami Pryda i Cirez D oraz w ramach widowisk EPIC i HOLOSPHERE, zanim w marcu 2025 roku zagrał go ponownie w Austin.</p><p>Poniżej znajduje się zestawienie wywiadów, relacji prasowych, archiwów list przebojów oraz materiałów wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Wywiady z artystami i twórcami</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2016/feb/24/eric-prydz-edm-is-like-a-gateway-drug-or-mcdonalds" target="_blank" rel="noopener noreferrer">The Guardian (24.02.2016): Wywiad z Erikiem Prydzem o „Call on Me” oraz scenie klubowej</a><span class="source-note">Wypowiedź artysty nazywającego utwór „leniwą robotą”, o tzw. fanach z iTunes, odejściu ze Sztokholmu oraz budowaniu własnej pozycji niezależnej od popowej komercji.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2016/feb/24/eric-prydz-edm-is-like-a-gateway-drug-or-mcdonalds" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2004/sep/11/popandrock.fitness" target="_blank" rel="noopener noreferrer">The Guardian (11.09.2004): Artykuł o teledysku „Call on Me” i fali klipów z aerobikiem</a><span class="source-note">Tło premiery teledysku wyreżyserowanego przez Huse Monfaradiego z udziałem instruktorki Deanne Berry i tancerza Juana Pablo Di Pace.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2004/sep/11/popandrock.fitness" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><span class="source-title">Wywiady Erica Prydza dla Associated Press (2007), DJ Mag (2010) oraz na własnym kanale (4 marca 2026)</span><span class="source-note">Relacje o pracy nad numerem na bazie dema grupy Retarded Funk, sesji wokalnej Steve’a Winwooda, braku wpływu na teledysk Ministry of Sound oraz wyjaśnienie, dlaczego musiał „uczyć ludzi od nowa”, kim jest jako muzyk.</span></div></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.edmtunes.com/2025/03/17/eric-prydz-drops-call-on-me/" target="_blank" rel="noopener noreferrer">EDM Tunes (17.03.2025): „Eric Prydz Drops »Call on Me«”</a><span class="source-note">Relacja z koncertu w klubie The Concourse Project w Austin podczas trasy na dwudziestolecie projektu Pryda, gdzie Prydz zagrał „Call on Me” pierwszy raz od 2005 roku.</span></div><a class="source-domain" href="https://www.edmtunes.com/2025/03/17/eric-prydz-drops-call-on-me/" target="_blank" rel="noopener noreferrer">edmtunes.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://notesfrompoland.com/2024/08/26/video-of-vulgar-song-at-event-linked-with-polands-ruling-coalition-sparks-criticism/" target="_blank" rel="noopener noreferrer">Notes from Poland (26.08.2024): Kontekst wykorzystania melodii „Call on Me” w Polsce</a><span class="source-note">Opis powstania przeróbki rapera Cypisa na melodię „Call on Me” podczas protestów w październiku 2020 roku.</span></div><a class="source-domain" href="https://notesfrompoland.com/2024/08/26/video-of-vulgar-song-at-event-linked-with-polands-ruling-coalition-sparks-criticism/" target="_blank" rel="noopener noreferrer">notesfrompoland.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://sunrisefestival.pl/eric-prydz-oliver-heldens-i-la-fuente-zasilaja-lineup-sunrise-festival/" target="_blank" rel="noopener noreferrer">Sunrise Festival: Zapowiedzi i występy Erica Prydza w Kołobrzegu (2018 i 2022)</a><span class="source-note">Dokumentacja polskich występów Erica Prydza oraz repertuaru promowanego w zapowiedziach festiwalowych („Proper Education”, „Pjanoo”, „Opus”).</span></div><a class="source-domain" href="https://sunrisefestival.pl/eric-prydz-oliver-heldens-i-la-fuente-zasilaja-lineup-sunrise-festival/" target="_blank" rel="noopener noreferrer">sunrisefestival.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa fonograficzne i bazy muzyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)" target="_blank" rel="noopener noreferrer">Wikipedia (EN): Hasło „Call on Me (Eric Prydz song)”</a><span class="source-note">Dane dotyczące daty premiery (13 września 2004), pięciu tygodni na 1. miejscu listy w Wielkiej Brytanii, wcześniejszej pętli DJ Falcona i Thomasa Bangaltera oraz akcji Sport Relief 2010.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Pjanoo" target="_blank" rel="noopener noreferrer">Wikipedia (EN): Hasło „Pjanoo”</a><span class="source-note">Historia singla z 2008 roku, który dotarł do 2. miejsca w Wielkiej Brytanii mimo odrzucenia propozycji wokalnych Seala.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Pjanoo" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><span class="source-title">Poplista RMF FM (notowanie od 27 grudnia 2004) oraz składanka „Top Kids 3” (marzec 2005)</span><span class="source-note">Dokumentacja obecności singla „Call on Me” na polskich listach radiowych (3. miejsce) i płytach kompilacyjnych.</span></div></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>W 2004 roku szwedzki producent Eric Prydz wydał singiel „Call on Me” z ponownie nagranym wokalem Steve’a Winwooda z piosenki „Valerie” z 1982 roku. Kontrowersyjny teledysk z salą aerobiku w reżyserii Huse Monfaradiego powstał bez zgody artysty, który od 2005 roku przez dwadzieścia lat konsekwentnie odmawiał grania utworu na żywo, budując własną markę pod aliasami Pryda i Cirez D oraz w ramach widowisk EPIC i HOLOSPHERE, zanim w marcu 2025 roku zagrał go ponownie w Austin.</p><p>Poniżej znajduje się zestawienie wywiadów, relacji prasowych, archiwów list przebojów oraz materiałów wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Wywiady z artystami i twórcami</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2016/feb/24/eric-prydz-edm-is-like-a-gateway-drug-or-mcdonalds" target="_blank" rel="noopener noreferrer">The Guardian (24.02.2016): Wywiad z Erikiem Prydzem o „Call on Me” oraz scenie klubowej</a><span class="source-note">Wypowiedź artysty nazywającego utwór „leniwą robotą”, o tzw. fanach z iTunes, odejściu ze Sztokholmu oraz budowaniu własnej pozycji niezależnej od popowej komercji.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2016/feb/24/eric-prydz-edm-is-like-a-gateway-drug-or-mcdonalds" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2004/sep/11/popandrock.fitness" target="_blank" rel="noopener noreferrer">The Guardian (11.09.2004): Artykuł o teledysku „Call on Me” i fali klipów z aerobikiem</a><span class="source-note">Tło premiery teledysku wyreżyserowanego przez Huse Monfaradiego z udziałem instruktorki Deanne Berry i tancerza Juana Pablo Di Pace.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2004/sep/11/popandrock.fitness" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><span class="source-title">Wywiady Erica Prydza dla Associated Press (2007), DJ Mag (2010) oraz na własnym kanale (4 marca 2026)</span><span class="source-note">Relacje o pracy nad numerem na bazie dema grupy Retarded Funk, sesji wokalnej Steve’a Winwooda, braku wpływu na teledysk Ministry of Sound oraz wyjaśnienie, dlaczego musiał „uczyć ludzi od nowa”, kim jest jako muzyk.</span></div></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.edmtunes.com/2025/03/17/eric-prydz-drops-call-on-me/" target="_blank" rel="noopener noreferrer">EDM Tunes (17.03.2025): „Eric Prydz Drops »Call on Me«”</a><span class="source-note">Relacja z koncertu w klubie The Concourse Project w Austin podczas trasy na dwudziestolecie projektu Pryda, gdzie Prydz zagrał „Call on Me” pierwszy raz od 2005 roku.</span></div><a class="source-domain" href="https://www.edmtunes.com/2025/03/17/eric-prydz-drops-call-on-me/" target="_blank" rel="noopener noreferrer">edmtunes.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://notesfrompoland.com/2024/08/26/video-of-vulgar-song-at-event-linked-with-polands-ruling-coalition-sparks-criticism/" target="_blank" rel="noopener noreferrer">Notes from Poland (26.08.2024): Kontekst wykorzystania melodii „Call on Me” w Polsce</a><span class="source-note">Opis powstania przeróbki rapera Cypisa na melodię „Call on Me” podczas protestów w październiku 2020 roku.</span></div><a class="source-domain" href="https://notesfrompoland.com/2024/08/26/video-of-vulgar-song-at-event-linked-with-polands-ruling-coalition-sparks-criticism/" target="_blank" rel="noopener noreferrer">notesfrompoland.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://sunrisefestival.pl/eric-prydz-oliver-heldens-i-la-fuente-zasilaja-lineup-sunrise-festival/" target="_blank" rel="noopener noreferrer">Sunrise Festival: Zapowiedzi i występy Erica Prydza w Kołobrzegu (2018 i 2022)</a><span class="source-note">Dokumentacja polskich występów Erica Prydza oraz repertuaru promowanego w zapowiedziach festiwalowych („Proper Education”, „Pjanoo”, „Opus”).</span></div><a class="source-domain" href="https://sunrisefestival.pl/eric-prydz-oliver-heldens-i-la-fuente-zasilaja-lineup-sunrise-festival/" target="_blank" rel="noopener noreferrer">sunrisefestival.pl ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Archiwa fonograficzne i bazy muzyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)" target="_blank" rel="noopener noreferrer">Wikipedia (EN): Hasło „Call on Me (Eric Prydz song)”</a><span class="source-note">Dane dotyczące daty premiery (13 września 2004), pięciu tygodni na 1. miejscu listy w Wielkiej Brytanii, wcześniejszej pętli DJ Falcona i Thomasa Bangaltera oraz akcji Sport Relief 2010.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://en.wikipedia.org/wiki/Pjanoo" target="_blank" rel="noopener noreferrer">Wikipedia (EN): Hasło „Pjanoo”</a><span class="source-note">Historia singla z 2008 roku, który dotarł do 2. miejsca w Wielkiej Brytanii mimo odrzucenia propozycji wokalnych Seala.</span></div><a class="source-domain" href="https://en.wikipedia.org/wiki/Pjanoo" target="_blank" rel="noopener noreferrer">en.wikipedia.org ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><span class="source-title">Poplista RMF FM (notowanie od 27 grudnia 2004) oraz składanka „Top Kids 3” (marzec 2005)</span><span class="source-note">Dokumentacja obecności singla „Call on Me” na polskich listach radiowych (3. miejsce) i płytach kompilacyjnych.</span></div></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">7 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/universe-mirek-bregula/">
   <meta property="og:image" content="https://i.ytimg.com/vi/hyxp7mEcUMk/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#d9383a">Kurtyna - Historie zza sceny</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/hyxp7mEcUMk" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b8292b">Kurtyna - Historie zza sceny</span>
   </div>
   <h1>Mirek Breguła kończył za niego zdania. Potem było odwrotnie</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.02</strong></span>
-      <span>Źródła: <strong>9</strong></span>
-      <span>Montaż: <strong>8</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (9)</a>
-      <a href="#montaz">Montaż (8)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.02</strong></li>
+      <li><span>Źródła</span><strong>9</strong></li>
+      <li><span>Montaż</span><strong>8</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Książki, biografie i wywiady (4)</a></li><li><a href="#src-2">Archiwa, dyskografia i bazy źródłowe (3)</a></li><li><a href="#src-3">Artykuły i relacje prasowe (2)</a></li><li><a href="#montaz">Materiały montażowe (8)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/hyxp7mEcUMk" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/hyxp7mEcUMk" title="Mirek Breguła kończył za niego zdania. Potem było odwrotnie" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>W latach 80. w wywiadach zespołu Universe mówił wyłącznie Mirosław Breguła, a Henryk Czich stał obok i kiwał głową, ukrywając silne jąkanie. W 1983 roku zdobyli drugą nagrodę na festiwalu w Opolu za „Mr. Lennona”, jednak na pierwszą płytę długogrającą musieli czekać aż do początków lat 90., a w 2000 roku Czich przeszedł terapię mowy i kilka lat później zaczął zastępować chorego przyjaciela na scenie.</p><p>Poniżej znajduje się zestawienie książek, wywiadów, notowań radiowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Książki, biografie i wywiady</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://lubimyczytac.pl/autor/59301/henryk-czich" target="_blank" rel="noopener noreferrer">Henryk Czich, „Tacy byliśmy... czyli Universe znany i nieznany” (tom I, 2010; tom II, 2020)</a><span class="source-note">Dwutomowa kronika wspomnień współzałożyciela Universe dokumentująca spotkanie na przesłuchaniu w Katowicach w październiku 1981 roku, próby w Halembie, lata bez długogrającej płyty oraz relację z Mirosławem Bregułą.</span></div><a class="source-domain" href="https://lubimyczytac.pl/autor/59301/henryk-czich" target="_blank" rel="noopener noreferrer">lubimyczytac.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://jedynka.polskieradio.pl/muzyka/henryk-czich-fajnie-ze-tak-wiele-osob-ma-pozytywne-wspomnienia-z-utworami-universe" target="_blank" rel="noopener noreferrer">Polskie Radio Jedynka: „Henryk Czich: fajnie, że tak wiele osób ma pozytywne wspomnienia z utworami Universe”</a><span class="source-note">Rozmowa o historii grupy, podziale obowiązków w duecie oraz decyzji o dalszej działalności zespołu po listopadzie 2007 roku.</span></div><a class="source-domain" href="https://jedynka.polskieradio.pl/muzyka/henryk-czich-fajnie-ze-tak-wiele-osob-ma-pozytywne-wspomnienia-z-utworami-universe" target="_blank" rel="noopener noreferrer">jedynka.polskieradio.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://jedynka.polskieradio.pl/artykul/562920,choroba-niewypowiedzianych-mysli-to-koszmar" target="_blank" rel="noopener noreferrer">Polskie Radio Jedynka: „Choroba niewypowiedzianych myśli to koszmar”</a><span class="source-note">Wywiad z Henrykiem Czichem o dziecięcych początkach jąkania, terapii „nowej mowy” u prof. Lilii Arutyunian w Kołobrzegu w 2000 roku oraz prowadzeniu Centrum Terapii Jąkania w Mikołowie.</span></div><a class="source-domain" href="https://jedynka.polskieradio.pl/artykul/562920,choroba-niewypowiedzianych-mysli-to-koszmar" target="_blank" rel="noopener noreferrer">jedynka.polskieradio.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://ngopole.pl/2013/07/14/wywiad-specjalny-z-henrykiem-czichem-liderem-zespolu-universe/" target="_blank" rel="noopener noreferrer">Niezależna Gazeta Obywatelska (ngopole.pl): „Wywiad specjalny z Henrykiem Czichem liderem zespołu Universe” (14 lipca 2013)</a><span class="source-note">Obszerny wywiad dotyczący debiutu w Opolu w 1983 roku, zwycięstwa w konkursie Premier w 1992 roku, współpracy z Antonim Kopffem i Bogdanem Olewiczem oraz ostatnich koncertów Breguły.</span></div><a class="source-domain" href="https://ngopole.pl/2013/07/14/wywiad-specjalny-z-henrykiem-czichem-liderem-zespolu-universe/" target="_blank" rel="noopener noreferrer">ngopole.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa, dyskografia i bazy źródłowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.lp3.pl/wykonawca/250" target="_blank" rel="noopener noreferrer">Archiwum Listy Przebojów Programu Trzeciego (LP3): Dorobek zespołu Universe</a><span class="source-note">Zestawienie notowań grupy w radiowej Trójce, potwierdzające dojście singla „Ty masz to, czego nie mam ja” do drugiego miejsca listy w 1984 roku.</span></div><a class="source-domain" href="https://www.lp3.pl/wykonawca/250" target="_blank" rel="noopener noreferrer">lp3.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://muzeumpiosenki.pl/universe/" target="_blank" rel="noopener noreferrer">Muzeum Polskiej Piosenki w Opolu: Hasło biograficzne „Universe”</a><span class="source-note">Kalendarium zespołu oraz dokumentacja wyróżnień na Krajowym Festiwalu Piosenki Polskiej w Opolu w latach 1983 i 1992.</span></div><a class="source-domain" href="https://muzeumpiosenki.pl/universe/" target="_blank" rel="noopener noreferrer">muzeumpiosenki.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.discogs.com/release/1838425-Universe-%C4%86wiczenia-Z-Anatomii-Ty-Masz-To-Czego-Nie-Mam-Ja" target="_blank" rel="noopener noreferrer">Katalog płytowy Tonpress: Singiel „Ćwiczenia z anatomii / Ty masz to, czego nie mam ja” (1984)</a><span class="source-note">Dokumentacja jednego z dwóch wczesnych singli państwowej wytwórni Tonpress z tekstem Bogdana Olewicza.</span></div><a class="source-domain" href="https://www.discogs.com/release/1838425-Universe-%C4%86wiczenia-Z-Anatomii-Ty-Masz-To-Czego-Nie-Mam-Ja" target="_blank" rel="noopener noreferrer">discogs.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.se.pl/wiadomosci/polska/mirek-wzywa-cie-swiat-aa-X9fU-nhcm-t3Bu.html" target="_blank" rel="noopener noreferrer">Super Express: „Mirek, wzywa cię świat” (listopad 2007)</a><span class="source-note">Relacja prasowa po śmierci Mirosława Breguły zawierająca wypowiedź Henryka Czicha o zastępowaniu wokalisty na scenie w ostatnim sezonie.</span></div><a class="source-domain" href="https://www.se.pl/wiadomosci/polska/mirek-wzywa-cie-swiat-aa-X9fU-nhcm-t3Bu.html" target="_blank" rel="noopener noreferrer">se.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://dzieje.pl/kultura-i-sztuka/powstaje-film-o-miroslawie-bregule-liderze-zespolu-universe" target="_blank" rel="noopener noreferrer">Dzieje.pl: „Powstaje film o Mirosławie Bregule, liderze zespołu Universe”</a><span class="source-note">Artykuł o dokumentacji biografii założyciela Universe oraz pamięci o jego solowej płycie i twórczości.</span></div><a class="source-domain" href="https://dzieje.pl/kultura-i-sztuka/powstaje-film-o-miroslawie-bregule-liderze-zespolu-universe" target="_blank" rel="noopener noreferrer">dzieje.pl ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>W latach 80. w wywiadach zespołu Universe mówił wyłącznie Mirosław Breguła, a Henryk Czich stał obok i kiwał głową, ukrywając silne jąkanie. W 1983 roku zdobyli drugą nagrodę na festiwalu w Opolu za „Mr. Lennona”, jednak na pierwszą płytę długogrającą musieli czekać aż do początków lat 90., a w 2000 roku Czich przeszedł terapię mowy i kilka lat później zaczął zastępować chorego przyjaciela na scenie.</p><p>Poniżej znajduje się zestawienie książek, wywiadów, notowań radiowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Książki, biografie i wywiady</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://lubimyczytac.pl/autor/59301/henryk-czich" target="_blank" rel="noopener noreferrer">Henryk Czich, „Tacy byliśmy... czyli Universe znany i nieznany” (tom I, 2010; tom II, 2020)</a><span class="source-note">Dwutomowa kronika wspomnień współzałożyciela Universe dokumentująca spotkanie na przesłuchaniu w Katowicach w październiku 1981 roku, próby w Halembie, lata bez długogrającej płyty oraz relację z Mirosławem Bregułą.</span></div><a class="source-domain" href="https://lubimyczytac.pl/autor/59301/henryk-czich" target="_blank" rel="noopener noreferrer">lubimyczytac.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://jedynka.polskieradio.pl/muzyka/henryk-czich-fajnie-ze-tak-wiele-osob-ma-pozytywne-wspomnienia-z-utworami-universe" target="_blank" rel="noopener noreferrer">Polskie Radio Jedynka: „Henryk Czich: fajnie, że tak wiele osób ma pozytywne wspomnienia z utworami Universe”</a><span class="source-note">Rozmowa o historii grupy, podziale obowiązków w duecie oraz decyzji o dalszej działalności zespołu po listopadzie 2007 roku.</span></div><a class="source-domain" href="https://jedynka.polskieradio.pl/muzyka/henryk-czich-fajnie-ze-tak-wiele-osob-ma-pozytywne-wspomnienia-z-utworami-universe" target="_blank" rel="noopener noreferrer">jedynka.polskieradio.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://jedynka.polskieradio.pl/artykul/562920,choroba-niewypowiedzianych-mysli-to-koszmar" target="_blank" rel="noopener noreferrer">Polskie Radio Jedynka: „Choroba niewypowiedzianych myśli to koszmar”</a><span class="source-note">Wywiad z Henrykiem Czichem o dziecięcych początkach jąkania, terapii „nowej mowy” u prof. Lilii Arutyunian w Kołobrzegu w 2000 roku oraz prowadzeniu Centrum Terapii Jąkania w Mikołowie.</span></div><a class="source-domain" href="https://jedynka.polskieradio.pl/artykul/562920,choroba-niewypowiedzianych-mysli-to-koszmar" target="_blank" rel="noopener noreferrer">jedynka.polskieradio.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://ngopole.pl/2013/07/14/wywiad-specjalny-z-henrykiem-czichem-liderem-zespolu-universe/" target="_blank" rel="noopener noreferrer">Niezależna Gazeta Obywatelska (ngopole.pl): „Wywiad specjalny z Henrykiem Czichem liderem zespołu Universe” (14 lipca 2013)</a><span class="source-note">Obszerny wywiad dotyczący debiutu w Opolu w 1983 roku, zwycięstwa w konkursie Premier w 1992 roku, współpracy z Antonim Kopffem i Bogdanem Olewiczem oraz ostatnich koncertów Breguły.</span></div><a class="source-domain" href="https://ngopole.pl/2013/07/14/wywiad-specjalny-z-henrykiem-czichem-liderem-zespolu-universe/" target="_blank" rel="noopener noreferrer">ngopole.pl ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwa, dyskografia i bazy źródłowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.lp3.pl/wykonawca/250" target="_blank" rel="noopener noreferrer">Archiwum Listy Przebojów Programu Trzeciego (LP3): Dorobek zespołu Universe</a><span class="source-note">Zestawienie notowań grupy w radiowej Trójce, potwierdzające dojście singla „Ty masz to, czego nie mam ja” do drugiego miejsca listy w 1984 roku.</span></div><a class="source-domain" href="https://www.lp3.pl/wykonawca/250" target="_blank" rel="noopener noreferrer">lp3.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://muzeumpiosenki.pl/universe/" target="_blank" rel="noopener noreferrer">Muzeum Polskiej Piosenki w Opolu: Hasło biograficzne „Universe”</a><span class="source-note">Kalendarium zespołu oraz dokumentacja wyróżnień na Krajowym Festiwalu Piosenki Polskiej w Opolu w latach 1983 i 1992.</span></div><a class="source-domain" href="https://muzeumpiosenki.pl/universe/" target="_blank" rel="noopener noreferrer">muzeumpiosenki.pl ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.discogs.com/release/1838425-Universe-%C4%86wiczenia-Z-Anatomii-Ty-Masz-To-Czego-Nie-Mam-Ja" target="_blank" rel="noopener noreferrer">Katalog płytowy Tonpress: Singiel „Ćwiczenia z anatomii / Ty masz to, czego nie mam ja” (1984)</a><span class="source-note">Dokumentacja jednego z dwóch wczesnych singli państwowej wytwórni Tonpress z tekstem Bogdana Olewicza.</span></div><a class="source-domain" href="https://www.discogs.com/release/1838425-Universe-%C4%86wiczenia-Z-Anatomii-Ty-Masz-To-Czego-Nie-Mam-Ja" target="_blank" rel="noopener noreferrer">discogs.com ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.se.pl/wiadomosci/polska/mirek-wzywa-cie-swiat-aa-X9fU-nhcm-t3Bu.html" target="_blank" rel="noopener noreferrer">Super Express: „Mirek, wzywa cię świat” (listopad 2007)</a><span class="source-note">Relacja prasowa po śmierci Mirosława Breguły zawierająca wypowiedź Henryka Czicha o zastępowaniu wokalisty na scenie w ostatnim sezonie.</span></div><a class="source-domain" href="https://www.se.pl/wiadomosci/polska/mirek-wzywa-cie-swiat-aa-X9fU-nhcm-t3Bu.html" target="_blank" rel="noopener noreferrer">se.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://dzieje.pl/kultura-i-sztuka/powstaje-film-o-miroslawie-bregule-liderze-zespolu-universe" target="_blank" rel="noopener noreferrer">Dzieje.pl: „Powstaje film o Mirosławie Bregule, liderze zespołu Universe”</a><span class="source-note">Artykuł o dokumentacji biografii założyciela Universe oraz pamięci o jego solowej płycie i twórczości.</span></div><a class="source-domain" href="https://dzieje.pl/kultura-i-sztuka/powstaje-film-o-miroslawie-bregule-liderze-zespolu-universe" target="_blank" rel="noopener noreferrer">dzieje.pl ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">8 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

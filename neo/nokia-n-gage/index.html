@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/neo/nokia-n-gage/">
   <meta property="og:image" content="https://i.ytimg.com/vi/QPjbRccW70M/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #1eb980; --accent-rgb: 30, 185, 128; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #117a56; --accent-rgb: 17, 122, 86; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill active" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#1eb980">Neostradamus2000</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/QPjbRccW70M" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#117a56">Neostradamus2000</span>
   </div>
   <h1>Konsola Nokii, która działała u konkurencji</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.11.19</strong></span>
-      <span>Źródła: <strong>10</strong></span>
-      <span>Montaż: <strong>5</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (10)</a>
-      <a href="#montaz">Montaż (5)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.11.19</strong></li>
+      <li><span>Źródła</span><strong>10</strong></li>
+      <li><span>Montaż</span><strong>5</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Dane sprzedażowe, zapowiedzi i rozliczenie projektu (4)</a></li><li><a href="#src-2">Decyzje regulatora reklamy, prasa polska i wystawy muzealne (6)</a></li><li><a href="#montaz">Materiały montażowe (5)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/QPjbRccW70M" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/QPjbRccW70M" title="Konsola Nokii, która działała u konkurencji" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>7 października 2003 roku Nokia wprowadziła model N Gage jednocześnie do ponad 30 tysięcy sklepów w 60 krajach, licząc na sprzedaż od 6 do 9 milionów urządzeń do końca 2004 roku. Już po dwóch tygodniach wybuchł spór między komunikatem producenta o 400 tysiącach sztuk wysłanych do sklepów a danymi badaczy Chart Track o sprzedaży poniżej 500 sztuk w brytyjskich sklepach z grami, a do tego doszedł zakaz serii brytyjskich reklam wydany przez organizację ASA.</p><p>Poniżej znajduje się zestawienie relacji prasowych, danych sprzedażowych, decyzji regulatora reklamy, materiałów muzealnych oraz archiwalnych spotów telewizyjnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Dane sprzedażowe, zapowiedzi i rozliczenie projektu</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.gamesindustry.biz/nokia-official-figures-claim-massive-n-gage-sales" target="_blank" rel="noopener noreferrer">GamesIndustry.biz (22 października 2003): „Nokia official figures claim massive N Gage sales”</a><span class="source-note">Rozbieżność między liczbą 400 tysięcy urządzeń ogłoszoną przez Ilkkę Raiskinena a pomiarami sprzedaży detalicznej Chart Track w Wielkiej Brytanii i Arcadia Research w USA.</span></div><a class="source-domain" href="https://www.gamesindustry.biz/nokia-official-figures-claim-massive-n-gage-sales" target="_blank" rel="noopener noreferrer">gamesindustry.biz ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.gamesindustry.biz/n-gage-fails-to-meet-sales-targets" target="_blank" rel="noopener noreferrer">GamesIndustry.biz (listopad 2005): „N Gage fails to meet sales targets”</a><span class="source-note">Wystąpienie szefa działu multimediów Anssiego Vanjokiego podczas Nokia Mobility Conference w Barcelonie i przyznanie, że sprzedaż osiągnęła zaledwie jedną trzecią celu 6 milionów sztuk (około 2 miliony urządzeń).</span></div><a class="source-domain" href="https://www.gamesindustry.biz/n-gage-fails-to-meet-sales-targets" target="_blank" rel="noopener noreferrer">gamesindustry.biz ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.mobilephonemuseum.com/phone-detail/nokia-n-gage-qd" target="_blank" rel="noopener noreferrer">Mobile Phone Museum: Dokumentacja techniczna i historia modelu Nokia N Gage QD (2004)</a><span class="source-note">Opis poprawek konstrukcyjnych z maja 2004 roku, w tym przeniesienia słuchawki na front i umożliwienia wymiany kart MMC bez wyjmowania baterii kosztem usunięcia radia i odtwarzacza MP3.</span></div><a class="source-domain" href="https://www.mobilephonemuseum.com/phone-detail/nokia-n-gage-qd" target="_blank" rel="noopener noreferrer">mobilephonemuseum.com ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://allaboutsymbian.com/news/item/8372_New_N-Gage_games_announced_at_.php" target="_blank" rel="noopener noreferrer">All About Symbian (październik 2008): Zapowiedzi gier podczas konferencji Nokia Games Summit w Rzymie</a><span class="source-note">Druga próba marki N Gage w formie cyfrowej platformy dla smartfonów serii N (N81, N82, N95) oraz udział wydawcy EA Mobile w rzymskim szczycie.</span></div><a class="source-domain" href="https://allaboutsymbian.com/news/item/8372_New_N-Gage_games_announced_at_.php" target="_blank" rel="noopener noreferrer">allaboutsymbian.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Decyzje regulatora reklamy, prasa polska i wystawy muzealne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.gamesindustry.biz/n-gage-ads-condemned-by-advertising-standards-authority" target="_blank" rel="noopener noreferrer">GamesIndustry.biz (marzec 2004): „N Gage ads condemned by Advertising Standards Authority”</a><span class="source-note">Decyzja brytyjskiej organizacji ASA z 4 marca 2004 roku uwzględniająca sześć z dziewięciu skarg i zakazująca dalszej emisji siedmiu plakatów i reklam z kampanii „This is where I...”.</span></div><a class="source-domain" href="https://www.gamesindustry.biz/n-gage-ads-condemned-by-advertising-standards-authority" target="_blank" rel="noopener noreferrer">gamesindustry.biz ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/media/2004/mar/03/advertising.royalsandthemedia" target="_blank" rel="noopener noreferrer">The Guardian (3 marca 2004): „Nokia N Gage ads banned for glorifying violence”</a><span class="source-note">Szczegóły zarzutów wobec haseł na plakatach (m.in. ciemny zaułek, szatnia szkolna, przyczepa kempingowa), argumentacja Nokii oraz wątek wycofanego spotu z Glasgow.</span></div><a class="source-domain" href="https://www.theguardian.com/media/2004/mar/03/advertising.royalsandthemedia" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/uk/2001/dec/15/immigration.race" target="_blank" rel="noopener noreferrer">The Guardian (15 grudnia 2001): Relacja z procesu w High Court w Glasgow w sprawie zabójstwa Firsata Daga w parku Sighthill</a><span class="source-note">Kontekst tragicznego morderstwa z sierpnia 2001 roku w parku Sighthill, przez który Nokia po protestach rodziny wycofała z telewizji reklamę „This is where I got a good beating”.</span></div><a class="source-domain" href="https://www.theguardian.com/uk/2001/dec/15/immigration.race" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://gsmonline.pl/artykuly/turniej-fifa-2004-na-konsoli-n-gage" target="_blank" rel="noopener noreferrer">GSMOnline.pl (luty 2004): „Turniej FIFA 2004 na konsoli N Gage”</a><span class="source-note">Relacja z polskiej promocji organizowanej 21 lutego 2004 roku w pięciu salonach sieci Empik (Warszawa, Kraków, Katowice, Poznań) oraz obniżek cen sprzętu w kraju.</span></div><a class="source-domain" href="https://gsmonline.pl/artykuly/turniej-fifa-2004-na-konsoli-n-gage" target="_blank" rel="noopener noreferrer">gsmonline.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.tekniikanmuseo.fi/en/exhibition/a-fantastic-failure/" target="_blank" rel="noopener noreferrer">Fińskie Muzeum Gier / Muzeum Techniki w Tampere (2023): Wystawa „A Fantastic Failure”</a><span class="source-note">Podsumowanie dziedzictwa N Gage’a w dwudziestą rocznicę premiery: wielomilionowe inwestycje Nokii jako fundament fińskiej branży gier mobilnych, w tym późniejszego sukcesu studia Rovio.</span></div><a class="source-domain" href="https://www.tekniikanmuseo.fi/en/exhibition/a-fantastic-failure/" target="_blank" rel="noopener noreferrer">tekniikanmuseo.fi ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><span class="source-title">Polskie materiały promocyjne i targowe: Pokaz w Forcie Sanguszki (wrzesień 2003), promocja „N Gage 2” w Plusie (grudzień 2003) oraz Warsaw Game Show (październik 2004)</span><span class="source-note">Dane o polskiej cenie startowej 1699 zł, zejściu ceny w abonamencie Plusa do 299 zł netto, łącznej sprzedaży około 3 tysięcy konsol i 6 tysięcy gier w Polsce do maja 2004 roku oraz trasie N Gage Truck.</span></div></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>7 października 2003 roku Nokia wprowadziła model N Gage jednocześnie do ponad 30 tysięcy sklepów w 60 krajach, licząc na sprzedaż od 6 do 9 milionów urządzeń do końca 2004 roku. Już po dwóch tygodniach wybuchł spór między komunikatem producenta o 400 tysiącach sztuk wysłanych do sklepów a danymi badaczy Chart Track o sprzedaży poniżej 500 sztuk w brytyjskich sklepach z grami, a do tego doszedł zakaz serii brytyjskich reklam wydany przez organizację ASA.</p><p>Poniżej znajduje się zestawienie relacji prasowych, danych sprzedażowych, decyzji regulatora reklamy, materiałów muzealnych oraz archiwalnych spotów telewizyjnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">10 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Dane sprzedażowe, zapowiedzi i rozliczenie projektu</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.gamesindustry.biz/nokia-official-figures-claim-massive-n-gage-sales" target="_blank" rel="noopener noreferrer">GamesIndustry.biz (22 października 2003): „Nokia official figures claim massive N Gage sales”</a><span class="source-note">Rozbieżność między liczbą 400 tysięcy urządzeń ogłoszoną przez Ilkkę Raiskinena a pomiarami sprzedaży detalicznej Chart Track w Wielkiej Brytanii i Arcadia Research w USA.</span></div><a class="source-domain" href="https://www.gamesindustry.biz/nokia-official-figures-claim-massive-n-gage-sales" target="_blank" rel="noopener noreferrer">gamesindustry.biz ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.gamesindustry.biz/n-gage-fails-to-meet-sales-targets" target="_blank" rel="noopener noreferrer">GamesIndustry.biz (listopad 2005): „N Gage fails to meet sales targets”</a><span class="source-note">Wystąpienie szefa działu multimediów Anssiego Vanjokiego podczas Nokia Mobility Conference w Barcelonie i przyznanie, że sprzedaż osiągnęła zaledwie jedną trzecią celu 6 milionów sztuk (około 2 miliony urządzeń).</span></div><a class="source-domain" href="https://www.gamesindustry.biz/n-gage-fails-to-meet-sales-targets" target="_blank" rel="noopener noreferrer">gamesindustry.biz ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.mobilephonemuseum.com/phone-detail/nokia-n-gage-qd" target="_blank" rel="noopener noreferrer">Mobile Phone Museum: Dokumentacja techniczna i historia modelu Nokia N Gage QD (2004)</a><span class="source-note">Opis poprawek konstrukcyjnych z maja 2004 roku, w tym przeniesienia słuchawki na front i umożliwienia wymiany kart MMC bez wyjmowania baterii kosztem usunięcia radia i odtwarzacza MP3.</span></div><a class="source-domain" href="https://www.mobilephonemuseum.com/phone-detail/nokia-n-gage-qd" target="_blank" rel="noopener noreferrer">mobilephonemuseum.com ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://allaboutsymbian.com/news/item/8372_New_N-Gage_games_announced_at_.php" target="_blank" rel="noopener noreferrer">All About Symbian (październik 2008): Zapowiedzi gier podczas konferencji Nokia Games Summit w Rzymie</a><span class="source-note">Druga próba marki N Gage w formie cyfrowej platformy dla smartfonów serii N (N81, N82, N95) oraz udział wydawcy EA Mobile w rzymskim szczycie.</span></div><a class="source-domain" href="https://allaboutsymbian.com/news/item/8372_New_N-Gage_games_announced_at_.php" target="_blank" rel="noopener noreferrer">allaboutsymbian.com ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Decyzje regulatora reklamy, prasa polska i wystawy muzealne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.gamesindustry.biz/n-gage-ads-condemned-by-advertising-standards-authority" target="_blank" rel="noopener noreferrer">GamesIndustry.biz (marzec 2004): „N Gage ads condemned by Advertising Standards Authority”</a><span class="source-note">Decyzja brytyjskiej organizacji ASA z 4 marca 2004 roku uwzględniająca sześć z dziewięciu skarg i zakazująca dalszej emisji siedmiu plakatów i reklam z kampanii „This is where I...”.</span></div><a class="source-domain" href="https://www.gamesindustry.biz/n-gage-ads-condemned-by-advertising-standards-authority" target="_blank" rel="noopener noreferrer">gamesindustry.biz ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/media/2004/mar/03/advertising.royalsandthemedia" target="_blank" rel="noopener noreferrer">The Guardian (3 marca 2004): „Nokia N Gage ads banned for glorifying violence”</a><span class="source-note">Szczegóły zarzutów wobec haseł na plakatach (m.in. ciemny zaułek, szatnia szkolna, przyczepa kempingowa), argumentacja Nokii oraz wątek wycofanego spotu z Glasgow.</span></div><a class="source-domain" href="https://www.theguardian.com/media/2004/mar/03/advertising.royalsandthemedia" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/uk/2001/dec/15/immigration.race" target="_blank" rel="noopener noreferrer">The Guardian (15 grudnia 2001): Relacja z procesu w High Court w Glasgow w sprawie zabójstwa Firsata Daga w parku Sighthill</a><span class="source-note">Kontekst tragicznego morderstwa z sierpnia 2001 roku w parku Sighthill, przez który Nokia po protestach rodziny wycofała z telewizji reklamę „This is where I got a good beating”.</span></div><a class="source-domain" href="https://www.theguardian.com/uk/2001/dec/15/immigration.race" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://gsmonline.pl/artykuly/turniej-fifa-2004-na-konsoli-n-gage" target="_blank" rel="noopener noreferrer">GSMOnline.pl (luty 2004): „Turniej FIFA 2004 na konsoli N Gage”</a><span class="source-note">Relacja z polskiej promocji organizowanej 21 lutego 2004 roku w pięciu salonach sieci Empik (Warszawa, Kraków, Katowice, Poznań) oraz obniżek cen sprzętu w kraju.</span></div><a class="source-domain" href="https://gsmonline.pl/artykuly/turniej-fifa-2004-na-konsoli-n-gage" target="_blank" rel="noopener noreferrer">gsmonline.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.tekniikanmuseo.fi/en/exhibition/a-fantastic-failure/" target="_blank" rel="noopener noreferrer">Fińskie Muzeum Gier / Muzeum Techniki w Tampere (2023): Wystawa „A Fantastic Failure”</a><span class="source-note">Podsumowanie dziedzictwa N Gage’a w dwudziestą rocznicę premiery: wielomilionowe inwestycje Nokii jako fundament fińskiej branży gier mobilnych, w tym późniejszego sukcesu studia Rovio.</span></div><a class="source-domain" href="https://www.tekniikanmuseo.fi/en/exhibition/a-fantastic-failure/" target="_blank" rel="noopener noreferrer">tekniikanmuseo.fi ↗</a></li><li class="source-item"><span class="source-num">10</span><div class="source-main"><span class="source-title">Polskie materiały promocyjne i targowe: Pokaz w Forcie Sanguszki (wrzesień 2003), promocja „N Gage 2” w Plusie (grudzień 2003) oraz Warsaw Game Show (październik 2004)</span><span class="source-note">Dane o polskiej cenie startowej 1699 zł, zejściu ceny w abonamencie Plusa do 299 zł netto, łącznej sprzedaży około 3 tysięcy konsol i 6 tysięcy gier w Polsce do maja 2004 roku oraz trasie N Gage Truck.</span></div></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">5 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/toni-braxton/">
   <meta property="og:image" content="https://i.ytimg.com/vi/sRlmMyFotpI/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#d9383a">Kurtyna - Historie zza sceny</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/sRlmMyFotpI" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b8292b">Kurtyna - Historie zza sceny</span>
   </div>
   <h1>Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.09.30</strong></span>
-      <span>Źródła: <strong>8</strong></span>
-      <span>Montaż: <strong>7</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (8)</a>
-      <a href="#montaz">Montaż (7)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.09.30</strong></li>
+      <li><span>Źródła</span><strong>8</strong></li>
+      <li><span>Montaż</span><strong>7</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Książki i wywiady (3)</a></li><li><a href="#src-2">Archiwa, nagrody i dokumentacja sądowa (3)</a></li><li><a href="#src-3">Artykuły i relacje prasowe (2)</a></li><li><a href="#montaz">Materiały montażowe (7)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/sRlmMyFotpI" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/sRlmMyFotpI" title="Miliony płyt i bankructwo. Co zostało Toni Braxton z sukcesu?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Płyta „Secrets” z 1996 roku oraz ballada „Un-Break My Heart” przyniosły Toni Braxton światowy sukces i nagrody Grammy, a sprzedaż albumu przekroczyła piętnaście milionów egzemplarzy. Według relacji artystki jej umowa z LaFace Records zapewniała około trzydziestu pięciu centów od płyty przed potrąceniem kosztów produkcji i promocji, co zakończyło się sporem sądowym i dwoma bankructwami w 1998 oraz 2010 roku.</p><p>Poniżej znajduje się zestawienie książek, wywiadów, dokumentów sądowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">8 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Książki i wywiady</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.overdrive.com/media/1330695/unbreak-my-heart" target="_blank" rel="noopener noreferrer">Toni Braxton, „Unbreak My Heart: A Memoir”, It Books / HarperCollins, 2014</a><span class="source-note">Autobiografia wokalistki opisująca podpisanie debiutanckiego kontraktu z LaFace Records, spór o rozliczenia tantiem, bankructwo z 1998 roku, problemy zdrowotne w Las Vegas oraz powrót na scenę.</span></div><a class="source-domain" href="https://www.overdrive.com/media/1330695/unbreak-my-heart" target="_blank" rel="noopener noreferrer">overdrive.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2018/mar/31/toni-braxton-on-bankruptcy-oprah-whitney-sex-and-cigarettes" target="_blank" rel="noopener noreferrer">The Guardian: „Toni Braxton on bankruptcy, Oprah, Whitney, sex and cigarettes” (31 marca 2018)</a><span class="source-note">Wywiad podsumowujący rozliczenia finansowe z wytwórnią, medialny oddźwięk rozmowy w programie Oprah Winfrey oraz kulisy obu postępowań upadłościowych.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2018/mar/31/toni-braxton-on-bankruptcy-oprah-whitney-sex-and-cigarettes" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.grammy.com/news/toni-braxton-interview-las-vegas-residency/" target="_blank" rel="noopener noreferrer">The Recording Academy (GRAMMY.com): „Catching Up With Toni Braxton: How The R&amp;B Legend Is Still Affecting The Culture”</a><span class="source-note">Rozmowa o powrotach koncertowych w Las Vegas, relacji twórczej z Kennethem „Babyface’em” Edmondsem oraz późniejszym etapie kariery.</span></div><a class="source-domain" href="https://www.grammy.com/news/toni-braxton-interview-las-vegas-residency/" target="_blank" rel="noopener noreferrer">grammy.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa, nagrody i dokumentacja sądowa</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.grammy.com/artists/toni-braxton/10454/" target="_blank" rel="noopener noreferrer">The Recording Academy (GRAMMY.com): Profil laureatki Toni Braxton</a><span class="source-note">Oficjalny rejestr nagród i nominacji Grammy, w tym statuetki za utwory „Un-Break My Heart” i „You&#x27;re Makin&#x27; Me High” oraz album „Love, Marriage &amp; Divorce” z 2014 roku.</span></div><a class="source-domain" href="https://www.grammy.com/artists/toni-braxton/10454/" target="_blank" rel="noopener noreferrer">grammy.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.latimes.com/archives/la-xpm-1998-jan-31-fi-13915-story.html" target="_blank" rel="noopener noreferrer">Los Angeles Times: „Toni Braxton Files for Bankruptcy” (31 stycznia 1998)</a><span class="source-note">Archiwalna relacja z dnia złożenia pierwszego wniosku o upadłość w sądzie w Los Angeles oraz tła sporu kontraktowego z LaFace Records.</span></div><a class="source-domain" href="https://www.latimes.com/archives/la-xpm-1998-jan-31-fi-13915-story.html" target="_blank" rel="noopener noreferrer">latimes.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://time.com/archive/6732278/milestones-feb-16-1998/" target="_blank" rel="noopener noreferrer">TIME Archive: „Milestones, Feb. 16, 1998”</a><span class="source-note">Krótka nota archiwalna dokumentująca kontrast między wielomilionową sprzedażą płyt artystki a ogłoszeniem bankructwa.</span></div><a class="source-domain" href="https://time.com/archive/6732278/milestones-feb-16-1998/" target="_blank" rel="noopener noreferrer">time.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.blackenterprise.com/babyface-toni-braxtons-unfair-record-deal-laface/" target="_blank" rel="noopener noreferrer">Black Enterprise: „Babyface Recalls Toni Braxton&#x27;s Unfair Record Deal With LaFace”</a><span class="source-note">Omówienie warunków pierwszego kontraktu Braxton (około 33 do 35 centów od sprzedanego egzemplarza) oraz zeznań Babyface’a podczas sporu sądowego.</span></div><a class="source-domain" href="https://www.blackenterprise.com/babyface-toni-braxtons-unfair-record-deal-laface/" target="_blank" rel="noopener noreferrer">blackenterprise.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.businessinsider.com/toni-braxton-loses-rights-to-27-songs-2013-7" target="_blank" rel="noopener noreferrer">Business Insider: „Toni Braxton Loses Rights to 27 Songs” (lipiec 2013)</a><span class="source-note">Relacja z rozliczeń po drugiej upadłości z 2010 roku, wyprzedaży praw do dwudziestu siedmiu kompozycji oraz zachowania kontroli nad „Un-Break My Heart”.</span></div><a class="source-domain" href="https://www.businessinsider.com/toni-braxton-loses-rights-to-27-songs-2013-7" target="_blank" rel="noopener noreferrer">businessinsider.com ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Płyta „Secrets” z 1996 roku oraz ballada „Un-Break My Heart” przyniosły Toni Braxton światowy sukces i nagrody Grammy, a sprzedaż albumu przekroczyła piętnaście milionów egzemplarzy. Według relacji artystki jej umowa z LaFace Records zapewniała około trzydziestu pięciu centów od płyty przed potrąceniem kosztów produkcji i promocji, co zakończyło się sporem sądowym i dwoma bankructwami w 1998 oraz 2010 roku.</p><p>Poniżej znajduje się zestawienie książek, wywiadów, dokumentów sądowych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">8 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Książki i wywiady</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.overdrive.com/media/1330695/unbreak-my-heart" target="_blank" rel="noopener noreferrer">Toni Braxton, „Unbreak My Heart: A Memoir”, It Books / HarperCollins, 2014</a><span class="source-note">Autobiografia wokalistki opisująca podpisanie debiutanckiego kontraktu z LaFace Records, spór o rozliczenia tantiem, bankructwo z 1998 roku, problemy zdrowotne w Las Vegas oraz powrót na scenę.</span></div><a class="source-domain" href="https://www.overdrive.com/media/1330695/unbreak-my-heart" target="_blank" rel="noopener noreferrer">overdrive.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2018/mar/31/toni-braxton-on-bankruptcy-oprah-whitney-sex-and-cigarettes" target="_blank" rel="noopener noreferrer">The Guardian: „Toni Braxton on bankruptcy, Oprah, Whitney, sex and cigarettes” (31 marca 2018)</a><span class="source-note">Wywiad podsumowujący rozliczenia finansowe z wytwórnią, medialny oddźwięk rozmowy w programie Oprah Winfrey oraz kulisy obu postępowań upadłościowych.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2018/mar/31/toni-braxton-on-bankruptcy-oprah-whitney-sex-and-cigarettes" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://www.grammy.com/news/toni-braxton-interview-las-vegas-residency/" target="_blank" rel="noopener noreferrer">The Recording Academy (GRAMMY.com): „Catching Up With Toni Braxton: How The R&amp;B Legend Is Still Affecting The Culture”</a><span class="source-note">Rozmowa o powrotach koncertowych w Las Vegas, relacji twórczej z Kennethem „Babyface’em” Edmondsem oraz późniejszym etapie kariery.</span></div><a class="source-domain" href="https://www.grammy.com/news/toni-braxton-interview-las-vegas-residency/" target="_blank" rel="noopener noreferrer">grammy.com ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwa, nagrody i dokumentacja sądowa</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.grammy.com/artists/toni-braxton/10454/" target="_blank" rel="noopener noreferrer">The Recording Academy (GRAMMY.com): Profil laureatki Toni Braxton</a><span class="source-note">Oficjalny rejestr nagród i nominacji Grammy, w tym statuetki za utwory „Un-Break My Heart” i „You&#x27;re Makin&#x27; Me High” oraz album „Love, Marriage &amp; Divorce” z 2014 roku.</span></div><a class="source-domain" href="https://www.grammy.com/artists/toni-braxton/10454/" target="_blank" rel="noopener noreferrer">grammy.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://www.latimes.com/archives/la-xpm-1998-jan-31-fi-13915-story.html" target="_blank" rel="noopener noreferrer">Los Angeles Times: „Toni Braxton Files for Bankruptcy” (31 stycznia 1998)</a><span class="source-note">Archiwalna relacja z dnia złożenia pierwszego wniosku o upadłość w sądzie w Los Angeles oraz tła sporu kontraktowego z LaFace Records.</span></div><a class="source-domain" href="https://www.latimes.com/archives/la-xpm-1998-jan-31-fi-13915-story.html" target="_blank" rel="noopener noreferrer">latimes.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://time.com/archive/6732278/milestones-feb-16-1998/" target="_blank" rel="noopener noreferrer">TIME Archive: „Milestones, Feb. 16, 1998”</a><span class="source-note">Krótka nota archiwalna dokumentująca kontrast między wielomilionową sprzedażą płyt artystki a ogłoszeniem bankructwa.</span></div><a class="source-domain" href="https://time.com/archive/6732278/milestones-feb-16-1998/" target="_blank" rel="noopener noreferrer">time.com ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.blackenterprise.com/babyface-toni-braxtons-unfair-record-deal-laface/" target="_blank" rel="noopener noreferrer">Black Enterprise: „Babyface Recalls Toni Braxton&#x27;s Unfair Record Deal With LaFace”</a><span class="source-note">Omówienie warunków pierwszego kontraktu Braxton (około 33 do 35 centów od sprzedanego egzemplarza) oraz zeznań Babyface’a podczas sporu sądowego.</span></div><a class="source-domain" href="https://www.blackenterprise.com/babyface-toni-braxtons-unfair-record-deal-laface/" target="_blank" rel="noopener noreferrer">blackenterprise.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.businessinsider.com/toni-braxton-loses-rights-to-27-songs-2013-7" target="_blank" rel="noopener noreferrer">Business Insider: „Toni Braxton Loses Rights to 27 Songs” (lipiec 2013)</a><span class="source-note">Relacja z rozliczeń po drugiej upadłości z 2010 roku, wyprzedaży praw do dwudziestu siedmiu kompozycji oraz zachowania kontroli nad „Un-Break My Heart”.</span></div><a class="source-domain" href="https://www.businessinsider.com/toni-braxton-loses-rights-to-27-songs-2013-7" target="_blank" rel="noopener noreferrer">businessinsider.com ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">7 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

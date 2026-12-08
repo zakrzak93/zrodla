@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/ciara/">
   <meta property="og:image" content="https://i.ytimg.com/vi/WBDgvTqC18E/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#d9383a">Kurtyna - Historie zza sceny</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/WBDgvTqC18E" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b8292b">Kurtyna - Historie zza sceny</span>
   </div>
   <h1>Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.09.28</strong></span>
-      <span>Źródła: <strong>9</strong></span>
-      <span>Montaż: <strong>8</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (9)</a>
-      <a href="#montaz">Montaż (8)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.09.28</strong></li>
+      <li><span>Źródła</span><strong>9</strong></li>
+      <li><span>Montaż</span><strong>8</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Wywiady i relacje artystki (3)</a></li><li><a href="#src-2">Archiwa, certyfikaty i bazy dyskograficzne (3)</a></li><li><a href="#src-3">Artykuły i relacje prasowe (3)</a></li><li><a href="#montaz">Materiały montażowe (8)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/WBDgvTqC18E" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/WBDgvTqC18E" title="Ciara musiała poprosić o odejście. Zrobiła to publicznie na Facebooku" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Po debiucie „Goodies”, który przez siedem tygodni utrzymywał się na szczycie listy Billboard Hot 100, Ciara wpadła w wieloletni spór z wytwórnią Jive Records wokół premier albumów „Fantasy Ride” oraz „Basic Instinct”. Kiedy na teledysk do „Gimmie Dat” wyłożyła z własnej kieszeni ponad sto tysięcy dolarów bez wsparcia radiowego wytwórni, w lutym 2011 roku poprosiła na Facebooku o zwolnienie z kontraktu, a później odzyskała własne nagrania i założyła wytwórnię Beauty Marks Entertainment.</p><p>Poniżej znajduje się zestawienie wywiadów, oświadczeń, certyfikatów sprzedaży oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Wywiady i relacje artystki</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2011/feb/16/ciara-label-release" target="_blank" rel="noopener noreferrer">The Guardian: „Ciara: &#x27;I pray my label will release me&#x27;” (16 lutego 2011)</a><span class="source-note">Artykuł dokumentujący wpis Ciary na Facebooku z 14 lutego 2011 roku, w którym ujawniła sfinansowanie teledysku „Gimmie Dat” z własnych środków i poprosiła Jive Records o rozwiązanie umowy.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2011/feb/16/ciara-label-release" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.forbes.com/sites/maggiemcgrath/2025/08/22/ciara-talks-eighth-album-and-owning-her-masters--why-you-need-to-play-at-work/" target="_blank" rel="noopener noreferrer">Forbes: „Ciara Talks Eighth Album And Owning Her Masters” (22 sierpnia 2025)</a><span class="source-note">Wywiad z 2025 roku o spotkaniu z nowym prezesem wytwórni, odzyskaniu praw do taśm matek bez opłaty oraz prowadzeniu własnej oficyny Beauty Marks Entertainment.</span></div><a class="source-domain" href="https://www.forbes.com/sites/maggiemcgrath/2025/08/22/ciara-talks-eighth-album-and-owning-her-masters--why-you-need-to-play-at-work/" target="_blank" rel="noopener noreferrer">forbes.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://time.com/5586420/ciara-beauty-marks-album-review/" target="_blank" rel="noopener noreferrer">TIME: „Ciara Finally Gets Her Due With Her New Album &#x27;Beauty Marks&#x27;” (maj 2019)</a><span class="source-note">Rozmowa i omówienie przejścia na model niezależny przy premierze albumu „Beauty Marks” oraz singla „Level Up”.</span></div><a class="source-domain" href="https://time.com/5586420/ciara-beauty-marks-album-review/" target="_blank" rel="noopener noreferrer">time.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa, certyfikaty i bazy dyskograficzne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://ratedrnb.com/2024/06/ciara-earns-five-new-riaa-certifications-from-goodies-album/" target="_blank" rel="noopener noreferrer">Rated R&amp;B: „Ciara Earns Five New RIAA Certifications From &#x27;Goodies&#x27; Album” (czerwiec 2024)</a><span class="source-note">Zestawienie certyfikatów RIAA przyznanych w 2024 roku, w tym poczwórnej platyny dla albumu „Goodies” oraz wielokrotnej platyny dla singla „1, 2 Step”.</span></div><a class="source-domain" href="https://ratedrnb.com/2024/06/ciara-earns-five-new-riaa-certifications-from-goodies-album/" target="_blank" rel="noopener noreferrer">ratedrnb.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://ratedrnb.com/2024/07/ciara-level-up-goes-double-platinum/" target="_blank" rel="noopener noreferrer">Rated R&amp;B: „Ciara&#x27;s &#x27;Level Up&#x27; Goes Double Platinum” (lipiec 2024)</a><span class="source-note">Dane dotyczące podwójnej platyny RIAA dla niezależnego singla „Level Up” oraz wyników odtworzeń w serwisie Spotify.</span></div><a class="source-domain" href="https://ratedrnb.com/2024/07/ciara-level-up-goes-double-platinum/" target="_blank" rel="noopener noreferrer">ratedrnb.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.allmusic.com/album/ciara-mw0002546899" target="_blank" rel="noopener noreferrer">AllMusic: Dokumentacja albumu „Ciara” (Epic Records, 2013)</a><span class="source-note">Dane wydawnicze z etapu ponownej współpracy z L.A. Reidem w wytwórni Epic Records.</span></div><a class="source-domain" href="https://www.allmusic.com/album/ciara-mw0002546899" target="_blank" rel="noopener noreferrer">allmusic.com ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.forbes.com/sites/cmalone/2019/05/10/ciara-embraces-her-beauty-marks-in-her-best-new-music-in-years-review/" target="_blank" rel="noopener noreferrer">Forbes: „Ciara Embraces Her &#x27;Beauty Marks&#x27; In Her Best New Music In Years” (10 maja 2019)</a><span class="source-note">Analiza siódmego albumu studyjnego oraz przejścia od dużych koncernów muzycznych do pełnej niezależności wydawniczej.</span></div><a class="source-domain" href="https://www.forbes.com/sites/cmalone/2019/05/10/ciara-embraces-her-beauty-marks-in-her-best-new-music-in-years-review/" target="_blank" rel="noopener noreferrer">forbes.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.etonline.com/ciara-ditches-makeup-and-hair-extensions-to-fully-embrace-her-beauty-marks-and-all-123872" target="_blank" rel="noopener noreferrer">Entertainment Tonight: „Ciara Ditches Makeup and Hair Extensions to Embrace Her Beauty Marks” (2019)</a><span class="source-note">Materiał poświęcony kulisom powstawania „Beauty Marks” i niezależnej dystrybucji nagrań.</span></div><a class="source-domain" href="https://www.etonline.com/ciara-ditches-makeup-and-hair-extensions-to-fully-embrace-her-beauty-marks-and-all-123872" target="_blank" rel="noopener noreferrer">etonline.com ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><span class="source-title">Archiwa prasy muzycznej Billboard, The FADER oraz Vibe (2004, 2008 do 2016) oraz wywiad dla telewizji ABC (2022)</span><span class="source-note">Zestawienie doniesień o przekładanych terminach premier „Fantasy Ride” i „Basic Instinct”, zmianach menedżerów przed 2009 rokiem, rozstaniu z Epic Records w 2016 roku oraz późniejszych wypowiedziach wokalistki o niezależności.</span></div></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Po debiucie „Goodies”, który przez siedem tygodni utrzymywał się na szczycie listy Billboard Hot 100, Ciara wpadła w wieloletni spór z wytwórnią Jive Records wokół premier albumów „Fantasy Ride” oraz „Basic Instinct”. Kiedy na teledysk do „Gimmie Dat” wyłożyła z własnej kieszeni ponad sto tysięcy dolarów bez wsparcia radiowego wytwórni, w lutym 2011 roku poprosiła na Facebooku o zwolnienie z kontraktu, a później odzyskała własne nagrania i założyła wytwórnię Beauty Marks Entertainment.</p><p>Poniżej znajduje się zestawienie wywiadów, oświadczeń, certyfikatów sprzedaży oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Wywiady i relacje artystki</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.theguardian.com/music/2011/feb/16/ciara-label-release" target="_blank" rel="noopener noreferrer">The Guardian: „Ciara: &#x27;I pray my label will release me&#x27;” (16 lutego 2011)</a><span class="source-note">Artykuł dokumentujący wpis Ciary na Facebooku z 14 lutego 2011 roku, w którym ujawniła sfinansowanie teledysku „Gimmie Dat” z własnych środków i poprosiła Jive Records o rozwiązanie umowy.</span></div><a class="source-domain" href="https://www.theguardian.com/music/2011/feb/16/ciara-label-release" target="_blank" rel="noopener noreferrer">theguardian.com ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.forbes.com/sites/maggiemcgrath/2025/08/22/ciara-talks-eighth-album-and-owning-her-masters--why-you-need-to-play-at-work/" target="_blank" rel="noopener noreferrer">Forbes: „Ciara Talks Eighth Album And Owning Her Masters” (22 sierpnia 2025)</a><span class="source-note">Wywiad z 2025 roku o spotkaniu z nowym prezesem wytwórni, odzyskaniu praw do taśm matek bez opłaty oraz prowadzeniu własnej oficyny Beauty Marks Entertainment.</span></div><a class="source-domain" href="https://www.forbes.com/sites/maggiemcgrath/2025/08/22/ciara-talks-eighth-album-and-owning-her-masters--why-you-need-to-play-at-work/" target="_blank" rel="noopener noreferrer">forbes.com ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://time.com/5586420/ciara-beauty-marks-album-review/" target="_blank" rel="noopener noreferrer">TIME: „Ciara Finally Gets Her Due With Her New Album &#x27;Beauty Marks&#x27;” (maj 2019)</a><span class="source-note">Rozmowa i omówienie przejścia na model niezależny przy premierze albumu „Beauty Marks” oraz singla „Level Up”.</span></div><a class="source-domain" href="https://time.com/5586420/ciara-beauty-marks-album-review/" target="_blank" rel="noopener noreferrer">time.com ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwa, certyfikaty i bazy dyskograficzne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://ratedrnb.com/2024/06/ciara-earns-five-new-riaa-certifications-from-goodies-album/" target="_blank" rel="noopener noreferrer">Rated R&amp;B: „Ciara Earns Five New RIAA Certifications From &#x27;Goodies&#x27; Album” (czerwiec 2024)</a><span class="source-note">Zestawienie certyfikatów RIAA przyznanych w 2024 roku, w tym poczwórnej platyny dla albumu „Goodies” oraz wielokrotnej platyny dla singla „1, 2 Step”.</span></div><a class="source-domain" href="https://ratedrnb.com/2024/06/ciara-earns-five-new-riaa-certifications-from-goodies-album/" target="_blank" rel="noopener noreferrer">ratedrnb.com ↗</a></li><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://ratedrnb.com/2024/07/ciara-level-up-goes-double-platinum/" target="_blank" rel="noopener noreferrer">Rated R&amp;B: „Ciara&#x27;s &#x27;Level Up&#x27; Goes Double Platinum” (lipiec 2024)</a><span class="source-note">Dane dotyczące podwójnej platyny RIAA dla niezależnego singla „Level Up” oraz wyników odtworzeń w serwisie Spotify.</span></div><a class="source-domain" href="https://ratedrnb.com/2024/07/ciara-level-up-goes-double-platinum/" target="_blank" rel="noopener noreferrer">ratedrnb.com ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><a class="source-title" href="https://www.allmusic.com/album/ciara-mw0002546899" target="_blank" rel="noopener noreferrer">AllMusic: Dokumentacja albumu „Ciara” (Epic Records, 2013)</a><span class="source-note">Dane wydawnicze z etapu ponownej współpracy z L.A. Reidem w wytwórni Epic Records.</span></div><a class="source-domain" href="https://www.allmusic.com/album/ciara-mw0002546899" target="_blank" rel="noopener noreferrer">allmusic.com ↗</a></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Artykuły i relacje prasowe</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.forbes.com/sites/cmalone/2019/05/10/ciara-embraces-her-beauty-marks-in-her-best-new-music-in-years-review/" target="_blank" rel="noopener noreferrer">Forbes: „Ciara Embraces Her &#x27;Beauty Marks&#x27; In Her Best New Music In Years” (10 maja 2019)</a><span class="source-note">Analiza siódmego albumu studyjnego oraz przejścia od dużych koncernów muzycznych do pełnej niezależności wydawniczej.</span></div><a class="source-domain" href="https://www.forbes.com/sites/cmalone/2019/05/10/ciara-embraces-her-beauty-marks-in-her-best-new-music-in-years-review/" target="_blank" rel="noopener noreferrer">forbes.com ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://www.etonline.com/ciara-ditches-makeup-and-hair-extensions-to-fully-embrace-her-beauty-marks-and-all-123872" target="_blank" rel="noopener noreferrer">Entertainment Tonight: „Ciara Ditches Makeup and Hair Extensions to Embrace Her Beauty Marks” (2019)</a><span class="source-note">Materiał poświęcony kulisom powstawania „Beauty Marks” i niezależnej dystrybucji nagrań.</span></div><a class="source-domain" href="https://www.etonline.com/ciara-ditches-makeup-and-hair-extensions-to-fully-embrace-her-beauty-marks-and-all-123872" target="_blank" rel="noopener noreferrer">etonline.com ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><span class="source-title">Archiwa prasy muzycznej Billboard, The FADER oraz Vibe (2004, 2008 do 2016) oraz wywiad dla telewizji ABC (2022)</span><span class="source-note">Zestawienie doniesień o przekładanych terminach premier „Fantasy Ride” i „Basic Instinct”, zmianach menedżerów przed 2009 rokiem, rozstaniu z Epic Records w 2016 roku oraz późniejszych wypowiedziach wokalistki o niezależności.</span></div></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">8 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }

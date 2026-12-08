@@ -11,11 +11,40 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zrodla.nos.com.pl/kurtyna/bialy-mis/">
   <meta property="og:image" content="https://i.ytimg.com/vi/5n_G-TbpQFw/maxresdefault.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>:root { --accent: #d9383a; --accent-rgb: 217, 56, 58; }</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,0..100,400;0,9..144,0..100,600;0,9..144,0..100,700;1,9..144,0..100,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <style>:root { --accent: #b8292b; --accent-rgb: 184, 41, 43; }</style>
+  <script>
+(function() {
+  const saved = localStorage.getItem('zrodla_theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  window.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+    const sync = () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = dark ? 'Tryb papieru' : 'Tryb ciemni';
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('zrodla_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('zrodla_theme', 'dark');
+      }
+      sync();
+    });
+  });
+})();
+</script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="brand-text"><span class="brand-title">Źródła odcinków</span><span class="brand-sub">zrodla.nos.com.pl</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#d9383a"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#1eb980"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#e59a1a"></span>Przepis Na Katastrofę</a></nav></div></header>
+  <header class="topbar"><div class="topbar-meta"><div class="topbar-meta-inner"><span>Archiwum bibliografii i materiałów · zrodla.nos.com.pl</span><button class="theme-toggle" id="themeToggle" type="button">Tryb ciemni</button></div></div><div class="topbar-inner"><a class="brand" href="/"><span class="brand-title">Źródła<span class="brand-accent">.</span></span></a><nav class="nav-links"><a class="nav-pill" href="/">Wszystkie</a><a class="nav-pill active" href="/kurtyna/"><span class="nav-dot" style="--dot-color:#b8292b"></span>Kurtyna</a><a class="nav-pill" href="/neo/"><span class="nav-dot" style="--dot-color:#117a56"></span>Neostradamus2000</a><a class="nav-pill" href="/katastrofa/"><span class="nav-dot" style="--dot-color:#b86f06"></span>Przepis Na Katastrofę</a></nav></div></header>
   <main class="container episode-container">
     <nav class="breadcrumb">
   <a href="/">Archiwum</a>
@@ -24,37 +53,40 @@
 </nav>
 <header class="episode-header">
   <div class="episode-meta-row">
-    <span class="channel-badge" style="color:#d9383a">Kurtyna - Historie zza sceny</span>
-    <div class="episode-actions">
-      <a class="btn-ghost" href="https://youtu.be/5n_G-TbpQFw" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
-      <button class="btn-ghost" id="copyLinkBtn" type="button">Kopiuj link</button>
-    </div>
+    <span class="channel-badge" style="color:#b8292b">Kurtyna - Historie zza sceny</span>
   </div>
   <h1>Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?</h1>
-  <div class="dossier-strip">
-    <div class="dossier-facts">
-      <span>Publikacja: <strong>2026.10.26</strong></span>
-      <span>Źródła: <strong>9</strong></span>
-      <span>Montaż: <strong>5</strong></span>
-    </div>
-    <div class="dossier-jumps">
-      <a href="#zrodla">Źródła (9)</a>
-      <a href="#montaz">Montaż (5)</a>
-    </div>
-  </div>
 </header>
-<div class="video-stage">
+<div class="dossier-layout">
+  <aside class="dossier-sidebar">
+    <p class="sidebar-label">Metryka odcinka</p>
+    <ul class="sidebar-facts">
+      <li><span>Publikacja</span><strong>2026.10.26</strong></li>
+      <li><span>Źródła</span><strong>9</strong></li>
+      <li><span>Montaż</span><strong>5</strong></li>
+    </ul>
+    <p class="sidebar-label">Spis treści</p>
+    <ul class="sidebar-toc">
+      <li><a href="#src-1">Orzecznictwo i spór o prawa autorskie (4)</a></li><li><a href="#src-2">Archiwa i instytucje muzyczne (2)</a></li><li><a href="#src-3">Artykuły i komentarze kulturalne (3)</a></li><li><a href="#montaz">Materiały montażowe (5)</a></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="btn-editorial primary" href="https://youtu.be/5n_G-TbpQFw" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+      <button class="btn-editorial" id="copyLinkBtn" type="button">Kopiuj link do teczki</button>
+    </div>
+  </aside>
+  <div class="dossier-main">
+    <div class="video-stage">
   <div class="video-wrap">
     <iframe src="https://www.youtube-nocookie.com/embed/5n_G-TbpQFw" title="Sądowa batalia o „Białego misia”. Kto naprawdę napisał ten hit?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
 </div>
-<div class="episode-summary"><p>Przez dziesięciolecia piosenka „Biały miś” funkcjonowała jako utwór anonimowy lub przypisywany Mirosławowi Górskiemu, a w latach dziewięćdziesiątych ogromną popularność przyniosła jej wersja zespołu Top One. Odcinek przedstawia rozpoczętą w 2015 roku batalię przed Sądem Okręgowym w Gdańsku, w której Janusz Kreft i Jan Tarka dowodzili, że utwór powstał już w latach sześćdziesiątych.</p><p>Poniżej znajduje się zestawienie relacji sądowych, dokumentów prawnych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
-
-<section class="section-block" id="zrodla">
-  <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
-  <div class="source-group"><div class="source-group-header"><h3>Orzecznictwo i spór o prawa autorskie</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/internet-i-prawo-autorskie/art37395041-sad-bialy-mis-ma-dwoch-ojcow-wyrok-ws-praw-do-piosenki" target="_blank" rel="noopener noreferrer">Rzeczpospolita: Sąd: „Biały miś” ma dwóch ojców. Wyrok w sprawie praw do piosenki</a><span class="source-note">Omówienie wyroku Sądu Okręgowego w Gdańsku z listopada 2022 roku oraz argumentacji stron dotyczącej powstania utworu w latach sześćdziesiątych i w 1970 roku.</span></div><a class="source-domain" href="https://www.rp.pl/internet-i-prawo-autorskie/art37395041-sad-bialy-mis-ma-dwoch-ojcow-wyrok-ws-praw-do-piosenki" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.pap.pl/aktualnosci/news%2C1476561%2Cjest-wyrok-sadu-w-sprawie-autorstwa-slynnej-piosenki-bialy-mis.html" target="_blank" rel="noopener noreferrer">Polska Agencja Prasowa (PAP): Wyrok sądu w sprawie autorstwa piosenki „Biały miś”</a><span class="source-note">Depesza relacjonująca ustalenia sądu pierwszej instancji po siedmiu latach procesu z udziałem biegłych muzykologów, fonoskopów i grafologów.</span></div><a class="source-domain" href="https://www.pap.pl/aktualnosci/news%2C1476561%2Cjest-wyrok-sadu-w-sprawie-autorstwa-slynnej-piosenki-bialy-mis.html" target="_blank" rel="noopener noreferrer">pap.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://dzieje.pl/wiadomosci/w-gdansku-proces-odwolawczy-w-sprawie-praw-autorskich-do-piosenki-bialy-mis-nagranie" target="_blank" rel="noopener noreferrer">Dzieje.pl: Proces odwoławczy w sprawie praw autorskich do piosenki „Biały miś”</a><span class="source-note">Relacja dotycząca postępowania apelacyjnego, uchylenia wyroku z 2022 roku i ponownego skierowania sprawy do rozpatrzenia.</span></div><a class="source-domain" href="https://dzieje.pl/wiadomosci/w-gdansku-proces-odwolawczy-w-sprawie-praw-autorskich-do-piosenki-bialy-mis-nagranie" target="_blank" rel="noopener noreferrer">dzieje.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.rmf24.pl/fakty/kultura/news-spor-o-autorstwo-bialego-misia-sprawa-wraca-na-wokande,nId,8062759" target="_blank" rel="noopener noreferrer">RMF24: Spór o autorstwo „Białego misia”. Sprawa wraca na wokandę</a><span class="source-note">Podsumowanie wątpliwości prawnych wskazanych przez Sąd Apelacyjny oraz wznowienia procesu przed gdańskim sądem.</span></div><a class="source-domain" href="https://www.rmf24.pl/fakty/kultura/news-spor-o-autorstwo-bialego-misia-sprawa-wraca-na-wokande,nId,8062759" target="_blank" rel="noopener noreferrer">rmf24.pl ↗</a></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Archiwa i instytucje muzyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://zaiks.org.pl/artykuly/2020/sierpien/brzydkie-piosenki-sa-najladniejsze" target="_blank" rel="noopener noreferrer">Stowarzyszenie Autorów ZAiKS: „Brzydkie piosenki są najładniejsze”</a><span class="source-note">Publikacja ZAiKS poruszająca kontekst ochrony prawnej i rejestrowania utworów funkcjonujących w obiegu biesiadnym i popularnym.</span></div><a class="source-domain" href="https://zaiks.org.pl/artykuly/2020/sierpien/brzydkie-piosenki-sa-najladniejsze" target="_blank" rel="noopener noreferrer">zaiks.org.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><span class="source-title">Archiwalna pocztówka dźwiękowa oraz taśmy magnetofonowe z lat sześćdziesiątych</span><span class="source-note">Kluczowe dowody rzeczowe badane przez biegłych w toku procesu przed Sądem Okręgowym w Gdańsku w celu ustalenia daty powstania kompozycji.</span></div></li></ol></div><div class="source-group"><div class="source-group-header"><h3>Artykuły i komentarze kulturalne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.onet.pl/muzyka/onetmuzyka/wyrok-w-sprawie-piosenki-bialy-mis-tymon-tymanski-krzywdzicie-ludzi/wn1d1b3,681c1dfa" target="_blank" rel="noopener noreferrer">Onet Muzyka: Wyrok w sprawie piosenki „Biały miś”. Komentarz Tymona Tymańskiego</a><span class="source-note">Reakcja Tymona Tymańskiego, wykonawcy wersji znanej z filmu „Wesele” Wojciecha Smarzowskiego, na rozstrzygnięcia sądowe w sprawie praw autorskich.</span></div><a class="source-domain" href="https://www.onet.pl/muzyka/onetmuzyka/wyrok-w-sprawie-piosenki-bialy-mis-tymon-tymanski-krzywdzicie-ludzi/wn1d1b3,681c1dfa" target="_blank" rel="noopener noreferrer">onet.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://pulsgdanska.pl/wiadomosci-gdansk/bialy-mis-znow-przed-sadem-niewinna-piosenka-wielka-batalia/TCLAGrk79FfWLbXm2XlV" target="_blank" rel="noopener noreferrer">Puls Gdańska: Batalia sądowa o piosenkę „Biały miś”</a><span class="source-note">Lokalna relacja opisująca historię trójmiejskiej grupy Badyle, spór o tantiemy oraz przebieg rozpraw w Gdańsku.</span></div><a class="source-domain" href="https://pulsgdanska.pl/wiadomosci-gdansk/bialy-mis-znow-przed-sadem-niewinna-piosenka-wielka-batalia/TCLAGrk79FfWLbXm2XlV" target="_blank" rel="noopener noreferrer">pulsgdanska.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.onet.pl/styl-zycia/plejada/batalia-sadowa-o-prawa-do-slynnego-bialego-misia-jest-final-sprawy/ngpv3sm,0898b825" target="_blank" rel="noopener noreferrer">Onet Plejada: Batalia sądowa o prawa do „Białego misia”. Finał ponownego procesu</a><span class="source-note">Relacja z rozstrzygnięcia ponownego postępowania przed sądem w Gdańsku dotyczącego oceny materiału dowodowego sprzed 1970 roku.</span></div><a class="source-domain" href="https://www.onet.pl/styl-zycia/plejada/batalia-sadowa-o-prawa-do-slynnego-bialego-misia-jest-final-sprawy/ngpv3sm,0898b825" target="_blank" rel="noopener noreferrer">onet.pl ↗</a></li></ol></div>
-</section>
-<section class="section-block" id="montaz">
+    <div class="episode-summary"><p>Przez dziesięciolecia piosenka „Biały miś” funkcjonowała jako utwór anonimowy lub przypisywany Mirosławowi Górskiemu, a w latach dziewięćdziesiątych ogromną popularność przyniosła jej wersja zespołu Top One. Odcinek przedstawia rozpoczętą w 2015 roku batalię przed Sądem Okręgowym w Gdańsku, w której Janusz Kreft i Jan Tarka dowodzili, że utwór powstał już w latach sześćdziesiątych.</p><p>Poniżej znajduje się zestawienie relacji sądowych, dokumentów prawnych oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka.</p></div>
+    
+    <section class="section-block" id="zrodla">
+      <h2 class="section-title">Źródła i bibliografia <span class="section-title-count">9 poz.</span></h2>
+      <div class="source-group" id="src-1"><div class="source-group-header"><h3>Orzecznictwo i spór o prawa autorskie</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">01</span><div class="source-main"><a class="source-title" href="https://www.rp.pl/internet-i-prawo-autorskie/art37395041-sad-bialy-mis-ma-dwoch-ojcow-wyrok-ws-praw-do-piosenki" target="_blank" rel="noopener noreferrer">Rzeczpospolita: Sąd: „Biały miś” ma dwóch ojców. Wyrok w sprawie praw do piosenki</a><span class="source-note">Omówienie wyroku Sądu Okręgowego w Gdańsku z listopada 2022 roku oraz argumentacji stron dotyczącej powstania utworu w latach sześćdziesiątych i w 1970 roku.</span></div><a class="source-domain" href="https://www.rp.pl/internet-i-prawo-autorskie/art37395041-sad-bialy-mis-ma-dwoch-ojcow-wyrok-ws-praw-do-piosenki" target="_blank" rel="noopener noreferrer">rp.pl ↗</a></li><li class="source-item"><span class="source-num">02</span><div class="source-main"><a class="source-title" href="https://www.pap.pl/aktualnosci/news%2C1476561%2Cjest-wyrok-sadu-w-sprawie-autorstwa-slynnej-piosenki-bialy-mis.html" target="_blank" rel="noopener noreferrer">Polska Agencja Prasowa (PAP): Wyrok sądu w sprawie autorstwa piosenki „Biały miś”</a><span class="source-note">Depesza relacjonująca ustalenia sądu pierwszej instancji po siedmiu latach procesu z udziałem biegłych muzykologów, fonoskopów i grafologów.</span></div><a class="source-domain" href="https://www.pap.pl/aktualnosci/news%2C1476561%2Cjest-wyrok-sadu-w-sprawie-autorstwa-slynnej-piosenki-bialy-mis.html" target="_blank" rel="noopener noreferrer">pap.pl ↗</a></li><li class="source-item"><span class="source-num">03</span><div class="source-main"><a class="source-title" href="https://dzieje.pl/wiadomosci/w-gdansku-proces-odwolawczy-w-sprawie-praw-autorskich-do-piosenki-bialy-mis-nagranie" target="_blank" rel="noopener noreferrer">Dzieje.pl: Proces odwoławczy w sprawie praw autorskich do piosenki „Biały miś”</a><span class="source-note">Relacja dotycząca postępowania apelacyjnego, uchylenia wyroku z 2022 roku i ponownego skierowania sprawy do rozpatrzenia.</span></div><a class="source-domain" href="https://dzieje.pl/wiadomosci/w-gdansku-proces-odwolawczy-w-sprawie-praw-autorskich-do-piosenki-bialy-mis-nagranie" target="_blank" rel="noopener noreferrer">dzieje.pl ↗</a></li><li class="source-item"><span class="source-num">04</span><div class="source-main"><a class="source-title" href="https://www.rmf24.pl/fakty/kultura/news-spor-o-autorstwo-bialego-misia-sprawa-wraca-na-wokande,nId,8062759" target="_blank" rel="noopener noreferrer">RMF24: Spór o autorstwo „Białego misia”. Sprawa wraca na wokandę</a><span class="source-note">Podsumowanie wątpliwości prawnych wskazanych przez Sąd Apelacyjny oraz wznowienia procesu przed gdańskim sądem.</span></div><a class="source-domain" href="https://www.rmf24.pl/fakty/kultura/news-spor-o-autorstwo-bialego-misia-sprawa-wraca-na-wokande,nId,8062759" target="_blank" rel="noopener noreferrer">rmf24.pl ↗</a></li></ol></div><div class="source-group" id="src-2"><div class="source-group-header"><h3>Archiwa i instytucje muzyczne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">05</span><div class="source-main"><a class="source-title" href="https://zaiks.org.pl/artykuly/2020/sierpien/brzydkie-piosenki-sa-najladniejsze" target="_blank" rel="noopener noreferrer">Stowarzyszenie Autorów ZAiKS: „Brzydkie piosenki są najładniejsze”</a><span class="source-note">Publikacja ZAiKS poruszająca kontekst ochrony prawnej i rejestrowania utworów funkcjonujących w obiegu biesiadnym i popularnym.</span></div><a class="source-domain" href="https://zaiks.org.pl/artykuly/2020/sierpien/brzydkie-piosenki-sa-najladniejsze" target="_blank" rel="noopener noreferrer">zaiks.org.pl ↗</a></li><li class="source-item"><span class="source-num">06</span><div class="source-main"><span class="source-title">Archiwalna pocztówka dźwiękowa oraz taśmy magnetofonowe z lat sześćdziesiątych</span><span class="source-note">Kluczowe dowody rzeczowe badane przez biegłych w toku procesu przed Sądem Okręgowym w Gdańsku w celu ustalenia daty powstania kompozycji.</span></div></li></ol></div><div class="source-group" id="src-3"><div class="source-group-header"><h3>Artykuły i komentarze kulturalne</h3></div><ol class="source-list"><li class="source-item"><span class="source-num">07</span><div class="source-main"><a class="source-title" href="https://www.onet.pl/muzyka/onetmuzyka/wyrok-w-sprawie-piosenki-bialy-mis-tymon-tymanski-krzywdzicie-ludzi/wn1d1b3,681c1dfa" target="_blank" rel="noopener noreferrer">Onet Muzyka: Wyrok w sprawie piosenki „Biały miś”. Komentarz Tymona Tymańskiego</a><span class="source-note">Reakcja Tymona Tymańskiego, wykonawcy wersji znanej z filmu „Wesele” Wojciecha Smarzowskiego, na rozstrzygnięcia sądowe w sprawie praw autorskich.</span></div><a class="source-domain" href="https://www.onet.pl/muzyka/onetmuzyka/wyrok-w-sprawie-piosenki-bialy-mis-tymon-tymanski-krzywdzicie-ludzi/wn1d1b3,681c1dfa" target="_blank" rel="noopener noreferrer">onet.pl ↗</a></li><li class="source-item"><span class="source-num">08</span><div class="source-main"><a class="source-title" href="https://pulsgdanska.pl/wiadomosci-gdansk/bialy-mis-znow-przed-sadem-niewinna-piosenka-wielka-batalia/TCLAGrk79FfWLbXm2XlV" target="_blank" rel="noopener noreferrer">Puls Gdańska: Batalia sądowa o piosenkę „Biały miś”</a><span class="source-note">Lokalna relacja opisująca historię trójmiejskiej grupy Badyle, spór o tantiemy oraz przebieg rozpraw w Gdańsku.</span></div><a class="source-domain" href="https://pulsgdanska.pl/wiadomosci-gdansk/bialy-mis-znow-przed-sadem-niewinna-piosenka-wielka-batalia/TCLAGrk79FfWLbXm2XlV" target="_blank" rel="noopener noreferrer">pulsgdanska.pl ↗</a></li><li class="source-item"><span class="source-num">09</span><div class="source-main"><a class="source-title" href="https://www.onet.pl/styl-zycia/plejada/batalia-sadowa-o-prawa-do-slynnego-bialego-misia-jest-final-sprawy/ngpv3sm,0898b825" target="_blank" rel="noopener noreferrer">Onet Plejada: Batalia sądowa o prawa do „Białego misia”. Finał ponownego procesu</a><span class="source-note">Relacja z rozstrzygnięcia ponownego postępowania przed sądem w Gdańsku dotyczącego oceny materiału dowodowego sprzed 1970 roku.</span></div><a class="source-domain" href="https://www.onet.pl/styl-zycia/plejada/batalia-sadowa-o-prawa-do-slynnego-bialego-misia-jest-final-sprawy/ngpv3sm,0898b825" target="_blank" rel="noopener noreferrer">onet.pl ↗</a></li></ol></div>
+    </section>
+    <section class="section-block" id="montaz">
   <h2 class="section-title">Materiały wykorzystane w montażu <span class="section-title-count">5 poz.</span></h2>
   <details class="credits-details" open>
     <summary class="credits-summary">
@@ -67,6 +99,8 @@
     </div>
   </details>
 </section>
+  </div>
+</div>
 <script>
 const copyBtn = document.getElementById('copyLinkBtn');
 if (copyBtn) {
@@ -74,7 +108,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText(window.location.href);
       copyBtn.textContent = 'Skopiowano link ✓';
-      setTimeout(() => { copyBtn.textContent = 'Kopiuj link'; }, 2000);
+      setTimeout(() => { copyBtn.textContent = 'Kopiuj link do teczki'; }, 2000);
     } catch {}
   });
 }
