@@ -1,0 +1,84 @@
+{
+  "channel": "katastrofa",
+  "slug": "transvaal-park",
+  "title": "Sprawdzili, czy obliczenia istnieją. Dach runął na baseny",
+  "publishedAt": "2026-11-02",
+  "youtubeId": "ZlmwbmDxi6I",
+  "summary": [
+    "14 lutego 2004 roku o 19:15 w moskiewskim aquaparku Transwal zawaliła się żelbetowa powłoka żebrowa o powierzchni około 5 000 metrów kwadratowych, zabijając 28 osób (w tym 8 dzieci) i raniąc 193 kolejne. Pierwotny projekt zakładał lekką konstrukcję metalową, ale wykonawca zmienił materiał na ciężki żelbet, a ekspertyza urzędowa sprawdzała jedynie obecność obliczeń bez ich ponownego przeliczania.",
+    "Poniżej znajduje się zestawienie relacji prasowych z przebiegu śledztwa moskiewskiej prokuratury, ustaleń komisji technicznej, sprawy amnestii głównego projektanta Nodara Kanczellego oraz materiałów dotyczących spraw cywilnych poszkodowanych."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Śledztwo, ustalenia techniczne i postępowania prawne",
+      "items": [
+        {
+          "title": "Radio Free Europe / Radio Liberty (RFE/RL): „Moscow Water Park Tragedy Investigation Closes” (2005)",
+          "url": "https://www.rferl.org/a/1064189.html",
+          "note": "Podsumowanie zakończenia dochodzenia moskiewskiej prokuratury: wykluczenie zamachu bombowego i wskazanie błędów konstrukcyjnych oraz projektowych jako przyczyny zawalenia dachu."
+        },
+        {
+          "title": "CBC News: „Faulty construction suspected in roof collapse” (luty 2004)",
+          "url": "https://www.cbc.ca/news/world/faulty-construction-suspected-in-roof-collapse-1.485791",
+          "note": "Relacja z pierwszych dni po katastrofie 14 lutego 2004 roku, wstępnych hipotez technicznych i bilansu ofiar w dzielnicy Jasieniewo w Moskwie."
+        },
+        {
+          "title": "Wiedomosti: „Ugołownoje dieło po faktu obruszenija krowli w Transwaal Parkie w otnoszenii architiektora priekraszczeno” (4 września 2006)",
+          "url": "https://www.vedomosti.ru/library/news/2006/09/04/ugolovnoe-delo-po-faktu-obrusheniya-krovli-v-transvaal-parke-v-otnoshenii-arhitektora-prekrascheno",
+          "note": "Informacja o umorzeniu we wrześniu 2006 roku postępowania karnego wobec głównego konstruktora Nodara Kanczellego na mocy amnestii z okazji 100 lecia Dumy Państwowej (dla osób powyżej 60 roku życia) bez orzeczenia o winie."
+        },
+        {
+          "title": "Radio Swoboda: „Priekraszczeno dieło protiwa architiektora Transwaal parka” (wrzesień 2006)",
+          "url": "https://www.svoboda.org/a/262924.html",
+          "note": "Relacja z zamknięcia sprawy karnej Kanczellego oraz umorzenia postępowania wobec szefa Mosgosekspertizy Anatolija Woronina z braku znamion przestępstwa."
+        },
+        {
+          "title": "Nowyje Izwiestija: „Architiektor Transwaal parka popał pod amnistiju” (5 września 2006)",
+          "url": "https://newizv.ru/news/2006-09-05/arhitektor-transvaal-parka-popal-pod-amnistiyu-46673",
+          "note": "Szczegóły zastosowania amnestii wobec 68 letniego Nodara Kanczellego, jego stanowisko o nieprzyznawaniu się do winy oraz reakcja rodzin ofiar."
+        },
+        {
+          "title": "Kancelaria prawna Igora Trunowa (archiwum prasowe): „Amnistiirowannomu Nodaru Kanczelli priedstojat mnogomillionnyje iski” (2006)",
+          "url": "https://trunov.com/press-centr/news_smi/2579/",
+          "note": "Stanowisko pełnomocnika poszkodowanych mec. Igora Trunowa dotyczące nierehabilitującego charakteru amnestii oraz ścieżki pozwów cywilnych rodzin ofiar."
+        },
+        {
+          "title": "The Guardian: „Up to 40 die as Moscow market roof collapses” (23 lutego 2006)",
+          "url": "https://www.theguardian.com/world/2006/feb/23/russia",
+          "note": "Relacja z zawalenia dachu Basmannego Rynku w Moskwie 23 lutego 2006 roku, również zaprojektowanego w latach 70. przez Nodara Kanczellego, które nastąpiło trzy tygodnie po zwrocie aktu oskarżenia ws. Transwalu do prokuratury."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Dokumentacja prasowa i archiwalna",
+      "items": [
+        {
+          "title": "Ustalenia Miejskiej Komisji Technicznej (kwiecień 2004), prokuratury Moskwy (2005) oraz przebieg postępowań z 2006 roku",
+          "url": "https://www.rferl.org/a/1064189.html",
+          "meta": "RFE/RL, Wiedomosti, Radio Swoboda · 2004 do 2006"
+        },
+        {
+          "title": "Kontekst katastrofy Basmannego Rynku (luty 2006)",
+          "url": "https://www.theguardian.com/world/2006/feb/23/russia",
+          "meta": "The Guardian · luty 2006"
+        }
+      ]
+    },
+    {
+      "category": "Schematy techniczne i plansze dokumentalne (opracowanie własne)",
+      "items": [
+        {
+          "title": "Schemat konstrukcji żelbetowej powłoki żebrowej Transwalu opartej po łuku na 22 smukłych stalowych kolumnach rurowych (wysokość ok. 8 m, średnica 45 cm, rozstaw co 6 m) z przegubowym podparciem u góry i u dołu",
+          "meta": "Schemat autorski · na podstawie dostępnych opisów technicznych i ustaleń komisji"
+        },
+        {
+          "title": "Mechanizm katastrofy postępującej po utracie jednej kolumny (podwojenie przęsła z 6 m do 12 m, czterokrotny wzrost momentu zginającego, wzrost obciążenia sąsiednich podpór o 50% oraz brak stężeń)",
+          "meta": "Schematy autorskie · model mechaniki budowli"
+        }
+      ]
+    }
+  ]
+}

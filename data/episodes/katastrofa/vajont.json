@@ -1,0 +1,91 @@
+{
+  "channel": "katastrofa",
+  "slug": "vajont",
+  "title": "Widzieli, że góra się osuwa. Dalej napełniali zbiornik",
+  "publishedAt": "2026-11-09",
+  "youtubeId": "_HImVH6F0R8",
+  "summary": [
+    "9 października 1963 roku o 22:39 ze zbocza góry Monte Toc w północnych Włoszech zsunęło się do zbiornika zapory Vajont około 270 milionów metrów sześciennych skał. Gigantyczna fala przelała się nad koroną zapory i w cztery minuty zmiotła Longarone oraz okoliczne wsie, zabijając blisko dwa tysiące osób, podczas gdy sama zapora łukowa przetrwała niemal nienaruszona.",
+    "Poniżej znajduje się zestawienie głównych opracowań geotechnicznych, informacji o wpisie akt procesu na listę UNESCO Pamięć Świata, publikacji prasowych i książek dokumentujących kulisy katastrofy."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Raporty geotechniczne, opracowania naukowe i archiwa UNESCO",
+      "items": [
+        {
+          "title": "Fondazione Dolomiti UNESCO: „The Vajont archive is a Memory of the World” (maj 2023)",
+          "url": "https://www.dolomitiunesco.info/en/activities/vajont-archive-memory-of-the-world",
+          "note": "Oficjalna informacja o wpisaniu akt procesu karnego w sprawie katastrofy zapory Vajont (1963 do 1971, 256 segregatorów oraz materiały filmowe i dokumentalne z Archiwum Państwowego w Belluno i L'Aquili) na międzynarodową listę UNESCO Pamięć Świata."
+        },
+        {
+          "title": "Alfred J. Hendron Jr. i Franklin D. Patton: „The Vaiont Slide, a Geotechnical Analysis Based on New Geologic Observations of the Failure Surface”, US Army Corps of Engineers Technical Report GL-85-5 (1985, University of North Texas Digital Library)",
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc303928/",
+          "note": "Przełomowy raport geotechniczny analizujący powierzchnię poślizgu w kształcie krzesła z cienkimi warstwami gliny, mechanizm starego osuwiska odkrytego przez Edoarda Semenzę oraz łączny wpływ piętrzenia zbiornika i wrześniowych opadów."
+        },
+        {
+          "title": "Emmanouil Veveakis, Ioannis Vardoulakis i Giulio Di Toro: „Thermoporomechanics of creeping landslides: The 1963 Vaiont slide, northern Italy”, Journal of Geophysical Research: Earth Surface, t. 112, F03026 (2007)",
+          "note": "Praca naukowa proponująca mechanizm nagrzewania gliny wskutek tarcia podczas pełzania i gwałtownego wzrostu ciśnienia porowego wody, prowadzącego do nagłej utraty wytrzymałości w ostatnich minutach przed zejściem osuwiska."
+        },
+        {
+          "title": "Tina Merlin: „Sulla pelle viva. Come si costruisce una catastrofe. Il caso del Vajont” (1983, pierwsze wydanie La Pietra)",
+          "note": "Książka korespondentki dziennika „l'Unità”, która od maja 1959 roku opisywała protesty mieszkańców Erto i Casso, proces o rzekome rozpowszechnianie fałszywych informacji zakończony uniewinnieniem w listopadzie 1960 roku oraz ostrzeżenia przed katastrofą."
+        },
+        {
+          "title": "Edoardo Semenza: „La storia del Vaiont raccontata dal geologo che ha scoperto la frana” (2001)",
+          "note": "Relacja geologa, syna projektanta zapory Carla Semenzy, który wspólnie z Franco Giudicim zidentyfikował w 1960 roku wielkie prehistoryczne osuwisko na zboczu Monte Toc."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły historyczne i współczesny spór prawny",
+      "items": [
+        {
+          "title": "Il Post: „Il disastro del Vajont” (9 października 2013)",
+          "url": "https://www.ilpost.it/2013/10/09/il-disastro-del-vajont/",
+          "note": "Obszerna rekonstrukcja wydarzeń od budowy zapory przez spółkę SADE, badań na modelu w Nove prowadzonych przez prof. Augusta Ghettiego i korespondencji Alberica Biadene z inż. Mariem Pancinim aż po noc 9 października 1963 i wyroki sądowe z lat 1968 do 1971."
+        },
+        {
+          "title": "L'Indipendente: „Strage del Vajont: dopo 60 anni il Senato ha ammesso che ci furono delle responsabilità” (22 lipca 2024)",
+          "url": "https://www.lindipendente.online/2024/07/22/strage-del-vajont-dopo-60-anni-il-senato-ha-ammesso-che-ci-furono-delle-responsabilita/",
+          "note": "Relacja z jednogłośnego głosowania komisji włoskiego Senatu w lipcu 2024 roku w sprawie usunięcia słowa „incuria” (zaniedbanie) z ustawy o pamięci ofiar i uznania odpowiedzialności ludzkiej i instytucjonalnej."
+        },
+        {
+          "title": "Il Fatto Quotidiano: „Vajont, primo atto contro l'indifferenza: il Senato elimina la parola incuria dalla legge in memoria della catastrofe” (21 lipca 2024)",
+          "url": "https://www.ilfattoquotidiano.it/2024/07/21/vajont-primo-atto-contro-lindifferenza-il-senato-elimina-la-parola-incuria-dalla-legge-in-memoria-della-catastrofe/7628964/",
+          "note": "Omówienie projektu nowelizacji ustawy pamięci i jej dalszej drogi legislacyjnej w Izbie Deputowanych."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa i materiały dokumentalne",
+      "items": [
+        {
+          "title": "Dane historyczne, chronologia pomiarów geodezyjnych (1960 do 1963) oraz ustalenia z akt procesu wpisanego na listę UNESCO Pamięć Świata",
+          "url": "https://www.dolomitiunesco.info/en/activities/vajont-archive-memory-of-the-world",
+          "meta": "Fondazione Dolomiti UNESCO / Archiwum Państwowe w Belluno i L'Aquili"
+        },
+        {
+          "title": "Ustalenia geotechniczne z raportu US Army Corps of Engineers (GL-85-5)",
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc303928/",
+          "meta": "Hendron i Patton, 1985"
+        }
+      ]
+    },
+    {
+      "category": "Schematy techniczne i plansze dokumentalne (opracowanie własne)",
+      "items": [
+        {
+          "title": "Przekrój zapory łukowej o podwójnej krzywiźnie w wąwozie Vajont (przenoszenie naporu wody na ściany skalne wąwozu oraz porównanie z katastrofą zapory Malpasset w 1959 roku)",
+          "meta": "Schemat autorski · na podstawie dokumentacji technicznej"
+        },
+        {
+          "title": "Przekrój geologiczny zbocza Monte Toc z powierzchnią poślizgu w kształcie krzesła, warstwami gliny, szczeliną w kształcie litery M oraz korelacją poziomu wody (650 do 710 m n.p.m.) z prędkością pełzania zbocza",
+          "meta": "Schematy autorskie · na podstawie raportu Hendrona i Pattona (1985) oraz pracy Veveakisa i in. (2007)"
+        }
+      ]
+    }
+  ]
+}

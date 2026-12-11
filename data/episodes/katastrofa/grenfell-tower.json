@@ -1,0 +1,118 @@
+{
+  "channel": "katastrofa",
+  "slug": "grenfell-tower",
+  "title": "Grenfell Tower. Jak płyty, które oblały test ogniowy, trafiły na wieżowiec?",
+  "publishedAt": "2026-11-22",
+  "youtubeId": "vLDD78xWq_Y",
+  "summary": [
+    "W nocy z 13 na 14 czerwca 2017 roku pożar w kuchni na czwartym piętrze 24 piętrowego wieżowca Grenfell Tower w Londynie wydostał się przez okno na nową elewację wentylowaną i w nieco ponad pół godziny sięgnął dachu. W płomieniach zginęły 72 osoby, a oficjalne dochodzenie wykazało wieloletnie zatajanie i manipulowanie wynikami testów ogniowych przez producentów okładzin i izolacji.",
+    "Poniżej znajduje się zestawienie raportów końcowych komisji śledczej Grenfell Tower Inquiry, danych rządowych GOV.UK z sierpnia 2026 roku, materiałów z dochodzenia policyjnego i relacji dziennikarskich wykorzystanych w odcinku."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Raporty śledcze i dokumenty rządowe",
+      "items": [
+        {
+          "title": "UK Government (GOV.UK): „Publication of the Grenfell Tower Inquiry phase 2 report” (4 września 2024)",
+          "url": "https://www.gov.uk/government/publications/publication-of-the-grenfell-tower-inquiry-phase-2-report",
+          "note": "Oficjalna publikacja końcowego raportu komisji sędziego Martina Moore-Bicka (ok. 1 700 stron): ocena systemowej nieuczciwości producentów (Arconic, Celotex, Kingspan), roli rządu, instytutu BRE, jednostek certyfikujących BBA i LABC, zespołu remontowego (Studio E, Rydon, Harley Facades, Exova), zarządcy KCTMO, dzielnicy RBKC oraz London Fire Brigade."
+        },
+        {
+          "title": "UK Government (GOV.UK): „Grenfell Tower Inquiry Phase 2: Government progress reports”",
+          "url": "https://www.gov.uk/government/collections/grenfell-tower-inquiry-phase-2-government-progress-reports",
+          "note": "Zbiór rządowych sprawozdań z wdrażania zaleceń drugiej fazy dochodzenia publicznego i reformy brytyjskiego systemu nadzoru budowlanego."
+        },
+        {
+          "title": "UK Government (GOV.UK, MHCLG): „Building Safety Remediation: monthly data release (August 2026)” (31 sierpnia 2026)",
+          "url": "https://www.gov.uk/government/publications/building-safety-remediation-monthly-data-release-august-2026/building-safety-remediation-monthly-data-release-august-2026",
+          "note": "Oficjalne dane rządowe o skali wymiany niebezpiecznych elewacji w Anglii: 4 724 monitorowane budynki powyżej 11 m wysokości (prawie połowa wciąż przed rozpoczęciem prac) oraz 516 wysokich budynków z panelami ACM z polietylenem, z których 478 przeszło już wymianę, a kilkanaście czeka na start robót."
+        },
+        {
+          "title": "Grenfell Tower Inquiry: Raport Fazy 1 (30 października 2019) oraz Raport Fazy 2 (4 września 2024), wraz z dokumentem dowodowym CLG00001907 (list koronerki Frances Kirkham z 28 marca 2013 po pożarze Lakanal House)",
+          "note": "Dokumenty źródłowe komisji śledczej (zarchiwizowane w UK Government Web Archive): przebieg nocy pożaru od awarii w mieszkaniu nr 16, rola kasetonów Reynobond 55 PE i korony dachu, spóźnione odwołanie procedury stay put o 2:47, test BRE z 2001 roku oraz zalecenia koronerki po pożarze Lakanal House z 2009 roku."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły śledcze, dokumentacja testów i relacje prasowe",
+      "items": [
+        {
+          "title": "Inside Housing: „How the products used in Grenfell Tower's cladding system were tested and sold” (2020)",
+          "url": "https://www.insidehousing.co.uk/insight/how-the-products-used-in-grenfell-towers-cladding-system-were-tested-and-sold-70011",
+          "note": "Szczegółowa rekonstrukcja testów ogniowych i sprzedaży płyt Reynobond 55 PE (porażki kasetonów w 2004 i 2011 roku, przeklasyfikowanie do klasy E), pianki Celotex RS5000 (ukryte płyty z tlenku magnezu w teście BRE z 2014 roku) oraz pianki Kingspan K15 (zmiana receptury w 2006 roku, próba z 2007 roku opisana jako „szalejące piekło”, certyfikaty BBA i LABC)."
+        },
+        {
+          "title": "Inside Housing: „Grenfell Tower Inquiry recap: module two, the cladding products” (2021)",
+          "url": "https://www.insidehousing.co.uk/insight/grenfell-tower-inquiry-recap-module-two--the-cladding-products-78704",
+          "note": "Podsumowanie zeznań i korespondencji wewnętrznej z Modułu 2 komisji: maile Claude'a Wehrlego, przesłuchania Deborah French, Claude'a Schmidta i Jonathana Ropera, nagranie z kamery na kasku Phila Clarka w laboratorium BRE oraz próba Kingspan z 2014 roku."
+        },
+        {
+          "title": "Inside Housing: „Two Grenfell cladding company witnesses refuse to attend inquiry despite assurance from French government” (grudzień 2020)",
+          "url": "https://www.insidehousing.co.uk/news/grenfell-cladding-company-witnesses-refuse-to-attend-inquiry-despite-assurance-from-french-government-69023",
+          "note": "Relacja z odmowy stawiennictwa francuskich pracowników Arconic (m.in. Claude'a Wehrlego) powołujących się na francuską ustawę blokującą z lat 60. mimo zapewnień rządu Francji."
+        },
+        {
+          "title": "Inside Housing: „Minister responsible for implementing Lakanal fire recommendations never read them” (4 kwietnia 2022)",
+          "url": "https://www.insidehousing.co.uk/news/minister-responsible-for-implementing-lakanal-fire-recommendations-never-read-them-74979",
+          "note": "Relacja z przesłuchania byłego wiceministra Stephena Williamsa (2013 do 2015) w sprawie zignorowanego listu koronerki Frances Kirkham po pożarze Lakanal House z 2009 roku."
+        },
+        {
+          "title": "Housing Today: „Grenfell Inquiry: refurbishment failings contributed to deadly fire” (30 października 2019)",
+          "url": "https://www.housingtoday.co.uk/news/grenfell-inquiry-refurbishment-failings-contributed-to-deadly-fire/5102476.article",
+          "note": "Omówienie ustaleń Fazy 1 dotyczących remontu wieżowca: wysuniętych ram okiennych stykających się z palną pianką oraz ozdobnej korony dachu, która rozniosła ogień w poziomie wokół całego budynku."
+        },
+        {
+          "title": "Housing Today: „Manufacturers knowingly misled the market over combustible construction materials, Grenfell Inquiry concludes” (4 września 2024)",
+          "url": "https://www.housingtoday.co.uk/news/manufacturers-knowingly-misled-the-market-over-combustible-construction-materials-grenfell-inquiry-concludes/5131383.article",
+          "note": "Omówienie zarzutu systemowej nieuczciwości postawionego w raporcie końcowym koncernom Arconic, Celotex oraz Kingspan."
+        },
+        {
+          "title": "Al Jazeera: „Decades of failure: Who has UK's Grenfell Tower fire inquiry blamed?” (4 września 2024)",
+          "url": "https://www.aljazeera.com/news/2024/9/4/decades-of-failure-who-has-uks-grenfell-tower-fire-inquiry-blamed",
+          "note": "Podsumowanie publikacji raportu końcowego: słowa sędziego Martina Moore-Bicka („każdej z 72 śmierci można było uniknąć”), przeprosiny premiera Keira Starmera oraz głosy Natashy Elcock (Grenfell United) i Edwarda Daffarna."
+        },
+        {
+          "title": "Local Government Lawyer: „Met Police submits Grenfell files to CPS for charging decisions” (30 września 2026)",
+          "url": "https://localgovernmentlawyer.co.uk/housing-law/397-housing-news/101805-met-police-submits-grenfell-files-to-cps-for-charging-decisions",
+          "note": "Informacja o przekazaniu przez londyńską policję (zespół 220 śledczych) kompletu akt do Koronnej Służby Prokuratorskiej (CPS) w sprawie 54 osób oraz 20 firm i instytucji publicznych, z zapowiedzią decyzji przed czerwcem 2027 roku."
+        },
+        {
+          "title": "Hits Radio (London): „Demolition of Grenfell Tower begins” (2 września 2025)",
+          "url": "https://www.hellorayo.co.uk/hits-radio/london/news/demolition-of-grenfell-tower-begins",
+          "note": "Relacja z rozpoczęcia rozbiórki szkieletu Grenfell Tower piętro po piętrze, harmonogramu prac i głosów rodzin ofiar."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Dokumenty źródłowe i dane urzędowe",
+      "items": [
+        {
+          "title": "Ustalenia techniczne, cytaty z zeznań i dokumentacja testów ogniowych z raportów Grenfell Tower Inquiry (Faza 1 i Faza 2)",
+          "url": "https://www.gov.uk/government/publications/publication-of-the-grenfell-tower-inquiry-phase-2-report",
+          "meta": "Grenfell Tower Inquiry / GOV.UK · 2019 i 2024"
+        },
+        {
+          "title": "Zestawienie danych o skali wymiany elewacji w Anglii (sierpień 2026)",
+          "url": "https://www.gov.uk/government/publications/building-safety-remediation-monthly-data-release-august-2026/building-safety-remediation-monthly-data-release-august-2026",
+          "meta": "GOV.UK MHCLG · sierpień 2026"
+        }
+      ]
+    },
+    {
+      "category": "Schematy techniczne i plansze dokumentalne (opracowanie własne)",
+      "items": [
+        {
+          "title": "Przekrój warstw elewacji wentylowanej Grenfell Tower (beton, pianka PIR i fenolowa, szczelina wentylacyjna działająca jak komin, kasetony Reynobond 55 PE) oraz droga ognia przez ramę okna i koronę dachu",
+          "meta": "Schematy autorskie · na podstawie raportów Grenfell Tower Inquiry"
+        },
+        {
+          "title": "Schemat testu pełnoskalowego BRE (2014) z ukrytymi płytami z tlenku magnezu oraz obieg certyfikatów między producentami, BRE, BBA, LABC i zespołem remontowym",
+          "meta": "Karty i wizualizacje autorskie · na podstawie ustaleń Modułu 2 komisji śledczej"
+        }
+      ]
+    }
+  ]
+}

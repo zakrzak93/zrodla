@@ -1,0 +1,113 @@
+{
+  "channel": "katastrofa",
+  "slug": "rotunda",
+  "title": "Jak gaz zniszczył budynek bez instalacji? Wybuch Rotundy w Warszawie",
+  "publishedAt": "2026-11-15",
+  "youtubeId": "Cc04GUtqupc",
+  "summary": [
+    "15 lutego 1979 roku o 12:37 w centrum Warszawy wybuch gazu zniszczył szklany pawilon III Oddziału PKO przy rogu Marszałkowskiej i Alej Jerozolimskich, choć w budynku nie było żadnej instalacji gazowej. Zginęło 49 osób, a podłoga hali kasowej zapadła się do podziemnego archiwum.",
+    "Poniżej znajduje się zestawienie opracowań Instytutu Pamięci Narodowej, nagrań archiwalnych Polskiego Radia, publikacji inżynierskich o wybuchach gazu w budynkach oraz materiałów dotyczących odbudowy z 1979 roku i przebudowy z lat 2017 do 2019."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Archiwa i opracowania historyczne",
+      "items": [
+        {
+          "title": "Instytut Pamięci Narodowej (Grzegorz Majchrzak): „Ulga Kuronia. Działacze opozycji wobec wybuchu w warszawskiej Rotundzie”",
+          "url": "https://ipn.gov.pl/pl/historia-z-ipn/197643,Grzegorz-Majchrzak-Ulga-Kuronia-Dzialacze-opozycji-wobec-wybuchu-w-warszawskiej-.html",
+          "note": "Analiza akt Służby Bezpieczeństwa (sprawa krypt. „Rotunda”) i wojskowego kontrwywiadu WSW: reakcje społeczne i plotki o zamachu, brak procesu karnego mimo wskazania winnych zaniedbań, wcześniejsze podobne wypadki w Rzeszowie i Gdańsku oraz odnotowana przez SB reakcja Jacka Kuronia."
+        },
+        {
+          "title": "Przystanek Historia IPN (Grzegorz Majchrzak): „Ulga Kuronia. Działacze opozycji wobec wybuchu w warszawskiej Rotundzie”",
+          "url": "https://przystanekhistoria.pl/pa2/teksty/105655,Ulga-Kuronia-Dzialacze-opozycji-wobec-wybuchu-w-warszawskiej-Rotundzie.html",
+          "note": "Wersja portalowa opracowania IPN omawiająca przyczyny wybuchu, ustalenia komisji i kulisy rezygnacji władz PRL z publicznego procesu."
+        },
+        {
+          "title": "Instytut Pamięci Narodowej: „15 lutego 1979 r. miała miejsce jedna z najbardziej tajemniczych katastrof PRL” (tekst i materiały audio)",
+          "url": "https://ipn.gov.pl/pl/dla-mediow/komunikaty/197614,TEKST-AUDIO-15-lutego-1979-r-miala-miejsce-jedna-z-najbardziej-tajemniczych-kata.html",
+          "note": "Komunikat historyczny IPN z komentarzami audio dotyczącymi pękniętego zaworu żeliwnego, zaniedbań służb miejskich i społecznej psychozy zimy 1979 roku."
+        },
+        {
+          "title": "Muzeum Historii Polski: „Wybuch gazu w warszawskiej Rotundzie” (kalendarium historyczne)",
+          "url": "https://muzhp.pl/kalendarium/wybuch-gazu-w-warszawskiej-rotundzie",
+          "note": "Zestawienie kalendarium wydarzeń z 15 lutego 1979 roku, przebiegu akcji ratunkowej podczas zimy stulecia oraz ekspresowej odbudowy pawilonu."
+        },
+        {
+          "title": "Kazimierz Brandys: „Miesiące” (zapis dziennikowy z lutego 1979 roku)",
+          "note": "Relacja naocznego obserwatora życia Warszawy z lutego 1979 roku, zawierająca cytowany w odcinku opis: „Rotundę wysadziło od spodu, ludzie wraz z całym wnętrzem spadli w dół”."
+        }
+      ]
+    },
+    {
+      "category": "Opracowania techniczne i inżynierskie",
+      "items": [
+        {
+          "title": "Jacek Szer (GUNB / Politechnika Łódzka): „Katastrofy budowlane spowodowane wybuchem gazu”, Inżynier Budownictwa",
+          "url": "https://inzynierbudownictwa.pl/katastrofy-budowlane-spowodowane-wybuchem-gazu/",
+          "note": "Przegląd najgłośniejszych wybuchów gazu w budynkach w Polsce (w tym Rotundy PKO i bloków na łódzkiej Retkini), statystyki GUNB oraz analiza wpływu eksplozji na konstrukcję budynku."
+        },
+        {
+          "title": "Jacek Szer i Iwona Szer: „Katastrofy budowlane powstałe na skutek występowania oddziaływań losowych”, Przegląd Budowlany (baza BazTech / ICM UW)",
+          "url": "http://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-4fd0d913-b89d-4c13-ba4c-205d04764fbc",
+          "note": "Opracowanie naukowe analizujące udział wybuchów gazu w rejestrze katastrof budowlanych w Polsce oraz mechanikę obciążeń wyjątkowych w obiektach budowlanych."
+        }
+      ]
+    },
+    {
+      "category": "Nagrania archiwalne oraz historia przebudowy (2017 do 2019)",
+      "items": [
+        {
+          "title": "Polskie Radio: „Czarna seria #3: Wybuch w Rotundzie” (podcast archiwalny Polskiego Radia)",
+          "url": "https://www.polskieradio.pl/podcasty/czarna-seria/czarna-seria-3-wybuch-w-rotundzie",
+          "note": "Materiał oparty na zasobach Archiwum Polskiego Radia z 1979 roku, w tym wspomnienia ocalałych pracownic (m.in. Ireny Cybuli z kasy nr 13) oraz archiwalna wypowiedź inż. Stanisława Piotrowskiego z Mostostalu o odbudowie."
+        },
+        {
+          "title": "PKO Bank Polski: „Symbol PKO w centrum stolicy” (archiwum 100 lat PKO BP)",
+          "url": "https://stolat.pkobp.pl/16-rotunda/",
+          "note": "Historia projektu Ściany Wschodniej i pawilonu Jerzego Jakubowicza z 1966 roku, konstrukcji ze stalowym szkieletem i centralnym parasolem, odbudowy w 1979 roku oraz nowej PKO Rotundy."
+        },
+        {
+          "title": "PKO Bank Polski (Bankomania): „Rewitalizacja Rotundy: porozumienie w sprawie dalszej rozbiórki Rotundy” (2017)",
+          "url": "https://bankomania.pkobp.pl/z-banku/rewitalizacja-rotundy-porozumienie-w-sprawie-dalszej-rozbiorki-rotundy-start-prac-w-polowie-tygodnia/",
+          "note": "Dokumentacja sporu konserwatorskiego z marca 2017 roku (wstrzymanie prac po odsłonięciu oryginalnej konstrukcji z lat 60., dymisja Barbary Jezierskiej i porozumienie ws. demontażu pod nadzorem ekspertów)."
+        },
+        {
+          "title": "Polska Agencja Prasowa (PAP): „PKO Rotunda w Warszawie ponownie otwarta” (listopad 2019)",
+          "url": "https://www.pap.pl/aktualnosci/news%2C549902%2Cpko-rotunda-w-warszawie-ponownie-otwarta.html",
+          "note": "Relacja z ponownego otwarcia Rotundy w listopadzie 2019 roku według projektu pracowni Gowin i Siuta, z wynikami konsultacji społecznych i zachowanymi elementami dawnego szkieletu."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa i materiały historyczne",
+      "items": [
+        {
+          "title": "Archiwalne relacje i dokumenty z 1979 roku omawiane w materiałach IPN i Polskiego Radia",
+          "url": "https://www.polskieradio.pl/podcasty/czarna-seria/czarna-seria-3-wybuch-w-rotundzie",
+          "meta": "Polskie Radio / IPN · nagrania i opracowania archiwalne"
+        },
+        {
+          "title": "Dokumentacja historyczna architektury Rotundy (1966, 1979 i 2019)",
+          "url": "https://stolat.pkobp.pl/16-rotunda/",
+          "meta": "PKO Bank Polski · archiwum 100 lat PKO BP"
+        }
+      ]
+    },
+    {
+      "category": "Schematy techniczne i plansze dokumentalne (opracowanie własne)",
+      "items": [
+        {
+          "title": "Przekrój instalacji podziemnych przy Universalu i Rotundzie (pęknięty zawór żeliwny pod zamarzniętym gruntem, migracja gazu rurami telekomunikacyjnymi do archiwum)",
+          "meta": "Schemat autorski · na podstawie ustaleń komisji i akt IPN"
+        },
+        {
+          "title": "Przekrój konstrukcji Rotundy: działanie fali ciśnienia na żelbetowy strop od spodu, rola szklanej ściany osłonowej jako zaworu bezpieczeństwa oraz porównanie z budynkiem murowanym (Gdańsk 1976)",
+          "meta": "Schematy autorskie · na podstawie literatury inżynierskiej o wybuchach wentylowanych"
+        }
+      ]
+    }
+  ]
+}

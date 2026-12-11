@@ -1,0 +1,91 @@
+{
+  "channel": "katastrofa",
+  "slug": "surfside",
+  "title": "Pierwszy sygnał? Zacięła się furtka. Katastrofa w Surfside",
+  "publishedAt": "2026-11-29",
+  "youtubeId": "NcENXUilEvg",
+  "summary": [
+    "24 czerwca 2021 roku o 1:22 w nocy zawaliła się znaczna część dwunastopiętrowego apartamentowca Champlain Towers South w Surfside na Florydzie. W katastrofie zginęło 98 osób, a pierwsze sygnały ustępowania konstrukcji pojawiły się na tarasie przy basenie około trzy tygodnie wcześniej.",
+    "Poniżej znajduje się zestawienie głównych raportów śledczych NIST, dokumentów przeglądu technicznego z 2018 roku, aktów prawnych stanu Floryda oraz autorskich schematów konstrukcyjnych wykorzystanych w odcinku."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Raporty śledcze i dokumenty urzędowe",
+      "items": [
+        {
+          "title": "National Institute of Standards and Technology (NIST): „NIST Releases Technical Findings on What Caused 2021 Partial Collapse of Champlain Towers South in Surfside, Florida” (czerwiec 2026)",
+          "url": "https://www.nist.gov/news-events/news/2026/06/nist-releases-technical-findings-what-caused-2021-partial-collapse",
+          "note": "Główne ustalenia techniczne zespołu śledczego NCST (Judith Mitrani-Reiser i Glenn Bell): przebicie płyty tarasu przy dwóch słupach około trzy tygodnie przed zawaleniem, projektowa nośność miejscami poniżej 50% norm z końca lat 70., górne zbrojenie osadzone na głębokości ok. 5 cm zamiast niespełna 2 cm, mechanizm płaskiego łuku, rola długotrwałej korozji oraz wykluczenie początku zawalenia w samej wieży."
+        },
+        {
+          "title": "National Institute of Standards and Technology (NIST): Portal śledztwa NCST „Champlain Towers South Collapse”",
+          "url": "https://www.nist.gov/disaster-failure-studies/champlain-towers-south-collapse-ncst-investigation",
+          "note": "Oficjalna strona federalnego dochodzenia konstrukcyjnego, zawierająca dokumentację prac badawczych na próbkach z gruzowiska, testy laboratoryjne pełnoskalowych kopii węzłów słupowo płytowych oraz materiały posiedzeń komitetu doradczego NCST (wrzesień 2026)."
+        },
+        {
+          "title": "Morabito Consultants, Inc. (Frank Morabito): „8777 Collins Ave: Structural Field Survey Report” (8 października 2018, archiwum dokumentów publicznych Town of Surfside)",
+          "url": "https://www.townofsurfsidefl.gov/docs/default-source/default-document-library/town-clerk-documents/champlain-towers-south-public-records/8777-collins-ave---structural-field-survey-report.pdf",
+          "note": "Oficjalny raport z przeglądu technicznego zamówionego przed 40 letnią recertyfikacją hrabstwa Miami-Dade: opis płasko ułożonej hydroizolacji tarasu i podjazdu bez spadku, ostrzeżenie o poważnych uszkodzeniach konstrukcji płyty oraz wykładniczym tempie niszczenia betonu i wstępny kosztorys przekraczający 9,1 mln dolarów."
+        }
+      ]
+    },
+    {
+      "category": "Akty prawne i zmiany w przepisach stanu Floryda",
+      "items": [
+        {
+          "title": "Senat stanu Floryda: ustawa Senate Bill 4-D (CS/SB 4-D, sesja specjalna maj 2022, Florida Statutes § 553.899 i rozdział 718)",
+          "url": "https://www.flsenate.gov/Session/Bill/2022D/4D",
+          "note": "Ustawa wprowadzająca obowiązkowe przeglądy konstrukcyjne budynków mieszkalnych od trzech pięter wzwyż (po 30 latach lub po 25 latach w strefie przybrzeżnej, a następnie co 10 lat) oraz obowiązkowe badania rezerw finansowych (SIRS) z zakazem rezygnacji z funduszu remontowego na elementy konstrukcyjne."
+        },
+        {
+          "title": "Senat stanu Floryda: nowelizacja Senate Bill 154 (CS/CS/SB 154, sesja 2023)",
+          "url": "https://www.flsenate.gov/Session/Bill/2023/154",
+          "note": "Nowelizacja doprecyzowująca i łagodząca terminy pierwszego przeglądu (zasada 30 lat z możliwością skrócenia do 25 lat przez lokalny nadzór budowlany ze względu na warunki miejscowe, w tym bliskość wybrzeża)."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Dokumenty źródłowe i materiały śledcze",
+      "items": [
+        {
+          "title": "Dane konstrukcyjne, harmonogram nocy z 23 na 24 czerwca 2021 (01:13 do 01:22) oraz wyniki badań laboratoryjnych z oficjalnych materiałów NIST NCST",
+          "url": "https://www.nist.gov/disaster-failure-studies/champlain-towers-south-collapse-ncst-investigation",
+          "meta": "NIST · materiały ze śledztwa technicznego (2021 do 2026)"
+        },
+        {
+          "title": "Fragmenty i zestawienie kosztów z przeglądu technicznego Morabito Consultants (październik 2018)",
+          "url": "https://www.townofsurfsidefl.gov/docs/default-source/default-document-library/town-clerk-documents/champlain-towers-south-public-records/8777-collins-ave---structural-field-survey-report.pdf",
+          "meta": "Town of Surfside Public Records · tłumaczenie własne na planszach"
+        }
+      ]
+    },
+    {
+      "category": "Schematy techniczne i plansze dokumentalne (opracowanie własne)",
+      "items": [
+        {
+          "title": "Animowany przekrój mechanizmu przebicia stropu żelbetowego na słupie (punching shear, stożek pęknięcia 45 stopni)",
+          "meta": "Schemat autorski (kat_01_detal_przebicie) · na podstawie ustaleń NIST"
+        },
+        {
+          "title": "Animowany przekrój warstw na stropie garażu pod tarasem przy basenie (kostka brukowa, piasek, płaska hydroizolacja bez spadku, korozja zbrojenia)",
+          "meta": "Schemat autorski (kat_04_warstwy_taras) · na podstawie ustaleń NIST i raportu Morabito (2018)"
+        },
+        {
+          "title": "Animowany rzut siatki słupów pod tarasem pokazujący przerzut obciążeń, mechanizm płaskiego łuku i kaskadę zniszczeń (czerwiec 2021)",
+          "meta": "Schemat autorski (kat_07_rzut_kaskada_slupy) · na podstawie ustaleń NIST"
+        },
+        {
+          "title": "Schemat czterech warstw wyczerpujących zapas bezpieczeństwa (projekt, wykonanie, dodatkowe obciążenia, korozja)",
+          "meta": "Schemat autorski (kat_09_bariery_zapas) · na podstawie ustaleń NIST (czerwiec 2026)"
+        },
+        {
+          "title": "Plansze dokumentalne i zestawienia danych: wykres nośności projektu (< 50% normy), porównanie głębokości otuliny (< 2 cm vs ok. 5 cm), przekład ustaleń raportu Morabito (2018), wzrost kosztorysu 2018 vs 2021 (9,1 mln vs 15,0 mln USD), zegar 7 minut nocy zawalenia oraz porównanie prawa Florydy przed 2021 i po nowelizacjach",
+          "meta": "Karty informacyjne i tłumaczenia własne · na podstawie NIST, raportu Morabito (2018) oraz ustaw SB 4-D i SB 154"
+        }
+      ]
+    }
+  ]
+}

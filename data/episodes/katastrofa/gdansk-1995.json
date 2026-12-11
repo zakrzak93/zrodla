@@ -1,0 +1,102 @@
+{
+  "channel": "katastrofa",
+  "slug": "gdansk-1995",
+  "title": "Przetrwał wybuch gazu. Następnego dnia musieli go wysadzić",
+  "publishedAt": "2026-10-25",
+  "youtubeId": "5jQAaXRZQxA",
+  "summary": [
+    "W Poniedziałek Wielkanocny, 17 kwietnia 1995 roku o 5:50 rano, potężny wybuch gazu w piwnicy 11 kondygnacyjnego wieżowca przy alei Wojska Polskiego 39 w Gdańsku zmiażdżył piwnicę, parter, pierwsze i niemal całe drugie piętro, zabijając 22 osoby. Osiem wyższych kondygnacji osiadło jednak w całości na gruzie dzięki ciągłym żelbetowym wieńcom z projektu MBY-110Z z 1966 roku, co ocaliło życie około 120 mieszkańcom.",
+    "Poniżej znajduje się zestawienie opracowań historycznych miasta Gdańska, publikacji inżynierskich o wybuchach gazu i katastrofach postępujących, polskich przepisów technicznych, raportu po katastrofie Ronan Point w Londynie (1968) oraz dokumentacji postępowań prokuratorskich."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Opracowania historyczne, miejskie i prawne",
+      "items": [
+        {
+          "title": "Portal Miasta Gdańska (gdansk.pl): „HISTORIA. Wybuch wieżowca na Strzyży 29 lat temu: trzy wersje, jak doszło do tragedii”",
+          "url": "https://www.gdansk.pl/wiadomosci/Wybuch-eksplozja-tragedia-wiezowca-Strzyza-Wrzeszcz-1995-trzy-wersje-jak-doszlo-do-tragedii,a,169201",
+          "note": "Szczegółowa rekonstrukcja poranka 17 kwietnia 1995 roku, konstrukcji projektu MBY-110Z inż. Jerzego Duszoty i arch. Janusza Kowalskiego, ewakuacji mieszkańców, decyzji komisji o wysadzeniu bloku 18 kwietnia o 12:55 oraz ustaleń śledztwa prokuratorskiego."
+        },
+        {
+          "title": "Portal Miasta Gdańska (gdansk.pl): „Niewyobrażalne. 30 lat od wybuchu wieżowca na Strzyży”",
+          "url": "https://www.gdansk.pl/wiadomosci/Wybuch-wiezowca-na-Strzyzy,f,285416",
+          "note": "Materiał rocznicowy ze wspomnieniami świadków, zdjęciami z akcji ratunkowej przy alei Wojska Polskiego 39 oraz podsumowaniem bilansu tragedii i rozbiórki."
+        },
+        {
+          "title": "Prawo.pl: „Gdańsk: prokuratura bada sprawę wybuchu gazu w 1995 r.” (sierpień 2016)",
+          "url": "https://www.prawo.pl/prawnicy-sady/gdansk-prokuratura-bada-sprawe-wybuchu-gazu-w-1995-r,67099.html",
+          "note": "Relacja z podjęcia przez Prokuraturę Krajową w 2016 roku czynności sprawdzających po publicznych sugestiach Sławomira Cenckiewicza dotyczących wątku płk. Adama Hodysza (zakończonych odmową wszczęcia śledztwa)."
+        },
+        {
+          "title": "Rozporządzenie w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie (tekst jednolity w systemie ELI Sejmu RP, § 157 ust. 2 i 3: wymóg opinii komendanta wojewódzkiego PSP powyżej 25 m oraz ograniczenie instalacji gazowych powyżej 35 m)",
+          "url": "https://eli.gov.pl/api/acts/DU/2019/1065/text.html",
+          "note": "Przepisy techniczno budowlane wprowadzone po katastrofie w Gdańsku (od 1996 roku) i utrzymane w kolejnych tekstach jednolitych rozporządzenia: obowiązek pozytywnej opinii komendanta wojewódzkiego straży pożarnej powyżej 25 m i dopuszczenie gazu powyżej 35 m wyłącznie w pomieszczeniach technicznych."
+        }
+      ]
+    },
+    {
+      "category": "Opracowania techniczne i katastrofa porównawcza Ronan Point (1968)",
+      "items": [
+        {
+          "title": "Jacek Szer (GUNB / Politechnika Łódzka): „Katastrofy budowlane spowodowane wybuchem gazu”, Inżynier Budownictwa",
+          "url": "https://inzynierbudownictwa.pl/katastrofy-budowlane-spowodowane-wybuchem-gazu/",
+          "note": "Statystyki Głównego Urzędu Nadzoru Budowlanego za lata 1995 do 2014 (6 368 katastrof budowlanych, z czego 332 spowodowane wybuchem gazu, bez wliczania czynów umyślnych takich jak Gdańsk 1995) oraz zmiany przepisów po Łodzi 1982 i 1983."
+        },
+        {
+          "title": "Jacek Szer i Iwona Szer: „Katastrofy budowlane powstałe na skutek występowania oddziaływań losowych”, Przegląd Budowlany (baza BazTech / ICM UW)",
+          "url": "http://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-4fd0d913-b89d-4c13-ba4c-205d04764fbc",
+          "note": "Analiza wpływu wybuchów gazu na budynki mieszkalne i definicji ustawowej katastrofy budowlanej."
+        },
+        {
+          "title": "Great Britain, Ministry of Housing and Local Government (Hugh Griffiths QC): „Report of the Inquiry into the Collapse of Flats at Ronan Point, Canning Town” (HMSO, listopad 1968, archiwum Internet Archive)",
+          "url": "https://archive.org/details/op1268013-1001",
+          "note": "Oficjalny raport komisji śledczej po zawaleniu narożnika 22 piętrowego wieżowca Ronan Point w Londynie (16 maja 1968), który zapoczątkował normy odporności na wybuch 34 kPa i zapobieganie katastrofom postępującym."
+        },
+        {
+          "title": "UK Inquiry Tracker: „Ronan Point Inquiry” (1968)",
+          "url": "https://www.inquirytracker.uk/inquiries/111/",
+          "note": "Zestawienie danych instytucjonalnych i zaleceń po dochodzeniu w sprawie katastrofy Ronan Point."
+        },
+        {
+          "title": "Joanna i Rafał Pasztelańscy: „Strażacy. Tam, gdzie zaczyna się bohaterstwo” (Wydawnictwo Znak Horyzont, 2018)",
+          "note": "Reportaż książkowy przywołany w odcinku w kontekście relacji strażaków z akcji ratunkowej w Gdańsku oraz poszlak dotyczących mieszkania Jerzego Sz. na parterze."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa i materiały dokumentalne",
+      "items": [
+        {
+          "title": "Materiały rocznicowe i fotografie z akcji ratunkowej przy alei Wojska Polskiego 39 w Gdańsku (17 i 18 kwietnia 1995)",
+          "url": "https://www.gdansk.pl/wiadomosci/Wybuch-wiezowca-na-Strzyzy,f,285416",
+          "meta": "Portal Miasta Gdańska (gdansk.pl) · materiały archiwalne"
+        },
+        {
+          "title": "Raport z dochodzenia w sprawie zawalenia wieżowca Ronan Point w Londynie (1968)",
+          "url": "https://archive.org/details/op1268013-1001",
+          "meta": "HMSO / Internet Archive · listopad 1968"
+        }
+      ]
+    },
+    {
+      "category": "Schematy techniczne i plansze dokumentalne (opracowanie własne)",
+      "items": [
+        {
+          "title": "Przekrój wybuchu w zamkniętej piwnicy (szacunkowe ciśnienie do ok. 0,6 MPa) oraz osiadanie ośmiu górnych kondygnacji wieżowca przy al. Wojska Polskiego 39",
+          "meta": "Schemat autorski · na podstawie analiz inżynierskich"
+        },
+        {
+          "title": "Schemat konstrukcji systemu MBY-110Z (ciągłe żelbetowe wieńce wylewane na budowie, trzpienie spinające płyty stropowe, wzmocnione narożniki i klatka schodowa) w porównaniu z katastrofą postępującą Ronan Point (1968)",
+          "meta": "Schematy autorskie · na podstawie opisu projektu MBY-110Z i raportu Griffithsa"
+        },
+        {
+          "title": "Schemat planu kontrolowanego wysadzenia z 18 kwietnia 1995 roku (121,5 kg ładunków na czwartym piętrze, dwie kondygnacje poduszki przestrzeni nad gruzowiskiem)",
+          "meta": "Schemat autorski · na podstawie przebiegu akcji saperskiej"
+        }
+      ]
+    }
+  ]
+}
