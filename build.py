@@ -80,6 +80,8 @@ def plural_episodes(n: int) -> str:
 def is_published(ep: dict[str, Any]) -> bool:
     if ep.get("published") is False:
         return False
+    if ep.get("published") is True:
+        return True
     return bool((ep.get("youtubeId") or "").strip())
 
 

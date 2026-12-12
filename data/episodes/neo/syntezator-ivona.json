@@ -1,0 +1,81 @@
+{
+  "channel": "neo",
+  "slug": "syntezator-ivona",
+  "title": "Jak głos z polskich przeróbek na YouTubie trafił do Amazon Alexy",
+  "publishedAt": "2026-12-09",
+  "youtubeId": "RbyAo7Sf-Bg",
+  "summary": [
+    "Zaczęło się od małego programu Spiker 1.0 na Politechnice Gdańskiej i głosu lektora bazarowych kaset VHS Jacka Labijaka. Zanim w styczniu 2013 roku technologię z Gdyni przejął Amazon, polski syntezator IVONA wygrał konkursy Blizzard Challenge przeciwko IBM i Microsoftowi oraz stał się głosem tysięcy polskich przeróbek na YouTubie.",
+    "Poniżej znajduje się zestawienie wywiadów wideo, archiwalnych reportaży telewizyjnych, dokumentacji AWS Amazon Polly oraz materiałów wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Wywiady wideo, archiwa telewizyjne i prezentacje (2006 do 2026)",
+      "items": [
+        {
+          "title": "Greg Albrecht Podcast: wywiad z Łukaszem Osowskim (współzałożycielem IVONA Software)",
+          "url": "https://www.youtube.com/watch?v=CCMsfxdqNq0",
+          "note": "Historia powstania firmy na Politechnice Gdańskiej, początków w PPNT w Gdyni, konkurencji w USA i sprzedaży do Amazona."
+        },
+        {
+          "title": "Politechnika Gdańska: „Jestem z PG: Łukasz Osowski”",
+          "url": "https://www.youtube.com/watch?v=S-zXGJ2amLg",
+          "note": "Wspomnienia studenckich początków syntezatora Spiker 1.0 i pracy na uczelni."
+        },
+        {
+          "title": "Archiwum kanału @IvonaTTS: reportaże TVN (2008), Wiadomości TVP (2009), Teleexpress TVP (2009) i TVP Polonia (CeBIT)",
+          "url": "https://www.youtube.com/watch?v=x7lanQVdSEs",
+          "note": "Polskie materiały telewizyjne dokumentujące zwycięstwa w Blizzard Challenge (Pittsburgh 2006, Bonn 2007, Edynburg 2009) oraz ekspansję zagraniczną (dodatkowo: L_q4CGu7MQE, RKo89LGijfA, U7VYRc22mXE)."
+        },
+        {
+          "title": "Amazon (6 listopada 2014): „Introducing Amazon Echo” oraz AWS re:Invent (30 listopada 2016): „Introducing Amazon Polly”",
+          "url": "https://www.youtube.com/watch?v=CYtb8RRj5r4",
+          "note": "Oficjalne prezentacje pierwszej generacji Amazon Echo z Alexą oraz chmurowej usługi Amazon Polly (zjMqimHis3U)."
+        }
+      ]
+    },
+    {
+      "category": "Dokumentacja techniczna i źródła branżowe",
+      "items": [
+        {
+          "title": "AWS Documentation: Amazon Polly Available Voices (polskie głosy Standard: Jacek, Ewa, Maja, Jan)",
+          "url": "https://docs.aws.amazon.com/polly/latest/dg/available-voices.html",
+          "note": "Aktualny wykaz głosów syntezy mowy Amazon Polly opartych na dorobku IVONA Software."
+        },
+        {
+          "title": "S2G Online oraz Harpo Poznań: dostępność konsumencka i zakończenie sprzedaży kredytów (2026)",
+          "url": "https://s2g-online.pl/",
+          "note": "Informacja o wygaszaniu dawnego modelu sprzedaży konsumenckiej IVONA i ofercie rozwiązań dla osób niewidomych (harpo.com.pl)."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne nagrania wideo, pokazy głosu i przeróbki (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "IVONA Reader: oficjalna prezentacja programu („Lektor czytający Internet, filmy i książki”)",
+          "url": "https://www.youtube.com/watch?v=5efkc5hxXNQ",
+          "meta": "IVONA Software"
+        },
+        {
+          "title": "Archiwalna kaseta VHS „Szybka ucieczka” (1991, lektor Jacek Labijak)",
+          "url": "https://www.youtube.com/watch?v=pTdWzdZVoes",
+          "meta": "1991 · bazarowy VHS"
+        },
+        {
+          "title": "Przeróbki z epoki YouTube (2006 do 2011): „Jeden z dziesięciu przeróbka ivona” oraz „Gothic Ivona”",
+          "url": "https://www.youtube.com/watch?v=8WcchyNZg6k",
+          "meta": "archiwum YouTube (dodatkowo: yDvqpMOMDr8, GkeGmQW9WUo, iD1LvFT5hKY)"
+        },
+        {
+          "title": "TVP Gdańsk: reportaż o wykorzystaniu IVONA przez osoby niewidome",
+          "url": "https://www.youtube.com/watch?v=HZuWG6oeF9Y",
+          "meta": "TVP Gdańsk"
+        }
+      ]
+    }
+  ]
+}
