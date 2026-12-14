@@ -1,0 +1,196 @@
+{
+  "channel": "neo",
+  "slug": "scena-crackowa",
+  "title": "Nie robili tego dla Ciebie. Prawdziwa historia sceny crackowej",
+  "publishedAt": "2026-12-14",
+  "youtubeId": "P1k--H51_F0",
+  "summary": [
+    "Przez dekady braliśmy autorów cracków i muzycznych keygenów za zwykłych piratów rozdających gry za darmo. Za podpisami Razor 1911, RELOADED i SKIDROW stała jednak zamknięta liga hakerów, która zakazywała zarabiać na wydaniach, choć jej liderzy dostawali w USA wieloletnie wyroki federalne.",
+    "Poniżej znajduje się zestawienie komunikatów Departamentu Sprawiedliwości USA, polskich ustaw, raportów branżowych, opracowań historycznych, artykułów prasowych oraz materiałów wideo wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Dokumenty urzędowe, akta prawne i komunikaty śledczych",
+      "items": [
+        {
+          "title": "Ustawa z dnia 10 lipca 1952 r. o prawie autorskim (Dz.U. 1952 nr 34 poz. 234)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1952/234/text/O/D19520234.pdf",
+          "note": "Stare polskie prawo autorskie obowiązujące do 1994 roku, które w ogóle nie znało pojęcia programu komputerowego."
+        },
+        {
+          "title": "Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz.U. 1994 nr 24 poz. 83)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83",
+          "note": "Akt ogłoszony 23 lutego 1994 roku (w życie wszedł 23 maja 1994 roku), który objął programy komputerowe ochroną prawną (art. 1 ust. 2 pkt 1 oraz rozdział 7) i uchylił ustawę z 1952 roku."
+        },
+        {
+          "title": "U.S. Department of Justice (6 czerwca 2003): „Former Leader of Razor 1911, the Oldest Game Software Piracy Ring on the Internet, Sentenced”",
+          "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2003/pitmanSent.htm",
+          "note": "Komunikat o wyroku 18 miesięcy więzienia federalnego dla 31 letniego Shane'a Pitmana (Pitbull) z Karoliny Północnej w ramach operacji Buccaneer oraz opis metod pozyskiwania przedpremierowych kopii gier przez dostawców."
+        },
+        {
+          "title": "U.S. Department of Justice (22 kwietnia 2004): „Justice Department Announces International Internet Piracy Sweep ('Operation Fastlink')”",
+          "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2004/fastlink.htm",
+          "note": "Dane z operacji Fastlink: ponad 120 przeszukań w 24 godziny w 27 stanach USA i 10 krajach, ponad 200 przejętych komputerów, 30 serwerów i 65 tysięcy pirackich tytułów na jednej maszynie."
+        },
+        {
+          "title": "U.S. Department of Justice (30 czerwca 2005): „'Operation Site Down' Attacks Organized Piracy Networks in 10 Countries”",
+          "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2005/OperationSiteDown.htm",
+          "note": "Szczegóły operacji Site Down: ponad 90 rewizji w USA i 10 państwach, ponad 120 zidentyfikowanych liderów oraz rozbicie co najmniej 8 głównych topsite'ów (m.in. MYTH, Hoodlum, RiSCISO)."
+        },
+        {
+          "title": "U.S. Department of Justice (22 czerwca 2007): „Extradited Software Piracy Ringleader Sentenced to 51 Months in Prison”",
+          "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2007/griffithsSent.htm",
+          "note": "Sprawa Hew Raymonda Griffithsa (Bandido) z DrinkOrDie: ekstradycja z Australii do USA w lutym 2007 roku, wyrok 51 miesięcy więzienia federalnego, wycena działalności grupy na ponad 50 mln USD oraz cytat prokuratora Chucka Rosenberga."
+        }
+      ]
+    },
+    {
+      "category": "Opracowania historyczne, badania i raporty branżowe",
+      "items": [
+        {
+          "title": "The Digital Antiquarian (Jimmy Maher, 1 stycznia 2016): „A Pirate's Life for Me, Part 2: The Scene”",
+          "url": "https://www.filfre.net/2016/01/a-pirates-life-for-me-part-2-the-scene/",
+          "note": "Geneza Eagle Soft Incorporated (1982, proporczyk z orłem, Mr. ESI, Mitch), działanie jednomodemowych systemów BBS w Ameryce Północnej, europejski obieg pocztowy ze znaczkami smarowanymi klejem i lakierem do włosów oraz narodziny copyparty."
+        },
+        {
+          "title": "Komputer Świat (13 maja 2009): „BSA: skala piractwa komputerowego rośnie”",
+          "url": "https://www.komputerswiat.pl/programy-i-aplikacje/programy-komputerowe/bsa-skala-piractwa-komputerowego-rosnie/b79znwk",
+          "note": "Dane z raportu BSA i IDC za 2008 rok: 56% nielegalnych programów na komputerach w Polsce wobec 41% średniej światowej oraz szacunkowe straty na polskim rynku na poziomie 648 mln dolarów."
+        },
+        {
+          "title": "William Volckmann (University of North Carolina, wrzesień 2024): analiza 86 gier z Denuvo ze Steama (2014 do 2022) w „Entertainment Computing” tom 52",
+          "url": "https://en.wikipedia.org/wiki/Denuvo",
+          "note": "Oszacowanie wpływu złamania Denuvo na przychody wydawców: około 20% utraty przychodu przy cracku w pierwszym tygodniu po premierze wobec braku zauważalnego wpływu po utrzymaniu ochrony przez 12 tygodni."
+        },
+        {
+          "title": "PolskiGamedev.pl (20 grudnia 2021, Mateusz Witczak): „Demoscena na liście Niematerialnego Dziedzictwa Kulturowego”",
+          "url": "https://archiwum.polskigamedev.pl/demoscena-na-liscie-niematerialnego-dziedzictwa-kulturowego/",
+          "note": "Wpis polskiej demosceny na Krajową Listę Niematerialnego Dziedzictwa Kulturowego (grudzień 2021) na wniosek komitetu społecznego Kronika Polskiej Demosceny."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły prasowe, wpadki DRM i relacje ze Sceny",
+      "items": [
+        {
+          "title": "Bit-tech.net (21 lipca 2008, Joe Martin): „Ubisoft uses Reloaded crack as patch”",
+          "url": "https://bit-tech.net/news/gaming/ubisoft-uses-reloaded-crack-as-patch/1/",
+          "note": "Historia oficjalnej poprawki do Rainbow Six: Vegas 2 dla wersji cyfrowej z Direct2Drive, w której gracze odkryli nienaruszone podpisy grupy RELOADED."
+        },
+        {
+          "title": "TorrentFreak (4 grudnia 2008): „Top 10 Most Pirated Games of 2008”",
+          "url": "https://torrentfreak.com/top-10-most-pirated-games-of-2008-081204/",
+          "note": "Zestawienie najbardziej spiraconych gier 2008 roku z grą Spore (Electronic Arts / SecuROM) na 1. miejscu i wynikiem około 1,7 miliona pobrań."
+        },
+        {
+          "title": "CD-Action (7 marca 2011): „GOG.com: Korzystanie z DRM to traktowanie klientów jak kryminalistów”",
+          "url": "https://cdaction.pl/newsy/gog-com-korzystanie-z-drm-to-traktowanie-klientow-jak-kryminalistow/",
+          "note": "Stanowisko polskiego sklepu GOG.com (CD Projekt) oraz komentarze polskich graczy o problemach z wymogiem stałego łącza na wsi."
+        },
+        {
+          "title": "IGN (19 sierpnia 2015, Wesley Copeland): „Windows 10 won't run games with SafeDisk, SecuROM DRM”",
+          "url": "https://www.ign.com/articles/2015/08/19/windows-10-wont-run-games-with-safedisk-securom-drm",
+          "note": "Wypowiedź Borisa Schneidera Johne z niemieckiego Microsoftu na Gamescom 2015 odsyłająca posiadaczy legalnych starszych płyt do łatek omijających sprawdzanie płyty lub do GOG.com."
+        },
+        {
+          "title": "Olsztyn.com.pl (4 marca 2019): „Sąd Rejonowy w Olsztynie wydał wyrok w głośnej sprawie piractwa internetowego”",
+          "url": "https://www.olsztyn.com.pl/artykul,olsztynski-przedsiebiorca-wygral-proces-z-wlascicielem-najwiekszego-forum-warezowego,26800.html",
+          "note": "Proces właściciela zamkniętego w sierpniu 2018 roku forum Darkwarez.pl i kara 9 tysięcy złotych grzywny za pomocnictwo w naruszaniu praw autorskich."
+        },
+        {
+          "title": "TorrentFreak (25 listopada 2020): „Denuvo's Anti-Piracy Protection Probably Makes Sense For Big-Selling AAA Titles”",
+          "url": "https://torrentfreak.com/denuvos-anti-piracy-protection-probably-makes-sense-for-big-selling-aaa-titles-201125/",
+          "note": "Szczegóły umowy na Crysis Remastered z wycieku studia Crytek: 140 tys. euro katalogowo (126 tys. po rabacie), 2 tys. euro za każdy dodatkowy miesiąc i 60 tys. euro dopłaty po 500 tys. aktywacji."
+        },
+        {
+          "title": "TorrentFreak (24 lutego 2022): „Iconic Game Cracking Group CODEX Shuts Down”",
+          "url": "https://torrentfreak.com/iconic-game-cracking-group-codex-shuts-down-220224/",
+          "note": "Pożegnalne NFO grupy CODEX po ponad 7300 wydaniach, historia ramki w biurze Warhorse Studios oraz opis rozpadu oryginalnego RELOADED."
+        },
+        {
+          "title": "Eurogamer.pl (6 września 2023, Daniel Kłosiński): „Rockstar sprzedawał Midnight Club 2 na Steamie razem z crackiem”",
+          "url": "https://www.eurogamer.pl/rockstar-sprzedawal-midnight-club-2-na-steamie-razem-z-crackiem",
+          "note": "Odkrycie podpisu Razor 1911 w testowym wydaniu Midnight Club 2 na Steamie przez moddera Silenta oraz przypomnienie wcześniejszej wpadki Max Payne 2 z podpisem MYTH."
+        },
+        {
+          "title": "TorrentFreak (listopad 2026): „Denuvo Fails to Unmask Game Cracker 'voices38', Eyes Private Tracker and Crypto”",
+          "url": "https://torrentfreak.com/denuvo-fails-to-unmask-game-cracker-voices38-eyes-private-tracker-and-crypto/",
+          "note": "Pozew DMCA Denuvo przeciwko voices38 w Kalifornii, odpowiedzi Discorda, Reddita (11 sprzeciwów) i Valve (7 kont Steam), wniosek o 90 dni do 15 marca 2027 roku, tropy FixedFloat oraz złamanie Phantom Blade Zero pod nowym nickiem v0ices38."
+        },
+        {
+          "title": "Archiwa przeglądowe historii grup i zabezpieczeń (Wikipedia EN)",
+          "url": "https://en.wikipedia.org/wiki/Warez_scene",
+          "note": "Hasła i cytowane w nich źródła pierwotne dotyczące Lenslok (1985), Crack intro (Ahoy! 1985), Razor 1911 (1985 do Revision 2026), FairLight (Malmö, Ronneby i późniejsze kariery członków), DrinkOrDie, RELOADED, StarForce 3.0, Spore (SecuROM) oraz statystyk PreDB."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne cracktra, keygeny i demoscena (YouTube)",
+      "items": [
+        {
+          "title": "Need.for.Speed.Underground.2 RELOADED Keygen (muzyka chiptune)",
+          "url": "https://www.youtube.com/watch?v=grnNKvd2SYI",
+          "meta": "Archiwum keygena · YouTube"
+        },
+        {
+          "title": "Razor1911: Gothic 3 Keygen Music",
+          "url": "https://www.youtube.com/watch?v=__OwfytCnEw",
+          "meta": "Muzyka trackerowa · YouTube"
+        },
+        {
+          "title": "Razor1911: Diablo 2 intro (Keygen Music)",
+          "url": "https://www.youtube.com/watch?v=3blu6sO5rUI",
+          "meta": "Muzyka trackerowa · YouTube"
+        },
+        {
+          "title": "Eagle Soft Incorporated (C64 cracktro, The Three Stooges)",
+          "url": "https://www.youtube.com/watch?v=rQIvV5SPe3Y",
+          "meta": "Archiwum Commodore 64 · YouTube"
+        },
+        {
+          "title": "Eagle Soft Incorporated (ESI): C64 Crack Intro Collection",
+          "url": "https://www.youtube.com/watch?v=itlNxvZvaN4",
+          "meta": "Archiwum Commodore 64 · YouTube"
+        },
+        {
+          "title": "Razor1911 (A 40 Year Career Retrospective) na Revision 2026",
+          "url": "https://www.youtube.com/watch?v=dybkLM-1eQo",
+          "meta": "Demoscena Revision 2026 · YouTube"
+        },
+        {
+          "title": "Razor1911 (live during the Revision 2026 demo compo)",
+          "url": "https://www.youtube.com/watch?v=JWs3N8eaPMY",
+          "meta": "Demoscena Revision 2026 · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Materiały telewizyjne i sprzętowe z epoki (YouTube)",
+      "items": [
+        {
+          "title": "ZX Spectrum: Elite Lenslok protection in Micro Live (BBC UK, 1985)",
+          "url": "https://www.youtube.com/watch?v=kQrraNXsowA",
+          "meta": "Archiwum TV · YouTube"
+        },
+        {
+          "title": "Lenslok copy protection system (Elite on ZX Spectrum)",
+          "url": "https://www.youtube.com/watch?v=GN_vPGQ4BNM",
+          "meta": "Prezentacja sprzętu · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Dokumenty źródłowe i oryginalne akty prawne",
+      "items": [
+        {
+          "title": "Dziennik Ustaw 1952 nr 34 poz. 234 oraz Dziennik Ustaw 1994 nr 24 poz. 83 (Sejm RP ELI)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83",
+          "meta": "Oryginały PDF"
+        }
+      ]
+    }
+  ]
+}
