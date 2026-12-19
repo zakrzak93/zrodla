@@ -1,0 +1,144 @@
+{
+  "channel": "katastrofa",
+  "slug": "iwiny-1967",
+  "title": "„Sączy się woda? To dozwolone”. Jak noc w Iwinach wymusiła polskie prawo zapór",
+  "publishedAt": "",
+  "youtubeId": "",
+  "summary": [
+    "13 grudnia 1967 roku około godziny 3:15 nad ranem pękło południowe skrzydło zapory stawu osadowego przy kopalni miedzi „Konrad” w Iwinach. Przez wyrwę szeroką na 134 metry wylało się około 4,6 miliona metrów sześciennych szlamu poflotacyjnego i wody, zalewając 19 kilometrów doliny rzeki Bobrzycy i zabijając 18 osób.",
+    "Poniżej znajduje się zestawienie monografii inżynieryjnych, raportów międzynarodowych, dokumentów archiwalnych, badań gleboznawczych oraz materiałów filmowych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Monografie inżynieryjne i opracowania naukowe",
+      "items": [
+        {
+          "title": "Krzysztof Fiedler (red.), J. Gamdzyk, W. Jankowski, L. Opyrchał, S. Selerski, A. Wita, M. Wróblewski: „Awarie i katastrofy zapór: zagrożenia, ich przyczyny i skutki oraz działania zapobiegawcze”, IMGW, Warszawa 2007",
+          "url": "https://bibliotekanauki.pl/books/2046946.pdf",
+          "note": "Główna polska monografia techniczna o Iwinach: etapy nadbudowy (1953 do 1967), geometria wyrwy (134 m w koronie, 68 m u podstawy), paradoks nietkniętego środka zapory (s. 62 do 64), komputerowa analiza wsteczna MES z 1994 roku (Dłużewski, Fiedler, Chaciński, s. 119) oraz wpływ katastrofy na polskie prawo zapór (s. 126, 192 i 193)."
+        },
+        {
+          "title": "Robert Gil, Edmund Sieinski, Piotr Śliwiński (red.): „60 lat Technicznej Kontroli Zapór w Polsce”, IMGW-PIB, Warszawa 2021",
+          "url": "https://www.imgw.pl/sites/default/files/2021-09/imgw-pib-monografia-2021-60-lat-tkz-w-polsce-calosc_0.pdf",
+          "note": "Źródłowe omówienie pierwszych polskich przepisów bezpieczeństwa budowli piętrzących wprowadzonych wprost po katastrofie w Iwinach: Zarządzenie PRM nr 35 (15 marca 1968), Zarządzenie PRM nr 83 (18 sierpnia 1969, z ostrzejszymi progami 3 m / 200 tys. m³ dla osadników) oraz Zarządzenie Prezesa CUGW nr 49 (18 listopada 1969, s. 7 i 8)."
+        },
+        {
+          "title": "ICOLD / UNEP Bulletin 121 (A.D.M. Penman i in.): „Tailings Dams: Risk of Dangerous Occurrences, Lessons learnt from practical experiences”, 2001",
+          "url": "https://sghn.org/wp-content/uploads/2018/12/Penman_et_al_2001_TailingsDams.pdf",
+          "note": "Karta incydentu nr 73 (s. 34 oraz s. 129 i 130, za publikacjami prof. Wojciecha Wolskiego z 1976 i 1996 roku): weryfikacja objętości wylanego szlamu (ok. 4,6 mln m³), 20-metrowej strefy uskoku w czerwonym piaskowcu, wyrobisk kopalni w odległości 200 m od osi tamy, procesu sufozji i drobnych drgań od robót strzałowych."
+        },
+        {
+          "title": "Marek Kasprzak (w: „Wyjątkowe zdarzenia przyrodnicze na Dolnym Śląsku i ich skutki”, Uniwersytet Wrocławski): rozdziały o wezbraniach w dolinie Bobrzycy i skażeniu gleb (za: A. Karczewska 2008)",
+          "url": "https://repozytorium.uni.wroc.pl/Content/139904/PDF/Wyjatkowe_zdarzenia_przyrodnicze_na_Dolnym_Slasku_i_ich_skutki.pdf",
+          "note": "Dane o zasięgu fali (19 km, szerokość od 50 do 220 m, grubość osadu do 1,5 m), weryfikacja stacji sejsmologicznej w Lubinie (s. 101 przypis 16) oraz wyniki badań gleboznawczych 30 lat po katastrofie (stężenia miedzi od 170 do 880 mg/kg w górnej glebie i od 640 do 770 mg/kg w osadzie wobec tła od 1 do 24 mg/kg, s. 189)."
+        },
+        {
+          "title": "Materiały dydaktyczne AGH (Mechanika gruntów, wykład 08): studium przypadku stawu osadowego Iwiny",
+          "url": "https://home.agh.edu.pl/~kowalski/files/MG_08.pdf",
+          "note": "Zestawienie parametrów geotechnicznych trzech etapów nadbudowy oraz robót wykończeniowych w grudniu 1967 roku."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa urzędowe i relacje techniczne",
+      "items": [
+        {
+          "title": "Wyższy Urząd Górniczy (WUG): Karta zespołu archiwalnego nr 240 „Zakłady Górnicze Konrad”",
+          "url": "https://www.wug.gov.pl/download/240-Konrad,8190.pdf",
+          "note": "Dane historyczne i produkcyjne kopalni „Konrad”: odkrycie złoża w 1936 roku, zatopienie pod koniec wojny, wznowienie wydobycia w 1953 roku, roczny urobek od 1 do 1,4 mln ton rudy (od 6 do 7 tys. ton czystej miedzi i ok. 20 ton srebra), likwidacja od 1987 roku i zatopienie wyrobisk w 2001 roku."
+        },
+        {
+          "title": "Jerzy Leszczuk (Geosell.eu): „Pierwsze kopalnie Zagłębia Miedziowego oczami geodety” (25 marca 2022)",
+          "url": "https://geosell.eu/pierwsze-kopalnie-zaglebia-miedziowego-oczami-geodety/",
+          "note": "Relacja geodety pracującego w dawnym Zagłębiu Miedziowym: organizacja ZG „Konrad” (21 grudnia 1949), lokalizacja stawu osadowego i weryfikacja parametrów katastrofy."
+        }
+      ]
+    },
+    {
+      "category": "Reportaże prasowe i archiwalne dokumenty wideo",
+      "items": [
+        {
+          "title": "Przemysław Semczuk (Newsweek Polska): „1967 Błotna fala” (14 grudnia 2008)",
+          "url": "https://www.newsweek.pl/historia/1967-blotna-fala/6bxg6yg",
+          "note": "Rozmowy ze świadkami, weryfikacja dr. Pawła Wiejacza (IGF PAN) obalająca mit wstrząsu z nieistniejącej stacji sejsmologicznej pod Wrocławiem, szczegóły procesu w 1968 roku oraz podziału środków przez KERM i wyceny odszkodowań."
+        },
+        {
+          "title": "Maciej Stańczyk (Onet.pl): „Utopieni w błocie” (25 października 2010)",
+          "url": "https://wiadomosci.onet.pl/kiosk/utopieni-w-blocie/snmtj",
+          "note": "Relacje mieszkańców o nocy 13 grudnia 1967 roku, rodzinach ofiar oraz pozostałościach szlamu na polach po latach."
+        },
+        {
+          "title": "Bolec.Info (dokument rocznicowy): „Tragedia w Iwinach 1967”",
+          "url": "https://www.youtube.com/watch?v=62st40NuPPI",
+          "note": "Nagrania rozmów z naocznymi świadkami katastrofy: Włodzimierzem Dziubą, Zdzisławem Abramowiczem, Janem Paździorą, rodziną Graszów oraz mieszkanką ratującą stróża, w tym dokładny cytat z odpowiedzi obsługi o dozwolonym sączeniu się wody."
+        },
+        {
+          "title": "TVT Zgorzelec: „Znaki historii: Tragedia w Iwinach”",
+          "url": "https://www.youtube.com/watch?v=4UhVjBxe_FQ",
+          "note": "Wizja lokalna na koronie dawnej grobli z udziałem geodety oraz wspomnienia Włodzimierza Dziuby o domu Piwowarskich i warstwie lodu na stawie."
+        },
+        {
+          "title": "Dolnośląskość: „Pamięć o przemyśle górniczym w Iwinach. Kopalnia Konrad. Mówi Kazimierz Bukowski”",
+          "url": "https://www.youtube.com/watch?v=3mEtL4JcKgY",
+          "note": "Kontekst funkcjonowania kopalni miedzi „Konrad” i pracy górników."
+        },
+        {
+          "title": "Faktolista: „ŻELAZNY MOST: największy zbiornik odpadów w Europie w kontekście katastrof w Iwinach i na świecie”",
+          "url": "https://www.youtube.com/watch?v=dCJYg2ym9L0",
+          "note": "Materiał porównawczy dotyczący współczesnych zabezpieczeń zbiornika Żelazny Most."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Dokumenty źródłowe, archiwa wideo i fotografie",
+      "items": [
+        {
+          "title": "Plany sytuacyjne, przekroje grobli, siatka MES (1994) i fotografia zalanej stacji z monografii IMGW (Rys. 70 do 73 oraz Rys. 107 do 109)",
+          "url": "https://bibliotekanauki.pl/books/2046946.pdf",
+          "meta": "Instytut Meteorologii i Gospodarki Wodnej, Warszawa 2007 · fot. archiwalna za tygodnikiem „Kultura” nr 2/68"
+        },
+        {
+          "title": "Zestawienie aktów prawnych z lat 1968 i 1969 z monografii „60 lat Technicznej Kontroli Zapór w Polsce”",
+          "url": "https://www.imgw.pl/sites/default/files/2021-09/imgw-pib-monografia-2021-60-lat-tkz-w-polsce-calosc_0.pdf",
+          "meta": "IMGW-PIB, Warszawa 2021 · s. 7 i 8"
+        },
+        {
+          "title": "Karta zespołu archiwalnego nr 240: Zakłady Górnicze „Konrad”",
+          "url": "https://www.wug.gov.pl/download/240-Konrad,8190.pdf",
+          "meta": "Wyższy Urząd Górniczy · s. 1 i 2"
+        },
+        {
+          "title": "Fragmenty relacji archiwalnych i ujęć z dokumentu „Tragedia w Iwinach 1967”",
+          "url": "https://www.youtube.com/watch?v=62st40NuPPI",
+          "meta": "Bolec.Info · materiały dokumentalne z 40. rocznicy katastrofy"
+        },
+        {
+          "title": "Fragmenty wizji lokalnej z reportażu „Znaki historii: Tragedia w Iwinach”",
+          "url": "https://www.youtube.com/watch?v=4UhVjBxe_FQ",
+          "meta": "TVT Zgorzelec · ujęcia dawnej grobli i doliny Bobrzycy"
+        },
+        {
+          "title": "Współczesne ujęcia zbiornika Żelazny Most",
+          "url": "https://www.youtube.com/watch?v=dCJYg2ym9L0",
+          "meta": "Materiały porównawcze w epilogu odcinka"
+        }
+      ]
+    },
+    {
+      "category": "Schematy techniczne i plansze dokumentalne (opracowanie własne)",
+      "items": [
+        {
+          "title": "Animowany przekrój warstw geologicznych pod południowym skrzydłem zapory w Iwinach (odwierty 1951, uskok 20 m, sufozja, pompy kopalni 200 m od osi)",
+          "meta": "Schemat autorski · na podstawie IMGW 2007 i ICOLD Bulletin 121"
+        },
+        {
+          "title": "Plansze dokumentalne i wykresy danych: trzy etapy nadbudowy grobli, proporcja 11,5 mln vs 4,6 mln m³, oficjalny bilans strat, pojedynek hipotez w modelu MES (1994), budżet KERM, porównanie progów prawnych z 1969 roku oraz stężenia miedzi po 30 latach",
+          "meta": "Karty informacyjne · na podstawie IMGW 2007, IMGW-PIB 2021, ICOLD Bulletin 121 i badań UWr"
+        }
+      ]
+    }
+  ]
+}

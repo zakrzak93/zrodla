@@ -1,0 +1,95 @@
+{
+  "channel": "neo",
+  "slug": "eurobusiness",
+  "title": "Skopiowali Monopoly w PRL. Amerykanie przegrali z nimi w sądzie",
+  "publishedAt": "2026-12-17",
+  "youtubeId": "MDKxyxYGs1A",
+  "summary": [
+    "W 1983 roku firma polonijna Labo z Bielska-Białej wypuściła na rynek Eurobusiness, mnożąc ceny z amerykańskiego Monopoly przez dwa i przenosząc planszę na osiem krajów Europy Zachodniej. Gdy dekadę później do Polski weszło Hasbro, okazało się, że mechaniki gry nie chroni prawo autorskie, a spory o znak i rejestracje trwały w Polsce i w Unii Europejskiej przez kolejne dekady.",
+    "Poniżej znajduje się pełne zestawienie ustaw PRL i RP, wyroków sądowych (w tym Sądu UE T-663/19), wpisów Urzędu Patentowego i KRS oraz źródeł historycznych wykorzystanych w odcinku."
+  ],
+  "sources": [
+    {
+      "category": "Akty prawne, Urząd Patentowy i wyroki sądowe",
+      "items": [
+        {
+          "title": "Dziennik Ustaw 1982 nr 19 poz. 146: ustawa z 6 lipca 1982 r. o zasadach prowadzenia na terytorium PRL działalności gospodarczej w zakresie drobnej wytwórczości przez zagraniczne osoby prawne i fizyczne",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1982/146",
+          "note": "Podstawa prawna działania firm polonijnych, w tym Przedsiębiorstwa Zagranicznego LABO z Bielska-Białej."
+        },
+        {
+          "title": "Dziennik Ustaw 1983 nr 63 poz. 288: Prawo dewizowe z 22 listopada 1983 r.",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/1983/288",
+          "note": "Zapis o wymogu zezwolenia dewizowego nawet na wypłatę honorariów autorskich za granicę."
+        },
+        {
+          "title": "Dziennik Ustaw 2002 nr 197 poz. 1662: nowelizacja prawa autorskiego (art. 1 ust. 2¹)",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2002/1662",
+          "note": "Wyraźne wyłączenie spod ochrony prawa autorskiego odkryć, idei, procedur, metod i zasad działania."
+        },
+        {
+          "title": "Monitor Polski 1997 nr 9 poz. 72: obwieszczenie Prezesa GUS o przeciętnym wynagrodzeniu w 1996 roku (873,00 zł)",
+          "url": "https://api.sejm.gov.pl/eli/acts/MP/1997/72",
+          "note": "Punkt odniesienia dla cen planszówek z połowy lat 90."
+        },
+        {
+          "title": "EUR-Lex: wyrok Sądu Unii Europejskiej z 21 kwietnia 2021 r. w sprawie T-663/19 (Hasbro Inc. przeciwko EUIPO)",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:62019TJ0663",
+          "note": "Uznanie wielokrotnego ponawiania rejestracji unijnego znaku towarowego MONOPOLY za działanie w złej wierze (evergreening)."
+        },
+        {
+          "title": "Biuletyn Urzędu Patentowego PRL nr 22/1985 (wpis W. 74003) oraz Wiadomości Urzędu Patentowego RP nr 4/1998 (znaki EUROBUSINESS 100190 i ZYSK 100129)",
+          "url": "https://uprp.gov.pl/",
+          "note": "Dokumentacja rejestracyjna PZ LABO (Bielsko-Biała, Leszek Leńko) oraz LABO MARKET Sp. z o.o. (zgłoszenia z 19 kwietnia 1995 r.) oraz odpisy KRS 0000189734 i 0000402883."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły, analizy prawne i katalogi historyczne",
+      "items": [
+        {
+          "title": "GamesFanatic.pl (22.03.2022): Historia gier w Polsce, część 7 (lata 1980 do 1989) oraz skan felietonu „W co grać?” z „Trybuny Ludu”",
+          "url": "https://www.gamesfanatic.pl/2022/03/22/historia-gier-w-polsce-czesc-7-lata-1980-1989/",
+          "note": "Kulisy gry „Bankrut” z Piastowa (550 zł), plebiscytów „Świata Młodych” (1985 i 1987) oraz gier „Fortuna” i „Fokus”."
+        },
+        {
+          "title": "World of Monopoly: katalog wydań polskich (TW 001 oraz pierwsza polska edycja Hasbro 1993)",
+          "url": "https://www.worldofmonopoly.com/albert/poland.htm",
+          "note": "Dokumentacja fotograficzna skopiowanych ikon na wczesnym wydaniu Eurobusinessu oraz pierwszej polskiej planszy Monopoly z ulicami Płowiecką i Marsa."
+        },
+        {
+          "title": "Prawo.pl (08.12.2009): Hasbro Inc. kontra Interkobo Sp. z o.o.",
+          "url": "https://www.prawo.pl/prawnicy-sady/hasbro-inckontra-interkobo-sp-z-oo,29782.html",
+          "note": "Relacja z łódzkiego procesu Hasbro i wypowiedź radcy prawnego Grzegorza Antonowicza o konsekwencjach dla Eurobusinessu i Fortuny."
+        },
+        {
+          "title": "CK LEGAL (28.04.2023): Autorskie prawa majątkowe do gier planszowych (finał sporu w Poznaniu)",
+          "url": "https://ck-legal.pl/aktualnosci/autorskie-prawa-majatkowe-do-gier/",
+          "note": "Podsumowanie 15 letniego sporu sądowego o ochronę zasad gier planszowych w Polsce."
+        },
+        {
+          "title": "Planszeo: porównanie współczesnych cen Eurobusinessu i Monopoly (grudzień 2026)",
+          "url": "https://planszeo.pl/gry-planszowe/eurobusiness",
+          "note": "Zestawienie cen rynkowych gier planszowych w 2026 roku (również planszeo.pl/gry-planszowe/monopoly)."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa wideo, reklamy i materiały patentowe",
+      "items": [
+        {
+          "title": "Polskie reklamy telewizyjne Monopoly z lat 90. oraz przeglądy pudełek Eurobusinessu",
+          "url": "https://www.youtube.com/watch?v=NvvTfxhvsLM",
+          "meta": "lata 90. · archiwa TV i materiały kolekcjonerskie (również VcsEwAp43fc, 5-LmSN0XSkY, w118cLsusYo)"
+        },
+        {
+          "title": "RetroGralnia: Składnica Harcerska w PRL oraz patent Elizabeth Magie US 748,626 (Wikimedia Commons)",
+          "url": "https://commons.wikimedia.org/wiki/File:BoardGamePatent1904.gif",
+          "meta": "1904, lata 80. · materiały archiwalne (również HeuBvSn4vao)"
+        }
+      ]
+    }
+  ]
+}

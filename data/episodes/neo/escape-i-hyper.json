@@ -1,0 +1,201 @@
+{
+  "channel": "neo",
+  "slug": "escape-i-hyper",
+  "title": "Żyli z barteru, potem wyparły ich bajki. Los Escape i Hypera",
+  "publishedAt": "",
+  "youtubeId": "",
+  "summary": [
+    "Przez dokładnie 30 lat Polska przetestowała wszystkie trzy możliwe modele telewizji dla graczy: niezależną produkcję na reklamach, barterze i Audiotele w Escape, nocne pasmo po bajkach w Hyperze oraz całodobowy kanał Polsat Games ze studiem o powierzchni 500 metrów kwadratowych.",
+    "Poniżej znajduje się zestawienie relacji twórców, pełnych wywiadów wideo, archiwalnych komunikatów prasowych, raportów oglądalności Nielsen Media oraz materiałów archiwalnych wykorzystanych przy przygotowaniu odcinka."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Wywiady wideo i relacje uczestników z pierwszej ręki",
+      "items": [
+        {
+          "title": "Faux Paux (Polsat Games): „Escape wraca do telewizji? | ft. Emil Leszczyński & Maria Piątkowska”",
+          "url": "https://www.youtube.com/watch?v=5uRJ9TySKPo",
+          "note": "Wspomnienia Emila Leszczyńskiego (20:05 i 21:06) o nieświadomości skali sukcesu Escape aż do Gambleriady 1996 oraz odkryciu statusu kultowego po latach na YouTubie."
+        },
+        {
+          "title": "Dwóch i Ten Trzeci #1: „Tomasz Kreczmar (Hyper)”",
+          "url": "https://www.youtube.com/watch?v=EJM43jWVyk0",
+          "note": "Szczegółowa relacja szefa Hypera z lat 2003 do 2013: przejęcie pasma po Miłoszu Brzezińskim, samotny wyjazd na E3 (16:25), napisy w anime (27:26), inspiracja Sondą i katastrofa pierwszego odcinka Review Territory (36:00, 42:05), nocne nagrywanie w montażowni (54:00), przesyłki do Replay (65:40), 10 odrzuconych projektów kanału 24/7 (70:45) oraz zwolnienie w lipcu 2013 r. (74:20)."
+        },
+        {
+          "title": "Dwóch i Ten Trzeci #16: „Tadeusz 'zooltar' Zieliński”",
+          "url": "https://www.youtube.com/watch?v=heJznEmSDb0",
+          "note": "Relacja współprowadzącego Review Territory o wzorowaniu się na Sondzie Kurka i Kamińskiego (30:31) oraz o zamknięciu pism Komputer Świat Gry i Play w 2012 r. i przejściu do cdp.pl (22:40)."
+        },
+        {
+          "title": "meteor●exe (2023): „Rozmowa z Tadeuszem Zielińskim”",
+          "url": "https://www.youtube.com/watch?v=FZ9hcnhDNIw",
+          "note": "Wspomnienia o pokoleniu Hypera (12:08), programie Esport od 2010 r. (14:30) oraz skali Faux Paux w Polsat Games przekraczającej 150 odcinków i 8 sezonów (21:55)."
+        },
+        {
+          "title": "Tomasz Kreczmar (holistyczny.com.pl, maj i czerwiec 2023): cykl wspomnień o Hyperze (h5, h9, h10)",
+          "url": "https://holistyczny.com.pl/opowiastki/hyperowe-technologie-h9/",
+          "note": "Techniczne kulisy produkcji: 24 godzinny render paska napisów w Hot News, nocne sesje w montażowni CUT, renderowanie materiału na laptopie w samochodzie w drodze do Canal+ oraz osobista likwidacja kasetowego archiwum w 2013 roku."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły prasowe, reportaże i komunikaty oficjalne",
+      "items": [
+        {
+          "title": "Eurogamer.pl (12 lipca 2013, Zbigniew Jankowski): „Kulisy powstania i upadku programu Escape”",
+          "url": "https://www.eurogamer.pl/kulisy-powstania-i-upadku-programu-escape",
+          "note": "Pełna historia powstania Escape w Spółdzielni Bajtek, odrzuconych tytułów, 10 krotnie za długiego pilota, udziału Tomasza Knapika jako Ramireza, blefu z pagerem w Polonii 1, miesięcznego wyłączenia nadajników i odejścia Bobmarku oraz ratunku przez barter i Audiotele."
+        },
+        {
+          "title": "CD-Action.pl (7 lipca 2024, Filip Chrzuszcz): „Pamiętacie telewizję Hyper? Oto jak powstał kultowy program o grach [REPORTAŻ]”",
+          "url": "https://cdaction.pl/newsy/pamietacie-telewizje-hyper-oto-jak-powstal-kultowy-program-o-grach-reportaz/",
+          "note": "Reportaż z udziałem Tomasza Kreczmara, Tadeusza Zielińskiego i Michała Glocka: start na 5 klipów miesięcznie, przeróbka prywatnego PS2 na Bemowie, donos konkurencji mnożący budżet pięciokrotnie, mieszkanie Glocka produkujące do 80% ramówki, odtwarzacz 480p bez przewijania, odmowa esportu przez przykład Eurosportu oraz zebranie w 2013 roku."
+        },
+        {
+          "title": "Wirtualnemedia.pl (11 czerwca 2014): „TeleTOON+ wydłuża godziny emisji. Koniec Hyper+”",
+          "url": "https://www.wirtualnemedia.pl/artykul/teletoon-wydluza-godziny-emisji-koniec-hyper",
+          "note": "Oficjalne ogłoszenie likwidacji logotypu Hyper+ od 1 lipca 2014 r., wejścia serialu Leonardo o 22:00 i dosłowna wypowiedź Marty Szwakopf o integralności stacji teleTOON+."
+        },
+        {
+          "title": "Eurogamer.pl (25 marca 2023, Maciej Żbik): „Wspominam telewizję Hyper. Ukształtowała to, kim dzisiaj jestem”",
+          "url": "https://www.eurogamer.pl/wspominam-telewizje-hyper-uksztatlowala-to-kim-dzisiaj-jestem",
+          "note": "Kontekst kulturowy pasma, przegląd formatów antenowych i znaczenia Hypera dla generacji widzów."
+        }
+      ]
+    },
+    {
+      "category": "Raporty oglądalności Nielsen Media i dane branżowe (Polsat Games 2018 do 2026)",
+      "items": [
+        {
+          "title": "Wirtualnemedia.pl (29 października 2018, Michał Kurdupski): „2,5 tys. widzów nowego kanału Polsat Games. MŚ League Of Legends 2018 hitem”",
+          "url": "https://www.wirtualnemedia.pl/polsatu-games-nowy-kanal-ogladalnosc-hitowe-programy,7171208242497153a",
+          "note": "Dane startowe za pierwsze 11 dni emisji (15 do 25 X 2018): 2,5 tys. widzów (0,04% udziału, 62% poniżej 20 lat), dziesięcioletnia koncesja, studio 500 m² oraz Ultraliga z pulą 100 tys. zł."
+        },
+        {
+          "title": "Wirtualnemedia.pl (22 lutego 2020): „1,4 tys. widzów kanału Polsat Games. Animacja 'Dragon Ball Super' hitem”",
+          "url": "https://www.wirtualnemedia.pl/1-4-tys-widzow-kanalu-polsat-games-animacja-dragon-ball-super-hitem-interesujace-tresci-dla-pewnej-niszy-odbiorcow,7170748210030209a",
+          "note": "Wyniki Nielsen Audience Measurement od 15 października 2018 do 31 stycznia 2020 r.: średnia 1,4 tys. widzów (0,02% w 4+, 0,04% w 16 do 49), rekordowy dzień 26 X 2019 (8,4 tys. / 0,13%), 6. miejsce MŚ LoL (51,2 tys.) oraz 1. miejsce anime Dragon Ball Super z 12 stycznia 2019 r. (74,1 tys. / 1% udziału)."
+        },
+        {
+          "title": "Press.pl (23 lutego 2026, Michał Niedbalski): „Spółka Frenzy nie produkuje już programów dla kanału Polsat Games”",
+          "url": "https://www.press.pl/tresc/91772,spolka-frenzy-nie-produkuje-juz-programow-dla-polsat-games",
+          "note": "Zakończenie współpracy Polsat Games ze spółką Frenzy z końcem grudnia 2025 r., stanowisko Rift Legends z lutego 2026 r. o zaległościach finansowych oraz wyniki Nielsen Media za styczeń 2026 r. (0,03% udziału w grupie 4+ wobec 0,05% w styczniu 2025 r.)."
+        },
+        {
+          "title": "Zestawienia kalendarium emisji pasma (Wikipedia PL: Escape, Hyper+, Teletoon+)",
+          "url": "https://pl.wikipedia.org/wiki/Hyper%2B",
+          "note": "Zestawienie zmian godzin emisji pasma Hyper w latach 2001 do 2014 (20:00, 21:00, 21:30, 22:00), daty startu MiniMaxa, ZigZapa i teleTOON+ oraz odnośniki do archiwalnego numeru Secret Service nr 37 z lipca 1996 r."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne nagrania programu Escape (YouTube / zrzuty VHS)",
+      "items": [
+        {
+          "title": "Escape: Duke Nukem 3D (lektor Tomasz Knapik)",
+          "url": "https://www.youtube.com/watch?v=mZfiLdmaNbM",
+          "meta": "Archiwum VHS · YouTube"
+        },
+        {
+          "title": "Program TV Escape: Ultimate MK3 & MK Trilogy",
+          "url": "https://www.youtube.com/watch?v=V5dmsIkip4s",
+          "meta": "Archiwum VHS · YouTube"
+        },
+        {
+          "title": "Polonia 1: Escape (Styczeń 1997, pełny odcinek VHS)",
+          "url": "https://www.youtube.com/watch?v=3OgfhX1jrUY",
+          "meta": "Archiwum VHS · YouTube"
+        },
+        {
+          "title": "Escape #78 (Polonia 1)",
+          "url": "https://www.youtube.com/watch?v=5qngTHbuxm4",
+          "meta": "Archiwum VHS · YouTube"
+        },
+        {
+          "title": "ESCAPE odcinek specjalny: Powrót zza Grobu VII (2018)",
+          "url": "https://www.youtube.com/watch?v=BKOzL-fv6sU",
+          "meta": "Escape Program · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Archiwa Game One, Hyper, Hyper+ i Review Territory (YouTube)",
+      "items": [
+        {
+          "title": "Game One (Canal+) Pitch 1998",
+          "url": "https://www.youtube.com/watch?v=GbCpjmjZ8vs",
+          "meta": "Archiwum TV · YouTube"
+        },
+        {
+          "title": "Hyper Stacja: Rekonstrukcja pasma Hyper z 2002 roku",
+          "url": "https://www.youtube.com/watch?v=w-bNseSpyL4",
+          "meta": "Archiwum fanowskie · YouTube"
+        },
+        {
+          "title": "Minimax / Hyper: Zakończenie programu (2002)",
+          "url": "https://www.youtube.com/watch?v=3K4cAQ13_NY",
+          "meta": "Archiwum VHS · YouTube"
+        },
+        {
+          "title": "ZigZap i Hyper: zakończenie i rozpoczęcie emisji",
+          "url": "https://www.youtube.com/watch?v=10ilG9VbDpE",
+          "meta": "Archiwum TV · YouTube"
+        },
+        {
+          "title": "Fresh Air: Jedi Knight 2 Jedi Outcast (Hyper Replayed)",
+          "url": "https://www.youtube.com/watch?v=rR98rU9A29M",
+          "meta": "Archiwum Hyper · YouTube"
+        },
+        {
+          "title": "Review Territory S01E01 (listopad 2005)",
+          "url": "https://www.youtube.com/watch?v=VEX6kO4rxDk",
+          "meta": "Archiwum Hyper · YouTube"
+        },
+        {
+          "title": "Review Territory, odcinek 2 (grudzień 2005)",
+          "url": "https://www.youtube.com/watch?v=eQG_LJEJR8c",
+          "meta": "Archiwum Hyper · YouTube"
+        },
+        {
+          "title": "Review Territory: Tadeusz i Miłosz żegnają się",
+          "url": "https://www.youtube.com/watch?v=H9wPzCOphdU",
+          "meta": "Archiwum Hyper · YouTube"
+        },
+        {
+          "title": "teleTOON+ / Hyper+: rozpoczęcie programu Hyper+ (2012)",
+          "url": "https://www.youtube.com/watch?v=pkMuNQdAx8I",
+          "meta": "Archiwum TV · YouTube"
+        },
+        {
+          "title": "teleTOON+ / Hyper+: zakończenie z dnia 06.08.2013",
+          "url": "https://www.youtube.com/watch?v=SOTwF7LV6vs",
+          "meta": "Archiwum TV · YouTube"
+        }
+      ]
+    },
+    {
+      "category": "Polsat Games i współczesne programy (YouTube)",
+      "items": [
+        {
+          "title": "Faux Paux odc. 2: Tadeusz Zieliński i Radek Nałęcz (Polsat Games)",
+          "url": "https://www.youtube.com/watch?v=HXZqxotUxtU",
+          "meta": "Polsat Games · YouTube"
+        },
+        {
+          "title": "Mistrz Gry (Polsat Games)",
+          "url": "https://www.youtube.com/watch?v=dvEdwFiYIJo",
+          "meta": "Polsat Games · YouTube"
+        },
+        {
+          "title": "DreamHack Open Fall 2020 (Polsat Games)",
+          "url": "https://www.youtube.com/watch?v=IDsTAobeP6w",
+          "meta": "Polsat Games · YouTube"
+        }
+      ]
+    }
+  ]
+}

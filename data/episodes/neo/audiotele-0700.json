@@ -1,0 +1,95 @@
+{
+  "channel": "neo",
+  "slug": "audiotele-0700",
+  "title": "Pytali o imię Kopernika i zarabiali miliony. Prawda o Audiotele",
+  "publishedAt": "2026-12-19",
+  "youtubeId": "VaU04jmBbFQ",
+  "summary": [
+    "Konkursy Audiotele pod numerami 0 700 zarabiały w Polsce miliony złotych na pytaniach o imię Kopernika i stolicę Polski, przy minutowej stawce 4,22 zł w 1996 roku (gdy średnia pensja brutto wynosiła ok. 873 zł) oraz ustawowym zwolnieniu loterii audioteksowych z podatku od gier z 2000 roku.",
+    "Poniżej znajduje się pełne zestawienie ustaw z Dziennika Ustaw, artykułów prasowych z „Przeglądu”, „Wprost”, Telepolis i Wirtualnych Mediów, decyzji UOKiK oraz archiwalnych nagrań telewizyjnych wykorzystanych w odcinku."
+  ],
+  "sources": [
+    {
+      "category": "Akty prawne i dane urzędowe (Dziennik Ustaw, GUS, URTiP, UOKiK)",
+      "items": [
+        {
+          "title": "Dziennik Ustaw 2000 nr 70 poz. 816: nowelizacja ustawy o grach losowych i zakładach wzajemnych z 26 maja 2000 r.",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/816",
+          "note": "Wprowadzenie definicji loterii audioteksowej (art. 2 pkt 10) oraz zwolnienie jej z podatku od gier (art. 40 ust. 4)."
+        },
+        {
+          "title": "Dziennik Ustaw 2009 nr 201 poz. 1540: ustawa o grach hazardowych z 19 listopada 2009 r.",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2009/1540",
+          "note": "Wprowadzenie progu 18 lat dla loterii audioteksowych (art. 27 ust. 2) oraz stawki 25% podatku od gier (art. 73 pkt 2 i art. 74 pkt 4)."
+        },
+        {
+          "title": "Dane GUS (dane.gov.pl): przeciętne wynagrodzenie w Polsce w latach 1995 i 1996",
+          "url": "https://dane.gov.pl/",
+          "note": "Zestawienie średniej pensji brutto (702,62 zł w 1995 r. i ok. 873 zł w 1996 r.) z kosztem połączeń 0 700 76 (4,22 zł/min)."
+        },
+        {
+          "title": "Wirtualne Media (2025): kary UOKiK za „Sylwester Szczęścia” Polsatu i wyrok SO w Warszawie z 27.10.2025",
+          "url": "https://www.wirtualnemedia.pl/polsat-sylwester-koncert-kara-od-uokik-obnizona-przez-sad,7224020962601472a",
+          "note": "Ustalenia UOKiK w sprawie konkursu SMS 7370 (4 SMS za 14,76 zł, regulamin na str. 463 Telegazety) oraz nieprawomocne obniżenie kar z blisko 10 mln zł do 5,1 mln zł."
+        }
+      ]
+    },
+    {
+      "category": "Artykuły prasowe i raporty branżowe (2001 do 2008)",
+      "items": [
+        {
+          "title": "Tygodnik „Przegląd” nr 28/2001: „Kto wygrywa w Audiotele?”",
+          "url": "https://www.tygodnikprzeglad.pl/kto-wygrywa-w-audiotele/",
+          "note": "Skala połączeń w TVP (ponad 800 tys. miesięcznie, limit 240/min), test trudniejszych pytań w TVP (90% błędnych odpowiedzi) oraz wynik quizu TVN o „Carmen” (2,5 tys. telefonów)."
+        },
+        {
+          "title": "Wprost (grudzień 2005): „SMS nabija kasę”",
+          "url": "https://www.wprost.pl/85560/sms-nabija-kase.html",
+          "note": "Bilans wpływów TVP z Audiotele i SMS (10 do 14 mln zł wobec nagród poniżej 10% wpływów) oraz dane z finału Eurowizji 2004 (42 tys. połączeń Audiotele z ponad 320 tys. głosów)."
+        },
+        {
+          "title": "GSMOnline (maj 2003): Kontrola świadczenia usług 0 700 w sieci TP",
+          "url": "https://gsmonline.pl/artykuly/kontrola-swiadczenia-uslug-0-700-w-sieci-tp",
+          "note": "Ustalenia kontroli URTiP w sieci Telekomunikacji Polskiej oraz kwestia płatnej blokady 0 700."
+        },
+        {
+          "title": "Dziennik.pl (październik 2007): „0 700 pod kontrolą”",
+          "url": "https://gospodarka.dziennik.pl/news/artykuly/187236,0700-pod-kontrola.html",
+          "note": "Brak obowiązkowej zapowiedzi stawki przed naliczeniem opłaty oraz regulacje numerów o podwyższonej opłacie."
+        },
+        {
+          "title": "Telepolis (listopad 2008): „Audiotele chce od TVP 22,44 mln zł odszkodowania”",
+          "url": "https://www.telepolis.pl/wiadomosci/audiotele-chce-od-tvp-22-44-mln-zl-odszkodowania",
+          "note": "Prawomocny wyrok Sądu Arbitrażowego przy KIG i pozew spółki Audiotele (grupa MNI) przeciwko TVP."
+        },
+        {
+          "title": "Wirtualne Media (listopad 2008): „Audiotele żąda od TVP 22,44 mln zł odszkodowania”",
+          "url": "https://www.wirtualnemedia.pl/audiotele-zada-od-tvp-22-44-mln-zl-odszkodowania,7172973030577793a",
+          "note": "Szczegóły sporu między dostawcą usług audioteksowych a Telewizją Polską."
+        },
+        {
+          "title": "Komputer Świat: historia programu „Hugo” w Polsacie i systemu ITE 3000",
+          "url": "https://www.komputerswiat.pl/dom/rozrywka/pamietacie-ten-program-przyciagal-przed-telewizory-cala-polske/scp263e",
+          "note": "Techniczne kulisy sterowania grą tonami DTMF z telefonu stacjonarnego przy użyciu dwóch komputerów Amiga 3000."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne nagrania telewizyjne i reklamy z lat 1994 do 2008",
+      "items": [
+        {
+          "title": "Bloki konkursowe Audiotele TVP1 (1996) i Polsat / Polsat 2 (1997 do 1998)",
+          "url": "https://www.youtube.com/watch?v=EEhAyF_mHHE",
+          "meta": "1996 do 1998 · archiwa TV VHS (również DSc6hrgitRM, fjxIYOEMf1k, 88A7YQxCOM4)"
+        },
+        {
+          "title": "Teleturniej „Piraci” (1994), program „Hugo” w Polsacie, nocne reklamy 0 700 (Nasza TV 1999) oraz TVN Gra (2005 do 2008)",
+          "url": "https://www.youtube.com/watch?v=uX2O4950KWw",
+          "meta": "1994 do 2008 · archiwa TV (również WzX3FYuAPz0, UNcqOruFrho, 3mRqrk0eYXg, 237wccl9e_Y)"
+        }
+      ]
+    }
+  ]
+}

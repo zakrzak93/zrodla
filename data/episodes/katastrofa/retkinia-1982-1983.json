@@ -1,0 +1,65 @@
+{
+  "channel": "katastrofa",
+  "slug": "retkinia-1982-1983",
+  "title": "Pierwszy wybuch ukrył stan wojenny. Niecałe dwa lata później runął blok 800 metrów dalej",
+  "publishedAt": "2026-12-13",
+  "youtubeId": "v8hD2Ec4wF8",
+  "summary": [
+    "22 stycznia 1982 roku w ciszy stanu wojennego doszło do wybuchu gazu w wieżowcu przy ul. Florecistów 3 na łódzkiej Retkini. Niecałe dwa lata później, 7 grudnia 1983 roku o godzinie 13:38, zaledwie 800 metrów dalej eksplozja średniociśnieniowej sieci gazowej zawaliła jedną trzecią bloku nr 214 przy ul. Dzierżyńskiego 6 (dziś Armii Krajowej 6).",
+    "Poniżej znajduje się pełne zestawienie opracowań technicznych GUNB, źródeł historycznych i archiwalnych materiałów TVP Łódź wykorzystanych w odcinku."
+  ],
+  "sources": [
+    {
+      "category": "Opracowania techniczne i przepisy budowlane (GUNB)",
+      "items": [
+        {
+          "title": "Jacek Szer (Główny Urząd Nadzoru Budowlanego, 2015): „Katastrofy budowlane w wyniku wybuchów gazu”",
+          "url": "https://www.gunb.gov.pl/",
+          "note": "Analiza katastrof gazowych w Polsce, statystyki GUNB z lat 1995 do 2014 (332 katastrofy z 6368 ogółem, 14% udziału, 39% w budynkach mieszkalnych) oraz mechanizm katastrofy postępującej w wielkiej płycie."
+        },
+        {
+          "title": "Rozporządzenie w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie (§ 159: kurek główny instalacji gazowej)",
+          "url": "https://isap.sejm.gov.pl/",
+          "note": "Zasady lokalizacji kurka głównego w wentylowanej szafce na zewnątrz budynku (do 10 m od obiektu, min. 0,5 m nad poziomem terenu) oraz numer alarmowy pogotowia gazowego 992."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa miejskie, prasowe i relacje historyczne",
+      "items": [
+        {
+          "title": "Urząd Miasta Łodzi (lodz.pl): „Wybuch gazu na Retkini. Jedna z największych katastrof powojennej Łodzi”",
+          "url": "https://lodz.pl/artykul/wybuch-gazu-na-retkini-jedna-z-najwiekszych-katastrof-powojennej-lodzi-54509/",
+          "note": "Kalendarium zdarzeń z 7 grudnia 1983 r., przebieg akcji ratunkowej, liczba ofiar i wspomnienia świadków."
+        },
+        {
+          "title": "Biblioteka Cyfrowa WIMBP w Łodzi (bc.wimbp.lodz.pl): „Dziennik Łódzki” (12.12.1983) oraz „Głos Robotniczy” (styczeń 1982)",
+          "url": "https://bc.wimbp.lodz.pl/",
+          "note": "Archiwalne wydania łódzkiej prasy z okresu stanu wojennego (wybuch przy ul. Florecistów 3) oraz nekrologi ofiar z 7 grudnia 1983 r. (w tym prof. Stanisława Gerstmanna)."
+        },
+        {
+          "title": "Archiwum Państwowe w Łodzi",
+          "url": "https://www.lodz.ap.gov.pl/",
+          "note": "Dokumentacja historyczna rozbudowy osiedla Retkinia i realiów Łodzi przełomu lat 70. i 80."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwa telewizyjne i fotografie obiektów",
+      "items": [
+        {
+          "title": "Archiwum TVP Łódź: relacje z katastrofy bloku nr 214 na Retkini (7 grudnia 1983 r.)",
+          "url": "https://www.youtube.com/watch?v=i9xzr0UXnyM",
+          "meta": "1983 · TVP Łódź (również krótsza kronika frT-BquKQMg)"
+        },
+        {
+          "title": "Wikimedia Commons: fotografie bloku przy ul. Florecistów 3 oraz odbudowanego bloku nr 214 przy ul. Armii Krajowej 6 w Łodzi",
+          "url": "https://commons.wikimedia.org/",
+          "meta": "materiały fotograficzne i wektory OpenStreetMap dla osiedla Retkinia"
+        }
+      ]
+    }
+  ]
+}
