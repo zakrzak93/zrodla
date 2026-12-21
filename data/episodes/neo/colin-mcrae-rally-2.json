@@ -1,216 +1,953 @@
 {
-  "channel": "neo",
-  "slug": "colin-mcrae-rally-2",
-  "title": "Jak gra z 2000 roku na strzałkach nauczyła Polskę rajdów",
-  "publishedAt": "2026-12-21",
-  "youtubeId": "eiEDhh4-YHc",
-  "summary": [
-    "W czerwcu 2000 roku gra bez licencji WRC z samochodami z 800 wielokątów potroiła sprzedaż Pokemonów w Wielkiej Brytanii, a pół roku później weszła do Polski z głosem Krzysztofa Hołowczyca jako pilota. Trzy lata później płyta za 19,99 zł z kiosków Ruchu rozkręciła w Polsce rajdową modę sięgającą aż po turniej wygrany przez młodego Roberta Kubicę.",
-    "Poniżej zebrano zweryfikowane źródła pierwotne, archiwalne wywiady, orzeczenie sądu w Lanark, oficjalne komunikaty Electronic Arts i Codemasters z lat 2025 i 2026 oraz repozytoria społecznościowych projektów CMR2Decomp i OpenCMR2."
-  ],
-  "corrections": [],
-  "sources": [
-    {
-      "category": "Wywiady z twórcami, kierowcami i materiały z pierwszej ręki",
-      "items": [
-        {
-          "title": "Jakub T. Janicki, Onet.pl (16.12.2000): wywiad z Krzysztofem Hołowczycem po konferencji prasowej CD Projektu z 14 grudnia 2000 r.",
-          "url": "https://facet.onet.pl/gry/krzysztof-holowczyc-o-swym-udziale-w-grze-colin-mcrae-rally-20/23lf025",
-          "note": "Kulisy obsadzenia Hołowczyca w roli pilota zamiast Macieja Wisławskiego, wyznanie o strachu przed prawym fotelem, 20 minut testów i komentarz o Colinie McRae kontra Tommim Mäkinenie."
-        },
-        {
-          "title": "John Bye (Gestalt), Eurogamer.net (29.07.2002): wywiad z producentem serii Guyem Wildayem",
-          "url": "https://www.eurogamer.net/i-colinmcrae3",
-          "note": "Dane o 800 wielokątach na auto w CMR 2.0 wobec 13 000 w CMR 3, filozofia balansu między symulacją a grywalnością oraz praca Nicky'ego Grista nad opisami tras."
-        },
-        {
-          "title": "EA SPORTS WRC (YouTube): Nicky Grist on working with Colin McRae",
-          "url": "https://www.youtube.com/watch?v=UURYpj4imcM",
-          "note": "Relacja pilota Nicky'ego Grista z Rajdu Akropolu o skoku nad głębokim zapadliskiem, próbie Jimmy'ego McRae w Fordzie Escorcie Cosworth (5 tys. funtów szkód) i zysku 2 sekund."
-        },
-        {
-          "title": "Podcast Eurosportu (YouTube): rozmowa z Krzysztofem Hołowczycem",
-          "url": "https://www.youtube.com/watch?v=IfRgRPOQuK8",
-          "note": "Wspomnienia współpracy z Maciejem Wisławskim w FSO Sport i znaczenia spokojnego, majestatycznego głosu pilota w samochodzie rajdowym."
-        },
-        {
-          "title": "PLAYTV DVD 96 (2002, archiwum YouTube): Making of Colin McRae Rally 3",
-          "url": "https://www.youtube.com/watch?v=g24Dv-Z4qGA",
-          "note": "Dane sprzedażowe ponad 5 mln egzemplarzy pierwszych dwóch części do 2002 r., pierwsze miejsca w ponad 20 krajach oraz relacje Guya Wildaya, Nicky'ego Grista i Colina McRae."
-        },
-        {
-          "title": "BBC (archiwum YouTube): Racing Legends: Colin McRae",
-          "url": "https://www.youtube.com/watch?v=T9DC8CWSgb8",
-          "note": "Sylwetka kierowcy, przydomek Colin McCrash, zasada jazdy na pełnym gazie oraz przekroczenie 10 mln sprzedanych sztuk całej serii."
-        }
-      ]
-    },
-    {
-      "category": "Oficjalne komunikaty, sądy, statystyki i harmonogramy EA (2000 do 2026)",
-      "items": [
-        {
-          "title": "Codemasters / GamesPress (13.06.2000): wyniki Chart Track po premierze CMR 2.0",
-          "url": "https://www.gamespress.com/Colin-McRae-Rally-20-97550",
-          "note": "Pierwsze miejsce na brytyjskiej liście wszystkich platform w 3 dni, trzykrotnie wyższa sprzedaż niż Pokemony oraz równoczesne zwycięstwo Colina McRae w Rajdzie Akropolu."
-        },
-        {
-          "title": "CD Projekt / GRYOnline.pl (04.12.2003): premiera eXtra Gra 100% Sportu: Colin McRae Rally 2.0 za 19,99 zł",
-          "url": "https://www.gry-online.pl/newsroom/extra-gra-100-sportu-colin-mcrae-rally-20-dzis-premiera/z72bab",
-          "note": "Oficjalny komunikat o kioskowym wydaniu gry z instrukcją i magazynem w cenie 19,99 zł."
-        },
-        {
-          "title": "Irish Examiner (07.09.2011): raport z orzeczenia Lanark Sheriff Court (sędzia Nikola Stewart)",
-          "url": "https://www.irishexaminer.com/news/arid-20166660.html",
-          "note": "Ustalenia po 16 dniach przesłuchań Fatal Accident Inquiry w sprawie katastrofy śmigłowca Eurocopter Squirrel z 15 września 2007 r."
-        },
-        {
-          "title": "EA Sports / Codemasters WRC (30.04.2025): WRC Development Update",
-          "url": "https://www.ea.com/games/ea-sports-wrc/wrc-24/news/wrc-development-update",
-          "note": "Oficjalne zakończenie prac nad licencją WRC po dodatku Hard Chargers oraz bezterminowe wstrzymanie przyszłych gier rajdowych."
-        },
-        {
-          "title": "Electronic Arts: oficjalna lista wyłączeń usług sieciowych (wersja angielska)",
-          "url": "https://www.ea.com/legal/service-updates/a-h",
-          "note": "Zweryfikowane daty wyłączeń: 8 XI 2025 (DiRT 3, DiRT Showdown, GRID 2, GRID Autosport), 19 XII 2025 (GRID 2019), 8 VII 2026 (strona DiRT Rally 2.0 i Racenet Clubs), 11 IX 2026 (GRID Legends)."
-        }
-      ]
-    },
-    {
-      "category": "Archiwa prasy, polska dystrybucja i relacje branżowe (2000 do 2026)",
-      "items": [
-        {
-          "title": "Marcin Bójko, Polygamia.pl (archiwum): recenzja i specyfikacja polskiej edycji PC",
-          "url": "https://polygamia.pl/colin-mcrae-rally-2-0,6561897879259265a",
-          "note": "Cena premierowa 99 zł, minimalne wymagania (Pentium 233 MMX, 32 MB RAM, karta 3D 8 MB) oraz obserwacja o przewadze jazdy ze słuchu z komendami Hołowczyca nad ikonami na ekranie."
-        },
-        {
-          "title": "Dubbingpedia: obsada i ekipa polskiej wersji Colin McRae Rally 2.0 (20.12.2000)",
-          "url": "https://dubbingpedia.pl/wiki/Colin_McRae_Rally_2.0",
-          "note": "Kierownictwo projektu Marcin Iwiński (CD Projekt), rola pilota Krzysztof Hołowczyc, zespół tłumaczeń Albion Localisations."
-        },
-        {
-          "title": "Katalog pełnych wersji gier z budżetowych serii i czasopism (danielgabrys.eu)",
-          "url": "https://danielgabrys.eu/lista-pelnych-wersji-gier-z-budzetowych-serii-i-czasopism/",
-          "note": "Reedycje w Polsce: Fajna Cena, eXtra Gra 100% Sportu, Nowa eXtra Klasyka oraz pełna wersja na płycie miesięcznika Play 1/2005."
-        },
-        {
-          "title": "Ziemowit Ochapski, LegendySportu.pl: retrospekcja Colin McRae Rally 2.0",
-          "url": "https://legendysportu.pl/retrospekcja-colin-mcrae-rally-2-0/",
-          "note": "Wypowiedzi Krzysztofa Hołowczyca (m.in. ocena poziomu trudności Richard Burns Rally), Colina McRae oraz Roberta Kubicy."
-        },
-        {
-          "title": "Interia Sport oraz Gaming Society: epizod esportowy Roberta Kubicy (luty 2005)",
-          "url": "https://sport.interia.pl/f1/news-kubica-zostal-mistrzem-polski-potem-padly-oskarzenia-o-oszus,nId,22454790",
-          "note": "Przebieg II Mistrzostw Polski w Colin McRae Rally 2005 w Warszawie (ok. 400 uczestników, korekta błędu 1 minuty, wygrana o 0,7 s, oddanie nagród) i wspomnienie Kubicy o Mini Cooperze w Kenii w CMR 2.0."
-        },
-        {
-          "title": "Tom Sykes, PC Gamer (06.08.2014): afera z mobilnym portem Colin McRae Rally na Steamie",
-          "url": "https://www.pcgamer.com/colin-mcrae-rally-steam-release-might-not-be-what-you-were/",
-          "note": "Brak informacji o mobilnym pochodzeniu portu z 2013 r. (30 tras w 3 lokacjach) i bezwarunkowe zwroty Valve do 19 sierpnia 2014 r."
-        },
-        {
-          "title": "Andy Robinson, VGC (03.05.2025): zwolnienia w Codemasters po wstrzymaniu serii rajdowych",
-          "url": "https://www.videogameschronicle.com/news/codemasters-confirms-layoffs-as-ea-owned-studio-shifts-focus-away-from-beloved-rally-games/",
-          "note": "Potwierdzenie redukcji etatów i przesuwania części zespołu do innych działów EA Sports."
-        },
-        {
-          "title": "Christian Pieniazek, Gamepressure (06.10.2025): przyspieszenie wyłączenia serwerów gier Codemasters",
-          "url": "https://www.gamepressure.com/newsroom/ea-shuts-down-servers-for-more-games-you-have-the-last-month-to-g/z4870e",
-          "note": "Przesunięcie wyłączenia serwerów DiRT 3, DiRT Showdown, GRID 2 i GRID Autosport z marca 2026 na 8 listopada 2025 r."
-        },
-        {
-          "title": "Gram.pl (07.12.2026), CD Action (08.12.2026), Interia Gry (XII 2026): niedostępne profile Codemasters, DiRT i GRID na X",
-          "url": "https://www.gram.pl/news/ea-zaplacilo-za-tworcow-colin-mcrae-rally-1-2-mld-dolarow-dzis-gracze-obawiaja-sie-o-przyszlosc-studia",
-          "note": "Stan marek w 40. rocznicę studia, wcześniejsza zmiana @dirtgame (2022) i aktywna strona WWW oraz plany wobec serii F1 (dodatek zamiast F1 26, kolejna pełna gra w 2027)."
-        },
-        {
-          "title": "Chance Townsend, Mashable (16.12.2026): wykup EA za 55 mld dol. i nowy holding Savvy Entertainment",
-          "url": "https://mashable.com/tech/saudi-arabia-pif-move-ea-into-new-company-savvy-entertainment",
-          "note": "Zamknięcie wykupu lewarowanego 4 sierpnia 2026 r. z ok. 20 mld dol. długu oraz ogłoszenie przez saudyjski PIF przeniesienia EA obok Scopely i ESL FACEIT Group pod kierownictwem Andrew Wilsona."
-        }
-      ]
-    },
-    {
-      "category": "Projekty otwartego kodu (2025 i 2026)",
-      "items": [
-        {
-          "title": "GitHub: CMR2Decomp (rekonstrukcja kodu źródłowego PC Colin McRae Rally 2.0)",
-          "url": "https://github.com/CMR2Decomp/CMR2Decomp",
-          "note": "Otwarty projekt dekompilacji oryginalnego pliku wykonywalnego gry z 2000 roku."
-        },
-        {
-          "title": "GitHub: OpenCMR2 (natywny port oparty na SDL3, październik i grudzień 2026)",
-          "url": "https://github.com/pablocpas/OpenCMR2",
-          "note": "Natywny kod pod Windows, Linux, macOS i Android, panoramiczny obraz, wyostrzone ikony, zgodność fizyki przy 240 FPS oraz tryb sieciowy po LAN i internecie przez UDP z wykorzystaniem oryginalnych plików płyty."
-        }
-      ]
-    }
-  ],
-  "montageCredits": [
-    {
-      "category": "Archiwalne nagrania z gry, intra i ścieżka dźwiękowa (cytat ilustracyjny)",
-      "items": [
-        {
-          "title": "Colin McRae Rally 2.0 PL [20-12-2000] 4K (polskie menu i głos Krzysztofa Hołowczyca)",
-          "url": "https://www.youtube.com/watch?v=CTglbbhkPM0",
-          "meta": "FifteenGamesZone 4K · polska wersja PC"
-        },
-        {
-          "title": "Colin McRae Rally 2.0 (PL) Gameplay bez komentarza",
-          "url": "https://www.youtube.com/watch?v=qUUiqhsazoc",
-          "meta": "Zatoka Polaków · polska wersja PC"
-        },
-        {
-          "title": "Colin McRae Rally 2.0 Opening Movie (oficjalne intro)",
-          "url": "https://www.youtube.com/watch?v=WgIQWmEIZd0",
-          "meta": "2000 · EA SPORTS WRC / Codemasters"
-        },
-        {
-          "title": "Jonathan Colling: Colin McRae Rally 2 Theme (oryginalny motyw menu)",
-          "url": "https://www.youtube.com/watch?v=yUXmO5XmymU",
-          "meta": "2000 · Jonathan Colling / Codemasters"
-        }
-      ]
-    },
-    {
-      "category": "Wywiady, dokumenty i prezentacje wideo (cytat ilustracyjny)",
-      "items": [
-        {
-          "title": "Making of Colin McRae Rally 3 PS2 Doc (PLAYTV DVD 96)",
-          "url": "https://www.youtube.com/watch?v=g24Dv-Z4qGA",
-          "meta": "2002 · PLAYTV / Codemasters"
-        },
-        {
-          "title": "Nicky Grist on working with Colin McRae",
-          "url": "https://www.youtube.com/watch?v=UURYpj4imcM",
-          "meta": "EA SPORTS WRC"
-        },
-        {
-          "title": "Racing Legends: Colin McRae",
-          "url": "https://www.youtube.com/watch?v=T9DC8CWSgb8",
-          "meta": "BBC"
-        },
-        {
-          "title": "Colin McRae i Richard Burns o Krzysztofie Hołowczycu (Rajd RAC 1997)",
-          "url": "https://www.youtube.com/watch?v=ZanuYJI94as",
-          "meta": "1997 · archiwum rajdowe"
-        },
-        {
-          "title": "Podcast Eurosportu: Krzysztof Hołowczyc",
-          "url": "https://www.youtube.com/watch?v=IfRgRPOQuK8",
-          "meta": "Eurosport Polska"
-        },
-        {
-          "title": "Colin McRae Rally 2.0: 25 Years Later",
-          "url": "https://www.youtube.com/watch?v=gGft9dcIfPg",
-          "meta": "TraxionGG"
-        },
-        {
-          "title": "Prezentacja natywnego portu OpenCMR2",
-          "url": "https://www.youtube.com/watch?v=W8Zf1acpFKQ",
-          "meta": "2026 · Gaming Mode"
-        }
-      ]
-    }
-  ]
+    "channel":  "neo",
+    "slug":  "colin-mcrae-rally-2",
+    "title":  "Jak gra z 2000 roku na strzałkach nauczyła Polskę rajdów",
+    "publishedAt":  "2026-12-21",
+    "youtubeId":  "eiEDhh4-YHc",
+    "summary":  [
+                    "W czerwcu 2000 roku gra bez licencji WRC z samochodami z 800 wielokątów potroiła sprzedaż Pokemonów w Wielkiej Brytanii, a pół roku później weszła do Polski z głosem Krzysztofa Hołowczyca jako pilota. Trzy lata później płyta za 19,99 zł z kiosków Ruchu rozkręciła w Polsce rajdową modę sięgającą aż po turniej wygrany przez młodego Roberta Kubicę.",
+                    "Poniżej zebrano zweryfikowane źródła pierwotne, archiwalne wywiady, orzeczenie sądu w Lanark, oficjalne komunikaty Electronic Arts i Codemasters z lat 2025 i 2026 oraz repozytoria społecznościowych projektów CMR2Decomp i OpenCMR2."
+                ],
+    "corrections":  [
+
+                    ],
+    "sources":  [
+                    {
+                        "category":  "Wywiady z twórcami, kierowcami i materiały z pierwszej ręki",
+                        "items":  [
+                                      {
+                                          "title":  "Jakub T. Janicki, Onet.pl (16.12.2000): wywiad z Krzysztofem Hołowczycem po konferencji prasowej CD Projektu z 14 grudnia 2000 r.",
+                                          "url":  "https://facet.onet.pl/gry/krzysztof-holowczyc-o-swym-udziale-w-grze-colin-mcrae-rally-20/23lf025",
+                                          "note":  "Kulisy obsadzenia Hołowczyca w roli pilota zamiast Macieja Wisławskiego, wyznanie o strachu przed prawym fotelem, 20 minut testów i komentarz o Colinie McRae kontra Tommim Mäkinenie."
+                                      },
+                                      {
+                                          "title":  "John Bye (Gestalt), Eurogamer.net (29.07.2002): wywiad z producentem serii Guyem Wildayem",
+                                          "url":  "https://www.eurogamer.net/i-colinmcrae3",
+                                          "note":  "Dane o 800 wielokątach na auto w CMR 2.0 wobec 13 000 w CMR 3, filozofia balansu między symulacją a grywalnością oraz praca Nicky\u0027ego Grista nad opisami tras."
+                                      },
+                                      {
+                                          "title":  "EA SPORTS WRC (YouTube): Nicky Grist on working with Colin McRae",
+                                          "url":  "https://www.youtube.com/watch?v=UURYpj4imcM",
+                                          "note":  "Relacja pilota Nicky\u0027ego Grista z Rajdu Akropolu o skoku nad głębokim zapadliskiem, próbie Jimmy\u0027ego McRae w Fordzie Escorcie Cosworth (5 tys. funtów szkód) i zysku 2 sekund."
+                                      },
+                                      {
+                                          "title":  "Podcast Eurosportu (YouTube): rozmowa z Krzysztofem Hołowczycem",
+                                          "url":  "https://www.youtube.com/watch?v=IfRgRPOQuK8",
+                                          "note":  "Wspomnienia współpracy z Maciejem Wisławskim w FSO Sport i znaczenia spokojnego, majestatycznego głosu pilota w samochodzie rajdowym."
+                                      },
+                                      {
+                                          "title":  "PLAYTV DVD 96 (2002, archiwum YouTube): Making of Colin McRae Rally 3",
+                                          "url":  "https://www.youtube.com/watch?v=g24Dv-Z4qGA",
+                                          "note":  "Dane sprzedażowe ponad 5 mln egzemplarzy pierwszych dwóch części do 2002 r., pierwsze miejsca w ponad 20 krajach oraz relacje Guya Wildaya, Nicky\u0027ego Grista i Colina McRae."
+                                      },
+                                      {
+                                          "title":  "BBC (archiwum YouTube): Racing Legends: Colin McRae",
+                                          "url":  "https://www.youtube.com/watch?v=T9DC8CWSgb8",
+                                          "note":  "Sylwetka kierowcy, przydomek Colin McCrash, zasada jazdy na pełnym gazie oraz przekroczenie 10 mln sprzedanych sztuk całej serii."
+                                      }
+                                  ]
+                    },
+                    {
+                        "category":  "Oficjalne komunikaty, sądy, statystyki i harmonogramy EA (2000 do 2026)",
+                        "items":  [
+                                      {
+                                          "title":  "Codemasters / GamesPress (13.06.2000): wyniki Chart Track po premierze CMR 2.0",
+                                          "url":  "https://www.gamespress.com/Colin-McRae-Rally-20-97550",
+                                          "note":  "Pierwsze miejsce na brytyjskiej liście wszystkich platform w 3 dni, trzykrotnie wyższa sprzedaż niż Pokemony oraz równoczesne zwycięstwo Colina McRae w Rajdzie Akropolu."
+                                      },
+                                      {
+                                          "title":  "CD Projekt / GRYOnline.pl (04.12.2003): premiera eXtra Gra 100% Sportu: Colin McRae Rally 2.0 za 19,99 zł",
+                                          "url":  "https://www.gry-online.pl/newsroom/extra-gra-100-sportu-colin-mcrae-rally-20-dzis-premiera/z72bab",
+                                          "note":  "Oficjalny komunikat o kioskowym wydaniu gry z instrukcją i magazynem w cenie 19,99 zł."
+                                      },
+                                      {
+                                          "title":  "Irish Examiner (07.09.2011): raport z orzeczenia Lanark Sheriff Court (sędzia Nikola Stewart)",
+                                          "url":  "https://www.irishexaminer.com/news/arid-20166660.html",
+                                          "note":  "Ustalenia po 16 dniach przesłuchań Fatal Accident Inquiry w sprawie katastrofy śmigłowca Eurocopter Squirrel z 15 września 2007 r."
+                                      },
+                                      {
+                                          "title":  "EA Sports / Codemasters WRC (30.04.2025): WRC Development Update",
+                                          "url":  "https://www.ea.com/games/ea-sports-wrc/wrc-24/news/wrc-development-update",
+                                          "note":  "Oficjalne zakończenie prac nad licencją WRC po dodatku Hard Chargers oraz bezterminowe wstrzymanie przyszłych gier rajdowych."
+                                      },
+                                      {
+                                          "title":  "Electronic Arts: oficjalna lista wyłączeń usług sieciowych (wersja angielska)",
+                                          "url":  "https://www.ea.com/legal/service-updates/a-h",
+                                          "note":  "Zweryfikowane daty wyłączeń: 8 XI 2025 (DiRT 3, DiRT Showdown, GRID 2, GRID Autosport), 19 XII 2025 (GRID 2019), 8 VII 2026 (strona DiRT Rally 2.0 i Racenet Clubs), 11 IX 2026 (GRID Legends)."
+                                      }
+                                  ]
+                    },
+                    {
+                        "category":  "Archiwa prasy, polska dystrybucja i relacje branżowe (2000 do 2026)",
+                        "items":  [
+                                      {
+                                          "title":  "Marcin Bójko, Polygamia.pl (archiwum): recenzja i specyfikacja polskiej edycji PC",
+                                          "url":  "https://polygamia.pl/colin-mcrae-rally-2-0,6561897879259265a",
+                                          "note":  "Cena premierowa 99 zł, minimalne wymagania (Pentium 233 MMX, 32 MB RAM, karta 3D 8 MB) oraz obserwacja o przewadze jazdy ze słuchu z komendami Hołowczyca nad ikonami na ekranie."
+                                      },
+                                      {
+                                          "title":  "Dubbingpedia: obsada i ekipa polskiej wersji Colin McRae Rally 2.0 (20.12.2000)",
+                                          "url":  "https://dubbingpedia.pl/wiki/Colin_McRae_Rally_2.0",
+                                          "note":  "Kierownictwo projektu Marcin Iwiński (CD Projekt), rola pilota Krzysztof Hołowczyc, zespół tłumaczeń Albion Localisations."
+                                      },
+                                      {
+                                          "title":  "Katalog pełnych wersji gier z budżetowych serii i czasopism (danielgabrys.eu)",
+                                          "url":  "https://danielgabrys.eu/lista-pelnych-wersji-gier-z-budzetowych-serii-i-czasopism/",
+                                          "note":  "Reedycje w Polsce: Fajna Cena, eXtra Gra 100% Sportu, Nowa eXtra Klasyka oraz pełna wersja na płycie miesięcznika Play 1/2005."
+                                      },
+                                      {
+                                          "title":  "Ziemowit Ochapski, LegendySportu.pl: retrospekcja Colin McRae Rally 2.0",
+                                          "url":  "https://legendysportu.pl/retrospekcja-colin-mcrae-rally-2-0/",
+                                          "note":  "Wypowiedzi Krzysztofa Hołowczyca (m.in. ocena poziomu trudności Richard Burns Rally), Colina McRae oraz Roberta Kubicy."
+                                      },
+                                      {
+                                          "title":  "Interia Sport oraz Gaming Society: epizod esportowy Roberta Kubicy (luty 2005)",
+                                          "url":  "https://sport.interia.pl/f1/news-kubica-zostal-mistrzem-polski-potem-padly-oskarzenia-o-oszus,nId,22454790",
+                                          "note":  "Przebieg II Mistrzostw Polski w Colin McRae Rally 2005 w Warszawie (ok. 400 uczestników, korekta błędu 1 minuty, wygrana o 0,7 s, oddanie nagród) i wspomnienie Kubicy o Mini Cooperze w Kenii w CMR 2.0."
+                                      },
+                                      {
+                                          "title":  "Tom Sykes, PC Gamer (06.08.2014): afera z mobilnym portem Colin McRae Rally na Steamie",
+                                          "url":  "https://www.pcgamer.com/colin-mcrae-rally-steam-release-might-not-be-what-you-were/",
+                                          "note":  "Brak informacji o mobilnym pochodzeniu portu z 2013 r. (30 tras w 3 lokacjach) i bezwarunkowe zwroty Valve do 19 sierpnia 2014 r."
+                                      },
+                                      {
+                                          "title":  "Andy Robinson, VGC (03.05.2025): zwolnienia w Codemasters po wstrzymaniu serii rajdowych",
+                                          "url":  "https://www.videogameschronicle.com/news/codemasters-confirms-layoffs-as-ea-owned-studio-shifts-focus-away-from-beloved-rally-games/",
+                                          "note":  "Potwierdzenie redukcji etatów i przesuwania części zespołu do innych działów EA Sports."
+                                      },
+                                      {
+                                          "title":  "Christian Pieniazek, Gamepressure (06.10.2025): przyspieszenie wyłączenia serwerów gier Codemasters",
+                                          "url":  "https://www.gamepressure.com/newsroom/ea-shuts-down-servers-for-more-games-you-have-the-last-month-to-g/z4870e",
+                                          "note":  "Przesunięcie wyłączenia serwerów DiRT 3, DiRT Showdown, GRID 2 i GRID Autosport z marca 2026 na 8 listopada 2025 r."
+                                      },
+                                      {
+                                          "title":  "Gram.pl (07.12.2026), CD Action (08.12.2026), Interia Gry (XII 2026): niedostępne profile Codemasters, DiRT i GRID na X",
+                                          "url":  "https://www.gram.pl/news/ea-zaplacilo-za-tworcow-colin-mcrae-rally-1-2-mld-dolarow-dzis-gracze-obawiaja-sie-o-przyszlosc-studia",
+                                          "note":  "Stan marek w 40. rocznicę studia, wcześniejsza zmiana @dirtgame (2022) i aktywna strona WWW oraz plany wobec serii F1 (dodatek zamiast F1 26, kolejna pełna gra w 2027)."
+                                      },
+                                      {
+                                          "title":  "Chance Townsend, Mashable (16.12.2026): wykup EA za 55 mld dol. i nowy holding Savvy Entertainment",
+                                          "url":  "https://mashable.com/tech/saudi-arabia-pif-move-ea-into-new-company-savvy-entertainment",
+                                          "note":  "Zamknięcie wykupu lewarowanego 4 sierpnia 2026 r. z ok. 20 mld dol. długu oraz ogłoszenie przez saudyjski PIF przeniesienia EA obok Scopely i ESL FACEIT Group pod kierownictwem Andrew Wilsona."
+                                      }
+                                  ]
+                    },
+                    {
+                        "category":  "Projekty otwartego kodu (2025 i 2026)",
+                        "items":  [
+                                      {
+                                          "title":  "GitHub: CMR2Decomp (rekonstrukcja kodu źródłowego PC Colin McRae Rally 2.0)",
+                                          "url":  "https://github.com/CMR2Decomp/CMR2Decomp",
+                                          "note":  "Otwarty projekt dekompilacji oryginalnego pliku wykonywalnego gry z 2000 roku."
+                                      },
+                                      {
+                                          "title":  "GitHub: OpenCMR2 (natywny port oparty na SDL3, październik i grudzień 2026)",
+                                          "url":  "https://github.com/pablocpas/OpenCMR2",
+                                          "note":  "Natywny kod pod Windows, Linux, macOS i Android, panoramiczny obraz, wyostrzone ikony, zgodność fizyki przy 240 FPS oraz tryb sieciowy po LAN i internecie przez UDP z wykorzystaniem oryginalnych plików płyty."
+                                      }
+                                  ]
+                    }
+                ],
+    "montageCredits":  [
+                           {
+                               "category":  "Colin McRae Rally, OpenCMR2 i gry rajdowe z epoki (cytat ilustracyjny)",
+                               "items":  [
+                                             {
+                                                 "title":  "Colin McRae Rally - Android GamePlay HD",
+                                                 "url":  "https://www.youtube.com/watch?v=Jd_JCCt3o7Q",
+                                                 "meta":  "2014 · Yazziknik"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally - Now in HD",
+                                                 "url":  "https://www.youtube.com/watch?v=JgsghMG20xA",
+                                                 "meta":  "2014 · EA SPORTS WRC (dawniej Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 04 – The Works (płyta XboxGamer UK)",
+                                                 "url":  "https://www.youtube.com/watch?v=-klleSIL7-k",
+                                                 "meta":  "2003 · XboxGamer (UK) DVD Archive (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally PS1 Gameplay HD (ePSXe)z 1295 s)",
+                                                 "url":  "https://www.youtube.com/watch?v=y5qxCsWLFtw",
+                                                 "meta":  "1998 (gra) · xTimelessGaming"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 #5 Championship Novice: Australia [1080p 60FPS PL ver]",
+                                                 "url":  "https://www.youtube.com/watch?v=VLhIV6741_Q",
+                                                 "meta":  "2000 (gra) · Gameplay Emporium (zapis gry; oryginał: gra Codemasters 2000, wyd. PL CD Projekt)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 – Commercial (2000)",
+                                                 "url":  "https://www.youtube.com/watch?v=CANIYrcdlaI",
+                                                 "meta":  "2000 · Retro House (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 – polski dubbing pilota",
+                                                 "url":  "https://www.youtube.com/watch?v=xFEowbi5uZc",
+                                                 "meta":  "2000 · HevMdk (zapis gry, wersja PL CD Projekt)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 – Rajd Finlandii (wersja PL)",
+                                                 "url":  "https://www.youtube.com/watch?v=kW0KPClXYWk",
+                                                 "meta":  "2000 · ArtKoval (zapis gry)"
+                                             },
+                                             {
+                                                 "title":  "CMR 2.0 Finlandia Peugeot 206",
+                                                 "url":  "https://www.youtube.com/watch?v=3AIF8r54ie4",
+                                                 "meta":  "2000 (gra) · Race07 (kopia)"
+                                             },
+                                             {
+                                                 "title":  "CMR 2.0 Grecja Ford Focusz 1859 s)",
+                                                 "url":  "https://www.youtube.com/watch?v=qBdj-pllv70",
+                                                 "meta":  "2000 (gra) · Viper Daytona (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 – full game",
+                                                 "url":  "https://www.youtube.com/watch?v=kx5Ng1F3EzQ",
+                                                 "meta":  "2000 · HDW – Hard Difficulty Walkthroughs (zapis gry PC)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 – Rajd Kenii (wersja PL)",
+                                                 "url":  "https://www.youtube.com/watch?v=W86TPRyEngc",
+                                                 "meta":  "2000 · ArtKoval (zapis gry)"
+                                             },
+                                             {
+                                                 "title":  "CMR 2.0 Kenia Mini Cooperz 789 s)",
+                                                 "url":  "https://www.youtube.com/watch?v=gleKcr4vYrU",
+                                                 "meta":  "2000 (gra) · Viper Daytona (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 PC 4K gameplay",
+                                                 "url":  "https://www.youtube.com/watch?v=HrdFJYogNAA",
+                                                 "meta":  "2000 (gra) · Levan (kopia; oryginał: gra Codemasters 2000)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0",
+                                                 "url":  "https://www.youtube.com/watch?v=a0PtPm_8dLw",
+                                                 "meta":  "RETAIL (fragment 0-600 z 1347 s) · PC HD Gameplay"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 (PC) – Gameplay",
+                                                 "url":  "https://www.youtube.com/watch?v=xIlPMPC3l94",
+                                                 "meta":  "No Commentary Gameplays · No Commentary (fragment 0-360 z 1233 s)"
+                                             },
+                                             {
+                                                 "title":  "Testing Old Games on Linux // Colin McRae Rally 2.0",
+                                                 "url":  "https://www.youtube.com/watch?v=6YM_6QskQKo",
+                                                 "meta":  "2025-2026 · essi2"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 PL (bez komentarza)",
+                                                 "url":  "https://www.youtube.com/watch?v=qUUiqhsazoc",
+                                                 "meta":  "2000 (gra) · Zatoka Polaków (kopia; oryginał: gra Codemasters 2000, wyd. PL CD Projekt)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 PlayStation PAL – attract mode",
+                                                 "url":  "https://archive.org/details/colin-mc-rae-rally-2.0-play-station-pal-gameplay-full-demostration-attract-mode-",
+                                                 "meta":  "2000 · Internet Archive"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 PS1 Gameplay HD (ePSXe)z 1372 s)",
+                                                 "url":  "https://www.youtube.com/watch?v=P_rTT4SuMiQ",
+                                                 "meta":  "2000 (gra) · xTimelessGaming"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 PS1 – split screen",
+                                                 "url":  "https://www.youtube.com/watch?v=k4qRwOyvXCo",
+                                                 "meta":  "2000 · SNB Games (zapis gry)"
+                                             },
+                                             {
+                                                 "title":  "PSX Longplay [546] Colin McRae Rally 2.0",
+                                                 "url":  "https://archive.org/details/PSX_Longplay_546_Colin_McRae_Rally_2",
+                                                 "meta":  "2000 · World of Longplays / Internet Archive"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 – Finland (Mini)",
+                                                 "url":  "https://www.youtube.com/watch?v=WDfnZpqsMQc",
+                                                 "meta":  "2000 · TPL Motorsport (zapis gry)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 – Rajd Wielkiej Brytanii (wersja PL)",
+                                                 "url":  "https://www.youtube.com/watch?v=LZvlseBzwUI",
+                                                 "meta":  "2000 · ArtKoval (zapis gry)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2005 intro",
+                                                 "url":  "https://www.youtube.com/watch?v=knMhqmJoiUI",
+                                                 "meta":  "2004 · MFAS (kopia; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2005 PL (bez komentarzaz 1909 s)",
+                                                 "url":  "https://www.youtube.com/watch?v=SRtny16tBSw",
+                                                 "meta":  "2004 (gra) · Zatoka Polaków (kopia; oryginał gra Codemasters 2004)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2005 trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=ZWzDyfKn4Lc",
+                                                 "meta":  "2004 · RaceSimCentral (kopia; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "Colin Mcrae Rally 2005 (Xbox)",
+                                                 "url":  "https://www.youtube.com/watch?v=1AEgTYkSBSk",
+                                                 "meta":  "Championship · Part 3"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally [2014] (PC) - Gameplay, No Commentary",
+                                                 "url":  "https://www.youtube.com/watch?v=tRrMOYUKcqM",
+                                                 "meta":  "2014 · No Commentary Gameplays"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally [PC] 2014 Greece Rally 1 Championship Subaru Impreza",
+                                                 "url":  "https://www.youtube.com/watch?v=5i1woArznIA",
+                                                 "meta":  "2014 · NiZZULiVΞ"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 3 – Game Trailer (2002)",
+                                                 "url":  "https://www.youtube.com/watch?v=GkEzFG6tkfI",
+                                                 "meta":  "2002 · barbarianbros (kopia; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "zwiastun Colin McRae Rally 3",
+                                                 "url":  "https://archive.org/details/newitem_5-26-08-2024",
+                                                 "meta":  "2002 · archive.org (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 OpenCMR2 PC Recomp (2026)",
+                                                 "url":  "https://www.youtube.com/watch?v=8lRGQ2cHWpU",
+                                                 "meta":  "2026 · TallaK"
+                                             },
+                                             {
+                                                 "title":  "OpenCMR2 na Androidzie",
+                                                 "url":  "https://www.youtube.com/watch?v=Y3cBXazNbzQ",
+                                                 "meta":  "2026 · tiggerman"
+                                             },
+                                             {
+                                                 "title":  "OpenCMR2 (fanowski port PC Colin McRae Rally 2.0) – gameplay",
+                                                 "url":  "https://www.youtube.com/watch?v=W8Zf1acpFKQ",
+                                                 "meta":  "2025/2026 · kanał gamingowy (nagranie ekranu)"
+                                             },
+                                             {
+                                                 "title":  "OpenCMR2 – instalacja i gameplay",
+                                                 "url":  "https://www.youtube.com/watch?v=sLnOyzhmp6A",
+                                                 "meta":  "2025/2026 · JustJamie (nagranie ekranu)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 (OpenCMR2) Native Linux",
+                                                 "url":  "https://www.youtube.com/watch?v=wwXaFAgEBzU",
+                                                 "meta":  "2026 · essi2"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Rally 2.0 PC Recomp 4K 120FPS",
+                                                 "url":  "https://www.youtube.com/watch?v=YHNDBlsPtr0",
+                                                 "meta":  "2026 · PC Recomps"
+                                             },
+                                             {
+                                                 "title":  "OpenCMR2 first look",
+                                                 "url":  "https://www.youtube.com/watch?v=xaqQYYpYuug",
+                                                 "meta":  "2026 · SmartWargames"
+                                             },
+                                             {
+                                                 "title":  "PSM2 interviews Guy Wilday about „Colin McRae Rally 3”",
+                                                 "url":  "https://www.youtube.com/watch?v=-V5r9z7EWUg",
+                                                 "meta":  "2002 · House of Video Games (kopia płyty PSM2)"
+                                             },
+                                             {
+                                                 "title":  "Richard Burns Rally E3 2004 trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=CPPRHF4YcK8",
+                                                 "meta":  "2004 · kopia YT (oryginał SCi/Warthog)"
+                                             },
+                                             {
+                                                 "title":  "Richard Burns Rally features trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=rD66_ugCPL8",
+                                                 "meta":  "2004 · kopia YT (oryginał SCi/Warthog)"
+                                             }
+                                         ]
+                           },
+                           {
+                               "category":  "Zwiastuny i materiały promocyjne serii DiRT, EA SPORTS WRC, F1, GRID i innych gier",
+                               "items":  [
+                                             {
+                                                 "title":  "Burnout Paradise Remastered Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=BS6U6iU3jPk",
+                                                 "meta":  "2018 · EA"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae: DIRT E3 (2007) trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=b_hL0-ug3xY",
+                                                 "meta":  "2007 · Retro Game Trailers (kopia 1:1; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae: DiRT – Offroad Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=GhZn7p9_xKU",
+                                                 "meta":  "2007 · GameTrailers"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae: DiRT (PS3) intro",
+                                                 "url":  "https://www.youtube.com/watch?v=IjTDnN41UqQ",
+                                                 "meta":  "2007 · IGN"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally Dev Diary [US]",
+                                                 "url":  "https://www.youtube.com/watch?v=TbU6GUDgRMk",
+                                                 "meta":  "2015 · EA SPORTS WRC (dawniej Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally Early Access gameplay Greece",
+                                                 "url":  "https://www.youtube.com/watch?v=mWoogmRAQD8",
+                                                 "meta":  "2015 · AEvision"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally launch trailer (Early Access)",
+                                                 "url":  "https://www.youtube.com/watch?v=bVdgJKoY-6Y",
+                                                 "meta":  "2015 · Codemasters"
+                                             },
+                                             {
+                                                 "title":  "DiRT Showdown – zwiastun zapowiadający",
+                                                 "url":  "https://www.youtube.com/watch?v=2nCQLv-wAy8",
+                                                 "meta":  "2011 · DiRT Showdown (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "DiRT Showdown – launch trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=7JHxfFFBuOI",
+                                                 "meta":  "2012 · VG247 (kopia; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae: DiRT 2 Studio Tour",
+                                                 "url":  "https://www.youtube.com/watch?v=Q71ICXjfe7U",
+                                                 "meta":  "2009 · NeoGamer (kopia; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "DiRT 2 – hołd dla Colina McRae (nagranie z gry)",
+                                                 "url":  "https://www.youtube.com/watch?v=cCQzE11ahUU",
+                                                 "meta":  "2009 · Sir Pimenta (kopia; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae: DiRT 2 (menu i zwiastun)",
+                                                 "url":  "https://www.youtube.com/watch?v=FPN_4nt8WnM",
+                                                 "meta":  "2009 · Codemasters"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae: DiRT 2 trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=ciYRLZZ0HYE",
+                                                 "meta":  "2009 · SkitCreep (kopia; oryginał Codemasters/AMD)"
+                                             },
+                                             {
+                                                 "title":  "DiRT 3 Complete Edition trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=96HGhKRcCh0",
+                                                 "meta":  "2012 · kopia oficjalnego zwiastuna Codemasters"
+                                             },
+                                             {
+                                                 "title":  "DiRT 3 – Ken Block on Gymkhana",
+                                                 "url":  "https://www.youtube.com/watch?v=wnTczOm56t0",
+                                                 "meta":  "2010 · DiRT 3 (oficjalny kanał gry)"
+                                             },
+                                             {
+                                                 "title":  "DiRT 3 – zwiastun zapowiadający",
+                                                 "url":  "https://www.youtube.com/watch?v=PJMAUDXKjwA",
+                                                 "meta":  "2010 · IGN"
+                                             },
+                                             {
+                                                 "title":  "DIRT 5 announce trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=4sU1G2sXRHQ",
+                                                 "meta":  "2020 · EA SPORTS WRC (dawniej Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally 2.0 - DRIVER\u0027S EYE VIEW Gameplay Australia",
+                                                 "url":  "https://www.youtube.com/watch?v=8HdVfdAr53o",
+                                                 "meta":  "2019 · Project Sim Racing"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally 2.0 Colin McRae: FLAT OUT – announce",
+                                                 "url":  "https://www.youtube.com/watch?v=QHYxBHX_u8w",
+                                                 "meta":  "2020 · EA SPORTS WRC (dawniej Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally 2.0 Colin McRae: FLAT OUT – available now",
+                                                 "url":  "https://www.youtube.com/watch?v=Nj2koAn-6q8",
+                                                 "meta":  "2020 · EA SPORTS WRC (dawniej Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "Launch Trailer - DiRT Rally 2.0 [UK]",
+                                                 "url":  "https://www.youtube.com/watch?v=VUxbGko06I8",
+                                                 "meta":  "2019 · EA SPORTS WRC (dawniej Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally 2.0 - Rally Through the Ages",
+                                                 "url":  "https://www.youtube.com/watch?v=KPc4NSsnUss",
+                                                 "meta":  "2019 · PlayStation Europe"
+                                             },
+                                             {
+                                                 "title":  "EA SPORTS WRC Gameplay Deep Dive",
+                                                 "url":  "https://www.youtube.com/watch?v=nICW6VlLPvk",
+                                                 "meta":  "2023 · EA SPORTS WRC"
+                                             },
+                                             {
+                                                 "title":  "EA Sports WRC Gameplay (PC UHD) [4K60FPS]",
+                                                 "url":  "https://www.youtube.com/watch?v=ivtFSwc1rbk",
+                                                 "meta":  "2023 · Throneful"
+                                             },
+                                             {
+                                                 "title":  "EA SPORTS WRC Official Launch Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=JFy_cWefBtQ",
+                                                 "meta":  "2023 · EA SPORTS WRC"
+                                             },
+                                             {
+                                                 "title":  "EA SPORTS WRC reveal trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=uZfLyIC9vuQ",
+                                                 "meta":  "2023 · EA SPORTS WRC"
+                                             },
+                                             {
+                                                 "title":  "EA SPORTS WRC • Season 2 Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=rKhw4RVrQeQ",
+                                                 "meta":  "2023 · EA SPORTS WRC"
+                                             },
+                                             {
+                                                 "title":  "EA SPORTS WRC – Season 5 Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=XqLab5hp3Rs",
+                                                 "meta":  "2024 · EA SPORTS WRC (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "F1 2018 (2018) - \u0027Developer Diaries\u0027",
+                                                 "url":  "https://www.youtube.com/watch?v=TSzp7pw_Bus",
+                                                 "meta":  "2018 · kopia: Searching For Other Players (oficjalne dzienniki Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "F1 2020 Launch Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=7fxK61tUJAM",
+                                                 "meta":  "2020 · Codemasters"
+                                             },
+                                             {
+                                                 "title":  "F1 2021 Features Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=S985xPL9Xn0",
+                                                 "meta":  "2021 · EA SPORTS F1"
+                                             },
+                                             {
+                                                 "title":  "F1 25 – 2026 Season Pack trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=tL2nzLFIcXg",
+                                                 "meta":  "2026 · EA SPORTS F1"
+                                             },
+                                             {
+                                                 "title":  "F1 25 Official Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=u5rWBgBjDsc",
+                                                 "meta":  "2025 · EA SPORTS F1"
+                                             },
+                                             {
+                                                 "title":  "Grid Autosport - Announcement (English Trailer)",
+                                                 "url":  "https://www.youtube.com/watch?v=a9jaWl0NEvI",
+                                                 "meta":  "2014 · BANDAI NAMCO Europe"
+                                             },
+                                             {
+                                                 "title":  "GRID Autosport Launch Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=HjkAYhXSa2k",
+                                                 "meta":  "2014 · Bandai Namco Entertainment America"
+                                             },
+                                             {
+                                                 "title":  "GRID 2 Announcement Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=ni4RfT4WaSw",
+                                                 "meta":  "2012 · Codemasters"
+                                             },
+                                             {
+                                                 "title":  "GRID 2 Launch Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=Oz1HVhKJL-4",
+                                                 "meta":  "2013 · Codemasters"
+                                             },
+                                             {
+                                                 "title":  "GRID (2019) gameplay, bez komentarza",
+                                                 "url":  "https://www.youtube.com/watch?v=1AYCdR0km_w",
+                                                 "meta":  "2019 · Throneful (KVG)"
+                                             },
+                                             {
+                                                 "title":  "Grid - Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=Xegucm3wcOU",
+                                                 "meta":  "2019 · IGN (kopia oficjalnego zwiastuna Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "GRID Legends Launch Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=s1Di9S4bw9I",
+                                                 "meta":  "2022 · Electronic Arts"
+                                             },
+                                             {
+                                                 "title":  "Need for Speed Heat Official Gameplay Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=04KPiGmC7Lc",
+                                                 "meta":  "2019 · Need for Speed"
+                                             },
+                                             {
+                                                 "title":  "Need for Speed Unbound Official Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=H2Y8XCe7F9E",
+                                                 "meta":  "2022 · Need for Speed"
+                                             },
+                                             {
+                                                 "title":  "Pokémon GO – oficjalny spot",
+                                                 "url":  "https://www.youtube.com/watch?v=2sj2iQyBTQs",
+                                                 "meta":  "Pokémon GO"
+                                             },
+                                             {
+                                                 "title":  "Pokémon Red \u0026 Blue GB TV Commercial „Bus to Hell”",
+                                                 "url":  "https://www.youtube.com/watch?v=OTmQGL72Ohc",
+                                                 "meta":  "ok. 1999 · Foulowe59 (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Project CARS 3 Announce Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=YkiZijDDG_Y",
+                                                 "meta":  "2020 · Project CARS"
+                                             },
+                                             {
+                                                 "title":  "Arcade Longplay [249] SEGA Rally Championship 1995",
+                                                 "url":  "https://www.youtube.com/watch?v=6REoftI1lbQ",
+                                                 "meta":  "1995 · World of Longplays (zapis z płyty automatu, nie telefon)"
+                                             },
+                                             {
+                                                 "title":  "V-Rally 2 (PS1) 1999. Intro movie \\ menu",
+                                                 "url":  "https://www.youtube.com/watch?v=kItLCBZlkIc",
+                                                 "meta":  "1999 · History of Need For Speed (zapis gry Infogrames/Eden)"
+                                             },
+                                             {
+                                                 "title":  "Wiedźmin 3: Dziki Gon – Launch Cinematic",
+                                                 "url":  "https://www.youtube.com/watch?v=1-l29HlKkXU",
+                                                 "meta":  "2015 · The Witcher (oficjalny, CD PROJEKT RED)"
+                                             },
+                                             {
+                                                 "title":  "World Rally Championship [PS2] – Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=MxfIlkhw_uU",
+                                                 "meta":  "2001 · Old Dusty Games (kopia)"
+                                             },
+                                             {
+                                                 "title":  "EA SPORTS WRC 24 Hard Chargers reveal",
+                                                 "url":  "https://www.youtube.com/watch?v=sxgUjMBcmBc",
+                                                 "meta":  "2024 · EA SPORTS WRC"
+                                             },
+                                             {
+                                                 "title":  "WRC 24 – Le Maestros Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=LRX-LmvuOqU",
+                                                 "meta":  "2024 · EA SPORTS WRC (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "EA SPORTS WRC 24 Season Expansion - Reveal Trailer",
+                                                 "url":  "https://www.youtube.com/watch?v=EEheXDw8ojE",
+                                                 "meta":  "2024 · EA SPORTS WRC"
+                                             }
+                                         ]
+                           },
+                           {
+                               "category":  "Archiwalne relacje rajdowe, wywiady i materiały o bohaterach odcinka",
+                               "items":  [
+                                             {
+                                                 "title":  "McRae wins the Acropolis Rally 1996",
+                                                 "url":  "https://www.youtube.com/watch?v=sJHWTCnWMfc",
+                                                 "meta":  "1996 · Duke Video (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "World Record - Mount Everest AS350 B3 landing and take off",
+                                                 "url":  "https://www.youtube.com/watch?v=WXNXSvnCtKA",
+                                                 "meta":  "2005 · Airbus Helicopters (oficjalny; materiał Eurocopter 2005)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae winning the WRC Championship title in 1995",
+                                                 "url":  "https://www.youtube.com/watch?v=dSHKrqtGRF8",
+                                                 "meta":  "1995 · Duke Video (oficjalny wydawca)"
+                                             },
+                                             {
+                                                 "title":  "The History of the Ecureuil family",
+                                                 "url":  "https://www.youtube.com/watch?v=Fxnw8NCUWNM",
+                                                 "meta":  "2017 (archiwa od lat 70.) · Airbus Helicopters (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "COLIN McRAE – Epic Rally Drives: Rally Finland 1992",
+                                                 "url":  "https://www.youtube.com/watch?v=EYFWf_thxUY",
+                                                 "meta":  "1992 · FIA World Rally Championship (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "A Classic McRae Rally – Told By Nicky Grist",
+                                                 "url":  "https://www.youtube.com/watch?v=f2_XujSP5iI",
+                                                 "meta":  "2020-te / 1998 · Nicky Grist Motorsports (kanał Grista; archiwum TV z logo 21)"
+                                             },
+                                             {
+                                                 "title":  "1996 Rally Indonesia recce feature with Kankkunen/Grist",
+                                                 "url":  "https://www.youtube.com/watch?v=i14FbFr55gA",
+                                                 "meta":  "1996 · VHS Rallies (kopia; oryginał: film promocyjny Marlboro, Toyota Castrol Team)"
+                                             },
+                                             {
+                                                 "title":  "Krzysztof Hołowczyc - codrive po sezonie 1995 - relacja w „Pełnym Gazem”",
+                                                 "url":  "https://www.youtube.com/watch?v=3GV_bJhgu0I",
+                                                 "meta":  "1995 · MKTV PL (reupload TV; oryginał: program „Pełnym Gazem”)"
+                                             },
+                                             {
+                                                 "title":  "Hołowczyc – Rajd Cypru 2000, onboard",
+                                                 "url":  "https://www.youtube.com/watch?v=kkYDNELYAgI",
+                                                 "meta":  "2000 · jedrek 555 Rally TV (reupload TV)"
+                                             },
+                                             {
+                                                 "title":  "Hołowczyc CRASH Cyprus Rally 2000 WRC",
+                                                 "url":  "https://www.youtube.com/watch?v=of-ik5CBwrM",
+                                                 "meta":  "2000 · Rallylodix (reupload relacji TV)"
+                                             },
+                                             {
+                                                 "title":  "Droga do mistrza Europy 1997 – Krzysztof Hołowczyc",
+                                                 "url":  "https://www.youtube.com/watch?v=LFXxpYCHBPw",
+                                                 "meta":  "1997 · Grzegorz Łośko (reupload, oryginał Polsat)"
+                                             },
+                                             {
+                                                 "title":  "Hołowczyc/Wisławski onboard, Rallye d\u0027Antibes 1995",
+                                                 "url":  "https://www.youtube.com/watch?v=T9ACV3JvuC0",
+                                                 "meta":  "1995 · MKTV (MK Production)"
+                                             },
+                                             {
+                                                 "title":  "Hołowczyc trening Szwecja 1996 (Polsat)",
+                                                 "url":  "https://www.youtube.com/watch?v=c6Q6Y3tRy-Y",
+                                                 "meta":  "1996 · Robecki (kopia; oryginał Polsat)"
+                                             },
+                                             {
+                                                 "title":  "Pełnym gazem – Rallye d\u0027Antibes 1995",
+                                                 "url":  "https://www.youtube.com/watch?v=mjzF1RyyPyc",
+                                                 "meta":  "1995 · MKTV PL (reupload TV)"
+                                             },
+                                             {
+                                                 "title":  "Grand Prix Makau F3 2005 (transmisja TV)",
+                                                 "url":  "https://www.youtube.com/watch?v=t_gwFIp0QaM",
+                                                 "meta":  "2005 · alekjanny (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Lanark – Historical Landmarks Explored by Drone",
+                                                 "url":  "https://www.youtube.com/watch?v=-7MA68LQKLw",
+                                                 "meta":  "2026 · Historical Landmarks (autor nagrania)"
+                                             },
+                                             {
+                                                 "title":  "Grand Prix Makau F3 2005 (Eurosport)",
+                                                 "url":  "https://www.youtube.com/watch?v=hhADU0lZOQU",
+                                                 "meta":  "2005 · Lucas di Grassi (oficjalny kanał kierowcy)"
+                                             },
+                                             {
+                                                 "title":  "Tommi Mäkinen, Rajd Monte Carlo 1999",
+                                                 "url":  "https://www.youtube.com/watch?v=mFmZIq1PlYI",
+                                                 "meta":  "1999 · Archiwum WRC (YouTube)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Helicopter Crash (Sky News)",
+                                                 "url":  "https://www.youtube.com/watch?v=8-r1wRSXwf4",
+                                                 "meta":  "2007 · hunt98ter (kopia; oryginał Sky News)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae – materiał FIA WRC",
+                                                 "url":  "https://www.youtube.com/watch?v=iS9KkhKl_Zk",
+                                                 "meta":  "2000-2002 · FIA World Rally Championship (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "The McRae Family of Rally Drivers",
+                                                 "url":  "https://www.youtube.com/watch?v=k9OrEWjVfB4",
+                                                 "meta":  "lata 90. · Alan Colegrave, Pinnergate Productions"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Ford Focus, Rajd Wielkiej Brytanii 2000",
+                                                 "url":  "https://www.youtube.com/watch?v=ZJF7XX_o7YI",
+                                                 "meta":  "2000 · Passats de Canto (kopia; oryginał relacja TV Telesport)"
+                                             },
+                                             {
+                                                 "title":  "McRae/Grist – Rajd Argentyny 2000",
+                                                 "url":  "https://www.youtube.com/watch?v=rOTrUj7_SwI",
+                                                 "meta":  "2000 · fab gilmour (reupload TV WRC)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae – wywiady OPS2 (2004) i OXM (2007)",
+                                                 "url":  "https://www.youtube.com/watch?v=tS-sPQ_MKj4",
+                                                 "meta":  "2004/2007 · MSmtrspt (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Colin McRae Missing BBC Report",
+                                                 "url":  "https://www.youtube.com/watch?v=pGyqOdmjFqo",
+                                                 "meta":  "2007 · rallybase (kopia; oryginał BBC News)"
+                                             },
+                                             {
+                                                 "title":  "McRAE onboard Rally Argentina 2001 – Ford Focus RS WRC – FLAT OUTz 541 s",
+                                                 "url":  "https://www.youtube.com/watch?v=cZ5p3kC1ksA",
+                                                 "meta":  "2001 · FIA World Rally Championship (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "Mistrzostwa Polski w Colin McRae Rally 2005 (TVN Turbo)",
+                                                 "url":  "https://www.youtube.com/watch?v=oeq4taMzW8s",
+                                                 "meta":  "2005 · I gra gitara! - Dariusz Piątkowski (kopia; oryginał TVN Turbo)"
+                                             },
+                                             {
+                                                 "title":  "WRC Acropolis Rally 2000 – Archive",
+                                                 "url":  "https://www.youtube.com/watch?v=bvCIOmB6fAo",
+                                                 "meta":  "2000 · Pitlane.TV (kopia archiwalnej relacji TV)"
+                                             },
+                                             {
+                                                 "title":  "„Profesjonaliści – Rajdowcy” (TVP1, lata 90.)",
+                                                 "url":  "https://www.youtube.com/watch?v=ldkcUXfvJCk",
+                                                 "meta":  "lata 90. · Tomasz Piechowiak (kopia; oryginał TVP1)"
+                                             },
+                                             {
+                                                 "title":  "Acropolis Rally 1998",
+                                                 "url":  "https://www.youtube.com/watch?v=e36QMoNkF9U",
+                                                 "meta":  "Passats de Canto (kopia; oryginał Telesport) · WRC (Telesport)"
+                                             },
+                                             {
+                                                 "title":  "Rally New Zealand 1997",
+                                                 "url":  "https://www.youtube.com/watch?v=aW3ep44ufCM",
+                                                 "meta":  "Passats de Canto (kopia; oryginał Telesport) · WRC (Telesport)"
+                                             }
+                                         ]
+                           },
+                           {
+                               "category":  "Materiały korporacyjne, biznesowe i archiwa epoki (Codemasters, EA, Take Two, lata 90. i 2000.)",
+                               "items":  [
+                                             {
+                                                 "title":  "The 3Dfx Voodoo Difference",
+                                                 "url":  "https://archive.org/details/the-3-dfx-voodoo-difference-this-is-why-we-love-them",
+                                                 "meta":  "ok. 1997 · Internet Archive"
+                                             },
+                                             {
+                                                 "title":  "Reklama komputerów ADAX (TV, ok. 2000)",
+                                                 "url":  "https://www.youtube.com/watch?v=ScH0_IV9-uM",
+                                                 "meta":  "ok. 2000 · Let\u0027s go retro! (reupload, oryginał ADAX)"
+                                             },
+                                             {
+                                                 "title":  "EA CEO Andrew Wilson on earnings (CNBC Squawk on the Street)",
+                                                 "url":  "https://www.youtube.com/watch?v=0dQpvXFLmCA",
+                                                 "meta":  "2023 · CNBC Television"
+                                             },
+                                             {
+                                                 "title":  "DiRT Rally 2.0: Preview and interview with Codemasters CEO",
+                                                 "url":  "https://www.youtube.com/watch?v=2fTY7iS4xFE",
+                                                 "meta":  "2019 · Autosport (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "Bloomberg – EA 55 bln USD buyout",
+                                                 "url":  "https://www.youtube.com/watch?v=DNSrR34PFhQ",
+                                                 "meta":  "2025 · Bloomberg Television"
+                                             },
+                                             {
+                                                 "title":  "Andrew Wilson (EA CEO) w Bloomberg Technology",
+                                                 "url":  "https://www.youtube.com/watch?v=nNxtALpLkWg",
+                                                 "meta":  "2025 · Bloomberg Television"
+                                             },
+                                             {
+                                                 "title":  "Saudi Arabia\u0027s $55B gaming play (Bloomberg Intelligence)",
+                                                 "url":  "https://www.youtube.com/watch?v=bX8D75l2KAY",
+                                                 "meta":  "2025 · Bloomberg Originals"
+                                             },
+                                             {
+                                                 "title":  "Electronic Arts acquired in $55 billion deal, largest private buyout in history",
+                                                 "url":  "https://www.youtube.com/watch?v=GYn3sYXuh0U",
+                                                 "meta":  "2025 · CBS News (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "EA to be taken private by PIF, Silver Lake and Affinity for $55B",
+                                                 "url":  "https://www.youtube.com/watch?v=5_XciO4pogw",
+                                                 "meta":  "2025 · CNBC Television"
+                                             },
+                                             {
+                                                 "title":  "Take-Two interactive CEO on releasing new consoles and its Codemasters acquisition",
+                                                 "url":  "https://www.youtube.com/watch?v=1W7UUOUgdY8",
+                                                 "meta":  "2020 · CNBC Television"
+                                             },
+                                             {
+                                                 "title":  "Codemasters – The early years – corporate promotional video 1991",
+                                                 "url":  "https://www.youtube.com/watch?v=zPJFCvAA0l0",
+                                                 "meta":  "1991 · 80er Kanal Germany (kopia)"
+                                             },
+                                             {
+                                                 "title":  "Codemasters – Promo Video (2003)",
+                                                 "url":  "https://www.youtube.com/watch?v=DO11s4qVQNI",
+                                                 "meta":  "2003 · The Archive Creator (kopia; oryginał Codemasters)"
+                                             },
+                                             {
+                                                 "title":  "EA Codemasters – Home of Iconic Racing Games, Southam Studio From Above 2025",
+                                                 "url":  "https://www.youtube.com/watch?v=8z__yhP3UXA",
+                                                 "meta":  "2025 · 62 SKIES"
+                                             },
+                                             {
+                                                 "title":  "Codemasters Studio Tour",
+                                                 "url":  "https://www.youtube.com/watch?v=Tl751qc6HvI",
+                                                 "meta":  "ok. 2010 · x360aNews"
+                                             },
+                                             {
+                                                 "title":  "Working in Games: YGD visits EA Criterion Games",
+                                                 "url":  "https://www.youtube.com/watch?v=nAkgc_yzArw",
+                                                 "meta":  "2017 · Young BAFTA"
+                                             },
+                                             {
+                                                 "title":  "EA Play Live 2021 – segment Codemasters",
+                                                 "url":  "https://www.youtube.com/watch?v=PSQtGiYIiVM",
+                                                 "meta":  "22 lipca 2021 · SpottinGames (kopia 1:1; oryginał: transmisja EA Play Live 2021, Electronic Arts, EIeQnMKFNIY, 3437 s – wspólny limit z oryginałem)"
+                                             },
+                                             {
+                                                 "title":  "EA Redwood Shores - Studio Tour (HD)",
+                                                 "url":  "https://www.youtube.com/watch?v=vGMPtNC9ikE",
+                                                 "meta":  "ok. 2010 · Multiplayer.it"
+                                             },
+                                             {
+                                                 "title":  "Steam Gamers Get Refunds Over Misleading Game - The Know",
+                                                 "url":  "https://www.youtube.com/watch?v=2pcsAjVV_0o",
+                                                 "meta":  "2014 · Inside Gaming"
+                                             },
+                                             {
+                                                 "title":  "Working at EA",
+                                                 "url":  "https://www.youtube.com/watch?v=dPrzXFY8VLI",
+                                                 "meta":  "InsideEA (oficjalny kanał EA) · Passion (https://www.youtube.com/watch?v=dPrzXFY8VLI)"
+                                             },
+                                             {
+                                                 "title":  "Intel Pentium Processor MMX advert – ITV 4 March 1997",
+                                                 "url":  "https://www.youtube.com/watch?v=oMki5ICbuJ8",
+                                                 "meta":  "1997 · Only Adverts! (kopia)"
+                                             },
+                                             {
+                                                 "title":  "It\u0027s a Living: The Darlings of Codemasters",
+                                                 "url":  "https://www.youtube.com/watch?v=kEVe2WPiheU",
+                                                 "meta":  "lata 90. · DizzysDad (kopia; oryginał ITV)"
+                                             },
+                                             {
+                                                 "title":  "Marcin Iwiński – wywiad (2011)",
+                                                 "url":  "https://www.youtube.com/watch?v=C5TgqZzTj28",
+                                                 "meta":  "2011 · InternetSTANDARD"
+                                             },
+                                             {
+                                                 "title":  "LAN-Party (2001)",
+                                                 "url":  "https://www.youtube.com/watch?v=HjNF-ndTjpg",
+                                                 "meta":  "SRF Archiv (oficjalny, reportaż „Rundschau”) · Geschichte eSports"
+                                             },
+                                             {
+                                                 "title":  "Inside the offices of Take-Two Interactive",
+                                                 "url":  "https://www.youtube.com/watch?v=8Rg8F8_O6wE",
+                                                 "meta":  "ok. 2018 · The Muse (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "Reklama komputerów Optimus (PTK)",
+                                                 "url":  "https://www.youtube.com/watch?v=FwR5dGDZpxk",
+                                                 "meta":  "ok. 1999 · Wideoszpargały – Marcin Fall (reupload, oryginał Optimus SA)"
+                                             },
+                                             {
+                                                 "title":  "The PIF Effect",
+                                                 "url":  "https://www.youtube.com/watch?v=9h6648zLvQ0",
+                                                 "meta":  "2025 · Public Investment Fund"
+                                             },
+                                             {
+                                                 "title":  "Pracownia komputerowa w liceum (lokalna TV, 2001)",
+                                                 "url":  "https://www.youtube.com/watch?v=UZYdYVFm06s",
+                                                 "meta":  "2001 · Andrzej Pawlukiewicz (reupload lokalnej TV)"
+                                             },
+                                             {
+                                                 "title":  "Electronic Arts to go private for $55 billion in largest LBO ever",
+                                                 "url":  "https://www.youtube.com/watch?v=r5neJ9ZpQe8",
+                                                 "meta":  "2025 · Reuters"
+                                             },
+                                             {
+                                                 "title":  "Scopely / Monopoly GO",
+                                                 "url":  "https://www.youtube.com/watch?v=aXwP8hr7ZbI",
+                                                 "meta":  "Scopely"
+                                             },
+                                             {
+                                                 "title":  "Stadion czyli Jarmark Europa, reż. Andrzej Sapija",
+                                                 "url":  "https://www.youtube.com/watch?v=3Kex92HIqd4",
+                                                 "meta":  "lata 90. (archiwum WFDiF 1955 w 12-47) · NINATEKA.PL (oficjalny)"
+                                             },
+                                             {
+                                                 "title":  "Welcome to DiRT Showdown",
+                                                 "url":  "https://www.youtube.com/watch?v=t3CrqYns8pY",
+                                                 "meta":  "2012 · Codemasters"
+                                             }
+                                         ]
+                           }
+                       ]
 }
