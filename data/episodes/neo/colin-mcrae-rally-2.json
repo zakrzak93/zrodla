@@ -1,0 +1,216 @@
+{
+  "channel": "neo",
+  "slug": "colin-mcrae-rally-2",
+  "title": "Jak gra z 2000 roku na strzałkach nauczyła Polskę rajdów",
+  "publishedAt": "2026-12-21",
+  "youtubeId": "eiEDhh4-YHc",
+  "summary": [
+    "W czerwcu 2000 roku gra bez licencji WRC z samochodami z 800 wielokątów potroiła sprzedaż Pokemonów w Wielkiej Brytanii, a pół roku później weszła do Polski z głosem Krzysztofa Hołowczyca jako pilota. Trzy lata później płyta za 19,99 zł z kiosków Ruchu rozkręciła w Polsce rajdową modę sięgającą aż po turniej wygrany przez młodego Roberta Kubicę.",
+    "Poniżej zebrano zweryfikowane źródła pierwotne, archiwalne wywiady, orzeczenie sądu w Lanark, oficjalne komunikaty Electronic Arts i Codemasters z lat 2025 i 2026 oraz repozytoria społecznościowych projektów CMR2Decomp i OpenCMR2."
+  ],
+  "corrections": [],
+  "sources": [
+    {
+      "category": "Wywiady z twórcami, kierowcami i materiały z pierwszej ręki",
+      "items": [
+        {
+          "title": "Jakub T. Janicki, Onet.pl (16.12.2000): wywiad z Krzysztofem Hołowczycem po konferencji prasowej CD Projektu z 14 grudnia 2000 r.",
+          "url": "https://facet.onet.pl/gry/krzysztof-holowczyc-o-swym-udziale-w-grze-colin-mcrae-rally-20/23lf025",
+          "note": "Kulisy obsadzenia Hołowczyca w roli pilota zamiast Macieja Wisławskiego, wyznanie o strachu przed prawym fotelem, 20 minut testów i komentarz o Colinie McRae kontra Tommim Mäkinenie."
+        },
+        {
+          "title": "John Bye (Gestalt), Eurogamer.net (29.07.2002): wywiad z producentem serii Guyem Wildayem",
+          "url": "https://www.eurogamer.net/i-colinmcrae3",
+          "note": "Dane o 800 wielokątach na auto w CMR 2.0 wobec 13 000 w CMR 3, filozofia balansu między symulacją a grywalnością oraz praca Nicky'ego Grista nad opisami tras."
+        },
+        {
+          "title": "EA SPORTS WRC (YouTube): Nicky Grist on working with Colin McRae",
+          "url": "https://www.youtube.com/watch?v=UURYpj4imcM",
+          "note": "Relacja pilota Nicky'ego Grista z Rajdu Akropolu o skoku nad głębokim zapadliskiem, próbie Jimmy'ego McRae w Fordzie Escorcie Cosworth (5 tys. funtów szkód) i zysku 2 sekund."
+        },
+        {
+          "title": "Podcast Eurosportu (YouTube): rozmowa z Krzysztofem Hołowczycem",
+          "url": "https://www.youtube.com/watch?v=IfRgRPOQuK8",
+          "note": "Wspomnienia współpracy z Maciejem Wisławskim w FSO Sport i znaczenia spokojnego, majestatycznego głosu pilota w samochodzie rajdowym."
+        },
+        {
+          "title": "PLAYTV DVD 96 (2002, archiwum YouTube): Making of Colin McRae Rally 3",
+          "url": "https://www.youtube.com/watch?v=g24Dv-Z4qGA",
+          "note": "Dane sprzedażowe ponad 5 mln egzemplarzy pierwszych dwóch części do 2002 r., pierwsze miejsca w ponad 20 krajach oraz relacje Guya Wildaya, Nicky'ego Grista i Colina McRae."
+        },
+        {
+          "title": "BBC (archiwum YouTube): Racing Legends: Colin McRae",
+          "url": "https://www.youtube.com/watch?v=T9DC8CWSgb8",
+          "note": "Sylwetka kierowcy, przydomek Colin McCrash, zasada jazdy na pełnym gazie oraz przekroczenie 10 mln sprzedanych sztuk całej serii."
+        }
+      ]
+    },
+    {
+      "category": "Oficjalne komunikaty, sądy, statystyki i harmonogramy EA (2000 do 2026)",
+      "items": [
+        {
+          "title": "Codemasters / GamesPress (13.06.2000): wyniki Chart Track po premierze CMR 2.0",
+          "url": "https://www.gamespress.com/Colin-McRae-Rally-20-97550",
+          "note": "Pierwsze miejsce na brytyjskiej liście wszystkich platform w 3 dni, trzykrotnie wyższa sprzedaż niż Pokemony oraz równoczesne zwycięstwo Colina McRae w Rajdzie Akropolu."
+        },
+        {
+          "title": "CD Projekt / GRYOnline.pl (04.12.2003): premiera eXtra Gra 100% Sportu: Colin McRae Rally 2.0 za 19,99 zł",
+          "url": "https://www.gry-online.pl/newsroom/extra-gra-100-sportu-colin-mcrae-rally-20-dzis-premiera/z72bab",
+          "note": "Oficjalny komunikat o kioskowym wydaniu gry z instrukcją i magazynem w cenie 19,99 zł."
+        },
+        {
+          "title": "Irish Examiner (07.09.2011): raport z orzeczenia Lanark Sheriff Court (sędzia Nikola Stewart)",
+          "url": "https://www.irishexaminer.com/news/arid-20166660.html",
+          "note": "Ustalenia po 16 dniach przesłuchań Fatal Accident Inquiry w sprawie katastrofy śmigłowca Eurocopter Squirrel z 15 września 2007 r."
+        },
+        {
+          "title": "EA Sports / Codemasters WRC (30.04.2025): WRC Development Update",
+          "url": "https://www.ea.com/games/ea-sports-wrc/wrc-24/news/wrc-development-update",
+          "note": "Oficjalne zakończenie prac nad licencją WRC po dodatku Hard Chargers oraz bezterminowe wstrzymanie przyszłych gier rajdowych."
+        },
+        {
+          "title": "Electronic Arts: oficjalna lista wyłączeń usług sieciowych (wersja angielska)",
+          "url": "https://www.ea.com/legal/service-updates/a-h",
+          "note": "Zweryfikowane daty wyłączeń: 8 XI 2025 (DiRT 3, DiRT Showdown, GRID 2, GRID Autosport), 19 XII 2025 (GRID 2019), 8 VII 2026 (strona DiRT Rally 2.0 i Racenet Clubs), 11 IX 2026 (GRID Legends)."
+        }
+      ]
+    },
+    {
+      "category": "Archiwa prasy, polska dystrybucja i relacje branżowe (2000 do 2026)",
+      "items": [
+        {
+          "title": "Marcin Bójko, Polygamia.pl (archiwum): recenzja i specyfikacja polskiej edycji PC",
+          "url": "https://polygamia.pl/colin-mcrae-rally-2-0,6561897879259265a",
+          "note": "Cena premierowa 99 zł, minimalne wymagania (Pentium 233 MMX, 32 MB RAM, karta 3D 8 MB) oraz obserwacja o przewadze jazdy ze słuchu z komendami Hołowczyca nad ikonami na ekranie."
+        },
+        {
+          "title": "Dubbingpedia: obsada i ekipa polskiej wersji Colin McRae Rally 2.0 (20.12.2000)",
+          "url": "https://dubbingpedia.pl/wiki/Colin_McRae_Rally_2.0",
+          "note": "Kierownictwo projektu Marcin Iwiński (CD Projekt), rola pilota Krzysztof Hołowczyc, zespół tłumaczeń Albion Localisations."
+        },
+        {
+          "title": "Katalog pełnych wersji gier z budżetowych serii i czasopism (danielgabrys.eu)",
+          "url": "https://danielgabrys.eu/lista-pelnych-wersji-gier-z-budzetowych-serii-i-czasopism/",
+          "note": "Reedycje w Polsce: Fajna Cena, eXtra Gra 100% Sportu, Nowa eXtra Klasyka oraz pełna wersja na płycie miesięcznika Play 1/2005."
+        },
+        {
+          "title": "Ziemowit Ochapski, LegendySportu.pl: retrospekcja Colin McRae Rally 2.0",
+          "url": "https://legendysportu.pl/retrospekcja-colin-mcrae-rally-2-0/",
+          "note": "Wypowiedzi Krzysztofa Hołowczyca (m.in. ocena poziomu trudności Richard Burns Rally), Colina McRae oraz Roberta Kubicy."
+        },
+        {
+          "title": "Interia Sport oraz Gaming Society: epizod esportowy Roberta Kubicy (luty 2005)",
+          "url": "https://sport.interia.pl/f1/news-kubica-zostal-mistrzem-polski-potem-padly-oskarzenia-o-oszus,nId,22454790",
+          "note": "Przebieg II Mistrzostw Polski w Colin McRae Rally 2005 w Warszawie (ok. 400 uczestników, korekta błędu 1 minuty, wygrana o 0,7 s, oddanie nagród) i wspomnienie Kubicy o Mini Cooperze w Kenii w CMR 2.0."
+        },
+        {
+          "title": "Tom Sykes, PC Gamer (06.08.2014): afera z mobilnym portem Colin McRae Rally na Steamie",
+          "url": "https://www.pcgamer.com/colin-mcrae-rally-steam-release-might-not-be-what-you-were/",
+          "note": "Brak informacji o mobilnym pochodzeniu portu z 2013 r. (30 tras w 3 lokacjach) i bezwarunkowe zwroty Valve do 19 sierpnia 2014 r."
+        },
+        {
+          "title": "Andy Robinson, VGC (03.05.2025): zwolnienia w Codemasters po wstrzymaniu serii rajdowych",
+          "url": "https://www.videogameschronicle.com/news/codemasters-confirms-layoffs-as-ea-owned-studio-shifts-focus-away-from-beloved-rally-games/",
+          "note": "Potwierdzenie redukcji etatów i przesuwania części zespołu do innych działów EA Sports."
+        },
+        {
+          "title": "Christian Pieniazek, Gamepressure (06.10.2025): przyspieszenie wyłączenia serwerów gier Codemasters",
+          "url": "https://www.gamepressure.com/newsroom/ea-shuts-down-servers-for-more-games-you-have-the-last-month-to-g/z4870e",
+          "note": "Przesunięcie wyłączenia serwerów DiRT 3, DiRT Showdown, GRID 2 i GRID Autosport z marca 2026 na 8 listopada 2025 r."
+        },
+        {
+          "title": "Gram.pl (07.12.2026), CD Action (08.12.2026), Interia Gry (XII 2026): niedostępne profile Codemasters, DiRT i GRID na X",
+          "url": "https://www.gram.pl/news/ea-zaplacilo-za-tworcow-colin-mcrae-rally-1-2-mld-dolarow-dzis-gracze-obawiaja-sie-o-przyszlosc-studia",
+          "note": "Stan marek w 40. rocznicę studia, wcześniejsza zmiana @dirtgame (2022) i aktywna strona WWW oraz plany wobec serii F1 (dodatek zamiast F1 26, kolejna pełna gra w 2027)."
+        },
+        {
+          "title": "Chance Townsend, Mashable (16.12.2026): wykup EA za 55 mld dol. i nowy holding Savvy Entertainment",
+          "url": "https://mashable.com/tech/saudi-arabia-pif-move-ea-into-new-company-savvy-entertainment",
+          "note": "Zamknięcie wykupu lewarowanego 4 sierpnia 2026 r. z ok. 20 mld dol. długu oraz ogłoszenie przez saudyjski PIF przeniesienia EA obok Scopely i ESL FACEIT Group pod kierownictwem Andrew Wilsona."
+        }
+      ]
+    },
+    {
+      "category": "Projekty otwartego kodu (2025 i 2026)",
+      "items": [
+        {
+          "title": "GitHub: CMR2Decomp (rekonstrukcja kodu źródłowego PC Colin McRae Rally 2.0)",
+          "url": "https://github.com/CMR2Decomp/CMR2Decomp",
+          "note": "Otwarty projekt dekompilacji oryginalnego pliku wykonywalnego gry z 2000 roku."
+        },
+        {
+          "title": "GitHub: OpenCMR2 (natywny port oparty na SDL3, październik i grudzień 2026)",
+          "url": "https://github.com/pablocpas/OpenCMR2",
+          "note": "Natywny kod pod Windows, Linux, macOS i Android, panoramiczny obraz, wyostrzone ikony, zgodność fizyki przy 240 FPS oraz tryb sieciowy po LAN i internecie przez UDP z wykorzystaniem oryginalnych plików płyty."
+        }
+      ]
+    }
+  ],
+  "montageCredits": [
+    {
+      "category": "Archiwalne nagrania z gry, intra i ścieżka dźwiękowa (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Colin McRae Rally 2.0 PL [20-12-2000] 4K (polskie menu i głos Krzysztofa Hołowczyca)",
+          "url": "https://www.youtube.com/watch?v=CTglbbhkPM0",
+          "meta": "FifteenGamesZone 4K · polska wersja PC"
+        },
+        {
+          "title": "Colin McRae Rally 2.0 (PL) Gameplay bez komentarza",
+          "url": "https://www.youtube.com/watch?v=qUUiqhsazoc",
+          "meta": "Zatoka Polaków · polska wersja PC"
+        },
+        {
+          "title": "Colin McRae Rally 2.0 Opening Movie (oficjalne intro)",
+          "url": "https://www.youtube.com/watch?v=WgIQWmEIZd0",
+          "meta": "2000 · EA SPORTS WRC / Codemasters"
+        },
+        {
+          "title": "Jonathan Colling: Colin McRae Rally 2 Theme (oryginalny motyw menu)",
+          "url": "https://www.youtube.com/watch?v=yUXmO5XmymU",
+          "meta": "2000 · Jonathan Colling / Codemasters"
+        }
+      ]
+    },
+    {
+      "category": "Wywiady, dokumenty i prezentacje wideo (cytat ilustracyjny)",
+      "items": [
+        {
+          "title": "Making of Colin McRae Rally 3 PS2 Doc (PLAYTV DVD 96)",
+          "url": "https://www.youtube.com/watch?v=g24Dv-Z4qGA",
+          "meta": "2002 · PLAYTV / Codemasters"
+        },
+        {
+          "title": "Nicky Grist on working with Colin McRae",
+          "url": "https://www.youtube.com/watch?v=UURYpj4imcM",
+          "meta": "EA SPORTS WRC"
+        },
+        {
+          "title": "Racing Legends: Colin McRae",
+          "url": "https://www.youtube.com/watch?v=T9DC8CWSgb8",
+          "meta": "BBC"
+        },
+        {
+          "title": "Colin McRae i Richard Burns o Krzysztofie Hołowczycu (Rajd RAC 1997)",
+          "url": "https://www.youtube.com/watch?v=ZanuYJI94as",
+          "meta": "1997 · archiwum rajdowe"
+        },
+        {
+          "title": "Podcast Eurosportu: Krzysztof Hołowczyc",
+          "url": "https://www.youtube.com/watch?v=IfRgRPOQuK8",
+          "meta": "Eurosport Polska"
+        },
+        {
+          "title": "Colin McRae Rally 2.0: 25 Years Later",
+          "url": "https://www.youtube.com/watch?v=gGft9dcIfPg",
+          "meta": "TraxionGG"
+        },
+        {
+          "title": "Prezentacja natywnego portu OpenCMR2",
+          "url": "https://www.youtube.com/watch?v=W8Zf1acpFKQ",
+          "meta": "2026 · Gaming Mode"
+        }
+      ]
+    }
+  ]
+}
